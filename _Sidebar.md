@@ -2,7 +2,7 @@
 
 # [Installation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation)
 
-* From Source code
+* [From Source code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-from-source-code)
 * Using release binaries
 * Using Docker
 
