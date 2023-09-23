@@ -4,6 +4,54 @@ For the frontend you can use any web server you are familiar to (Apache, Nginx, 
 
 The backend is released as a standalone JAR file. You need Java JRE 17 or superior to run this application. You can execute it manually by typing the next command:
 
+```
 java -jar kendo-tournament-backend.jar 
+```
 
 Note that probably you need to configure the application. For this purpose, you can use any ZIP tool to open the jar file, and edit the file `BOOT-INF/classes/application.properties` as described on this [Readme](https://github.com/softwaremagico/KendoTournamentManager/blob/main/backend/README.md). Any change must be put inside the JAR file again to be used by the application.
+
+## Configuration
+
+Some properties of the project are customizable and, in some case must be customized for security reasons. On the backend
+side you can see all configuration settings inside the file [application.properties](https://github.com/softwaremagico/KendoTournamentManager/blob/main/backend/kendo-tournament-rest/src/main/resources/application.properties)
+
+### Security
+
+On the security level, you must perform the next actions to ensure that your running instance is safe:
+
+#### Update the database encryption key
+
+The property `database.encryption.key` is used for database encryption purpose. Obviously this value must be keep in
+secret. If the property is left empty, no encryption is applied on the database. Some examples of use are:
+
+```
+database.encryption.key=mypassword
+```
+
+#### JWT secret key
+
+This setting configures the encryption token used for the communication between the frontend and the backend. Any value
+is fine here meanwhile it is kept secret. If `jwt_secret` is left empty, the system will generate a random one on start.
+Random is more secure, but any user will be forced to log in into the system again if the server is restarted.
+
+```
+jwt.secret=anotherpassword
+```
+
+### Database configuration
+
+The project is based on Hibernate for handling the connections to the database, that means that you can easily switch
+between different databases providers. Currently, for development purposes, is configured to use MySQL database (v5.7),
+and the configuration can be found on the file [application.properties](kendo-tournament-rest/src/main/resources/application.properties) file:
+
+```
+spring.kendo.datasource.driver-class-name=com.mysql.jdbc.Driver
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
+spring.kendo.datasource.platform=mysql
+spring.kendo.datasource.jdbc-url=jdbc:mysql://localhost:3306/kendotournament?useSSL=false
+spring.kendo.datasource.username=user
+spring.kendo.datasource.password=asd123
+```
+
+Update the configuration according to your needs. If you want to use a different database provider, remember to include
+the corresponding `jar` dependency into the project or copy the `jar` into your server manually. If you have no experience on this, focus only on changing the user and password. And remember to generate the database `kendotournament` on your database where your user has the right access to it. 
