@@ -29,14 +29,15 @@ the `dist/` directory. This folder is the one you need to deploy on a standard w
 
 # Backend
 
-The backend project is based on Java and Maven. You need to have both tools installed on your system.
-
-
-## Compiling the project
-
-As is based on Maven, simply run `mvn clean install` inside the `backend` folder. This will generate the final `jar` on the `backend\kendo-tournament-rest/target`. 
+The backend project is based on Java and Maven. You need to have both tools (OpenJDK and Maven) installed on your system.
 
 
 ## Configuration
 
-Now that you have generated your custom release binaries, you need to configure them in the same way as if you have downloaded them from the official site. Continue with the configuration steps [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries). 
+You can configure the backend before compiling the project. The steps are similar to the described [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries#Configuration), but you do not need to uncompress the zip file. 
+
+
+## Compiling the project
+
+As is based on Maven, simply run `mvn clean install` inside the `backend` folder. This will generate the final `jar` on the `backend\kendo-tournament-rest/target`. Remember that you need to put the correct configuration settings before compiling it. 
+ 
