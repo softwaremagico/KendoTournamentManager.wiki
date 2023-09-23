@@ -1,4 +1,4 @@
-<img src="https://github.com/softwaremagico/KendoTournamentManager/tree/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager v2" align="middle"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager v2" align="middle"> 
 
 # What is Kendo Tournament Manager v2?
 
