@@ -1,4 +1,4 @@
-Introduction
+[Introduction](https://github.com/softwaremagico/KendoTournamentManager/wiki/Introduction)
 
 Installation
 
