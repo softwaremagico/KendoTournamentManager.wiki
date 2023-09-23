@@ -2,7 +2,8 @@
 
 # Installation
 
-## From Source
-## Using Docker
+### From Source code
+### Using release binaries
+### Using Docker
 
 # Quick guide
