@@ -2,8 +2,8 @@
 
 There are three different ways of installing this application. Depending on your needs you can choose the one you need:
 
-* Installing from source code.
-* Installing from release binaries.
+* [Installing from source code.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-from-source-code)
+* [Installing from release binaries.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries)
 * Installing using docker containers.
 
 If you are familiar with docker, use this option as is the most straight forward of all of them. If you are not, but you are not scared of learning something new, I recommend to learn a little from the [docker official page](https://www.docker.com/). If worth the effort and possible will help you on the installation.
