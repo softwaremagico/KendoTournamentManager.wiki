@@ -1,6 +1,6 @@
 # [Introduction](https://github.com/softwaremagico/KendoTournamentManager/wiki)
 
-# Installation
+# [Installation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation)
 
 * From Source code
 * Using release binaries
