@@ -1,8 +1,8 @@
-[Introduction](https://github.com/softwaremagico/KendoTournamentManager/wiki/Introduction)
+# [Introduction](https://github.com/softwaremagico/KendoTournamentManager/wiki/Introduction)
 
-Installation
+# Installation
 
-* From Source
-* Using Docker
+## From Source
+## Using Docker
 
-Quick guide
+# Quick guide
