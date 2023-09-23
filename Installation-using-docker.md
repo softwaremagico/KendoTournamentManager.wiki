@@ -34,7 +34,7 @@ machine_domain=mydomain.com
 protocol=https
 ``` 
 
-Parameter `protocol` is assuming that you have also an SSL certificate. If is not the case, please change to `http`. I recommend you to use a `https` protocol with a certificate. If you do not have a certificate, please take a look on [Let's Encrypt](https://letsencrypt.org). Check section 
+Parameter `protocol` is assuming that you have also an SSL certificate. If is not the case, please change to `http`. I recommend you to use a `https` protocol with a certificate. If you do not have a certificate, please take a look on [Let's Encrypt](https://letsencrypt.org). Check section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
 ## Using a different database engine.
 
