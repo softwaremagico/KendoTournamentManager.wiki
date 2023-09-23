@@ -1,3 +1,5 @@
+<img src="https://github.com/softwaremagico/KendoTournamentManager/tree/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager v2" align="middle"> 
+
 # What is Kendo Tournament Manager v2?
 
 Kendo Tournament Manager v2 is the final tool for handling all your kendo tournament information in one single place. Designed for small to big size tournaments, it allows you to handle any kind of event that you can imagine for your kendo club. Including experience from several fighting structures that we had experienced in the last 15 years of use of the previous version of this software. The goal is to have enough flexibility to be at the service of your club, and not the other way around.
