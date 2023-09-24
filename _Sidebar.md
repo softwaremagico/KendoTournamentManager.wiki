@@ -6,4 +6,4 @@
 * [Using release binaries](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries)
 * [Using Docker](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker)
 
-# Quick guide
+# [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/quick-guide)
