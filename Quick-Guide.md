@@ -1,6 +1,6 @@
 The program is divided logically in two parts:
 
-## Data registration. 
+## Data registration
 
 Before creating a league, you should put into the database all the participants, clubs, teams and other necessary data. Everything not included will not exist for the program. 
 
@@ -10,7 +10,7 @@ Usually, from a clean installation, you need to define first your club. A club i
 
 Later when a new member joins to a club, you need to reflect this changed and add the new member as a participant on this software. Add all members from your club. Not only the ones that practice kendo but anyone that will be related to a tournament with one role or other, as also in lot of cases can be reflected on the software. 
 
-## Adding and running a Tournament. 
+## Adding and running a Tournament
 
 First teams, league structure, matches and other details should be decided beforehand. Later the matches are solved and a screen would be filled out with the different scores obtained in the league. The results will generate the different matches if needed depending on the tournament. At the end you can extract the ranking, a list of results and much more on the tournament context or the competitor context. 
  
