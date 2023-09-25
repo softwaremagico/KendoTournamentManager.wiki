@@ -1,5 +1,8 @@
 The program is divided logically in two parts:
 
+1. Data Registration. Registration must only done one time for each element. 
+2. Running a Tournament. Each time you want to run a tournament, you need to create and configure it. 
+
 ## Data registration
 
 Before creating a league, you should put into the database all the participants, clubs, teams and other necessary data. Everything not included will not exist for the program. 
