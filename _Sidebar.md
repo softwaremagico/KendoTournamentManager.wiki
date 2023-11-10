@@ -8,6 +8,9 @@
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
+* [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#data-registration)
+* [Adding and running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
+
 # Extensive guide
 
 * Adding new clubs to the system
