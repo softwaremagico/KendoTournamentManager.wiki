@@ -7,3 +7,33 @@
 * [Using Docker](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker)
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
+
+# Extensive guide
+
+* Adding new clubs to the system
+
+* Including people on the system
+
+* Tournament definition
+   * Tournament generation
+     * Types of tournaments
+     * Rules
+   * Adding roles to people
+   * Team definition
+   * Generating the matches
+
+* Tournament execution
+   * Scores
+   * Draw resolution
+   * Timer
+
+* Statistics
+   * Tournament statistics
+   * Competitor global statistics
+
+* Sheets for printing
+   * Club list
+   * Team list
+   * Fights sheets and fights results
+   * Rankings
+   * Accreditations generation
