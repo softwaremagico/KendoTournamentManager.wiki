@@ -937,11 +937,11 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 1,
-      "text": "Run the Tournament",
+      "text": "Get Statistics",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "Wo_TZtBnx9ozNTflPUswN",
-      "originalText": "Run the Tournament",
+      "originalText": "Get Statistics",
       "lineHeight": 1.25,
       "baseline": 18
     },
