@@ -30,7 +30,7 @@ Mainly, it will help you to avoid to use any homemade paper sheets, as now with 
 
 Unfortunately a cloud applications needs a minimum skills on deploying applications on a server. Search in your club if somebody has these skills and if he is familiar with the concepts about server, clouds, and web applications. This is a standard web application, and if somebody has a little of experience with them, can install it easily. 
 
-Also you need some hardware. A server is needed that must be connected to internet with a domain or at least a public IP. A simple Raspberry Pi device is enough if you have one, or any other solution based on cloud hosting will be perfect. The solution and the hardware is up to you as we only provide the software here. Remember that the server is not required to be hosted in your club. Can be in any professional solution or in any home computer that is available on-line. You will need only a tablet or a laptop to access to the system from your club. No special requirements are needed for this client devices. 
+Also you need some hardware. A server is needed that must be connected to internet with a domain or at least a public IP. A simple Raspberry Pi device is enough if you have one, or any other solution based on cloud hosting will be perfect. The solution and the hardware is up to you as we only provide the software here. Remember that the server is not required to be hosted in your club. Can be in any professional solution or in any home computer that is available on-line. You will need only a tablet or a laptop to access to the system from your club. No special requirements are needed for this client devices apart from having an up-to-date browser.
 
 
 
