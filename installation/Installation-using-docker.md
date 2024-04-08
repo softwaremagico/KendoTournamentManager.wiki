@@ -63,11 +63,9 @@ Otherwise, change the default value to any other that only you know.
 
 Currently we are using Traefik that handles the SSL certificate generation. No extra action is needed if you have your own domain. Wait for a few minutes and ensure that your domain is redirected to this application and Traefik will handle it. 
 
-Remember that you can check the Traefik status accessing to its dashboard. By default, is protected by user `admin` and password `0b186336d5`. I recommend to change it as soon as possible.
-
 ### Changing Traefik dashboard password
 
-You can use `htpasswd` tool on an Unix system:
+Remember that you can check the Traefik status accessing to its dashboard. By default, is protected by user `admin` and password `0b186336d5`. I recommend to change it as soon as possible. For this purpose, you can use `htpasswd` tool on an Unix system:
 
 ```
 echo $(htpasswd -nB user) | sed -e s/\\$/\\$\\$/g
