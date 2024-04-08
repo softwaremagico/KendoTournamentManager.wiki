@@ -8,14 +8,14 @@
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
-* [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#data-registration)
+* [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 * [Adding and running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 
 # Extensive guide
 
-* Adding new clubs to the system
+* [Adding new clubs to the system] (https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs)
 
-* Including people on the system
+* [Register people in the system] (https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
 
 * Tournament definition
    * Tournament generation
@@ -40,3 +40,9 @@
    * Fights sheets and fights results
    * Rankings
    * Accreditations generation
+
+* Full Examples
+   * League
+   * League with a final match
+   * Tournament event
+
