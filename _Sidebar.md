@@ -12,6 +12,7 @@
 * [Adding and running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 
 # Extensive guide
+* [First access](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 
 * [Adding new clubs to the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs)
 
