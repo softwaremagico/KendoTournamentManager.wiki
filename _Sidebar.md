@@ -13,9 +13,9 @@
 
 # Extensive guide
 
-* [Adding new clubs to the system] (https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs)
+* [Adding new clubs to the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs)
 
-* [Register people in the system] (https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
+* [Register people in the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
 
 * Tournament definition
    * Tournament generation
