@@ -1,3 +1,5 @@
+# Common icons and controls
+
 # Tables
 
 ### Shorting rows
@@ -6,7 +8,7 @@
 
 # Filtering
 
-<img align="middle" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FilteringTable.gif.gif" width="800" alt="Creating a club"> 
+<img align="middle" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FilteringTable.gif" width="800" alt="Filtering"> 
 
 # Night mode
 
