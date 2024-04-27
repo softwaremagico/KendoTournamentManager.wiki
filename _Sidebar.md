@@ -14,6 +14,8 @@
 # Extensive guide
 * [First access](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 
+* [Controls](https://github.com/softwaremagico/KendoTournamentManager/wiki/Controls)
+
 * [Adding new clubs to the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs)
 
 * [Registering people into the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
