@@ -1,10 +1,21 @@
 # Common icons and controls
 
-<img align="left" width="60" height="60" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/add.png"> Add: 
-<img align="left" width="60" height="60" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/remove.png"> Remove: 
-<img align="left" width="60" height="60" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/arrow.png"> Go back: 
-<img align="left" width="60" height="60" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/wizard.png"> Wizard: 
-<img align="left" width="60" height="60" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/random.png"> Random
+**Add** Adds a new item. This is a manual action and the item must be defined by the user. 
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/add.png">
+
+**Remove** Removes the selected item. The selected item will be erased from the database and cannot be recovered. 
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/remove.png">
+
+**Go back** Returns to the previous view. Useful when you go from a page to a internal option.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/arrow.png">
+
+**Wizard** Generates data using an algorithm. Normally uses some predefined patterns to set the data. 
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/wizard.png">
+
+**Random** Generates data using randomness. Each time you press this button, data will be generated in a new random order.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/random.png">
+
+
 
 # Tables
 
@@ -14,9 +25,18 @@
 
 # Filtering
 
+In several places you can search the data with the filtering option. Write any number of characters and any element that matches these characters will be shown. 
+
 <p align="center">
 <img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FilteringTable.gif" width="800" alt="Filtering"> 
 </p>
 
+On the previous example, the filter affects the participants table. But is searching by name or last name or club name. 
+
 # Night mode
 
+If you do not like the white backgrounds, use this option to change the styling of the page. 
+
+<p align="center">
+<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/NightMode.gif" width="800" alt="Night Mode"> 
+</p>
