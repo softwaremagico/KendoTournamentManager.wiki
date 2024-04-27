@@ -35,7 +35,7 @@ On the previous example, the filter affects the participants table. But is searc
 
 # Night mode
 
-If you do not like the white backgrounds, use this option to change the styling of the page. 
+If you do not like the white backgrounds, use this option to change the styling of the page. The button is on the top right corner, and has a *moon* shape.
 
 <p align="center">
 <img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/NightMode.gif" width="800" alt="Night Mode"> 
