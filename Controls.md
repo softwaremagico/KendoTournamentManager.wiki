@@ -12,7 +12,7 @@
 **Wizard** Generates data using an algorithm. Normally uses some predefined patterns to set the data. 
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/wizard.png">
 
-**Random** Generates data using randomness. Each time you press this button, data will be generated in a new random order.
+**Random** Generates data using randomness. Each time you press this button, data will be generated in random order.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/random.png">
 
 
