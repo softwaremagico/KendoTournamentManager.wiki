@@ -27,7 +27,7 @@ secret. If the property is left empty, no encryption is applied on the database.
 ```
 database.encryption.key=mypassword
 ```
-If you set your database to be encrypted, the property `database_populate_default_data` must be set to `never`, as the pre-made script has data that is not encrypted and therefore incompatible with your defined key.
+If you set your database to be encrypted, please remove or comment the line `spring.sql.init.data-locations=optional:classpath*:database/*.sql` that includes all predefined scripts to populate the login credentials. As the data provided on these scripts are not encrypted and therefore incompatible with your key. 
 
 #### JWT secret key
 
@@ -46,10 +46,10 @@ between different databases providers. Currently, for development purposes, is c
 and the configuration can be found on the file [application.properties](kendo-tournament-rest/src/main/resources/application.properties) file:
 
 ```
-spring.kendo.datasource.driver-class-name=com.mysql.jdbc.Driver
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
+spring.kendo.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
 spring.kendo.datasource.platform=mysql
-spring.kendo.datasource.jdbc-url=jdbc:mysql://localhost:3306/kendotournament?useSSL=false
+spring.kendo.datasource.jdbc-url=jdbc:mysql://localhost:3306/kendotournament?useSSL=false&autoReconnect=true
 spring.kendo.datasource.username=user
 spring.kendo.datasource.password=asd123
 ```
