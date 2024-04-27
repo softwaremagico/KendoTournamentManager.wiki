@@ -1,4 +1,4 @@
-# Register people in the system
+# Registering people into the system
 
 We call participants any person that is involved in a tournament, but he is not necessary a competitor or kendoka. You only need to add a participant once, and his data will be keept forever. Later you can assign a participant to a tournament assigning roles, and at this moment he will became a competitor of a tournament (or referee, etc, depending on the role). 
 
