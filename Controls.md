@@ -21,7 +21,20 @@
 
 ### Shorting rows
 
+You can sort the rows of a table by pressing the header of the the column. This will sort the rows in ascending order (first click), descending order (second click) or disabling the sort (third click).
+
+<p align="center">
+<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SortingRows.gif" width="800" alt="Sorting Rows"> 
+</p>
+
 ### Showing/Hidding columns
+
+Some columns on the table are hidden by default. You can show them pressing the button available on the top right area of the table. This feature allows you to focus only on the desired data, for example, for using later a sorting.
+
+<p align="center">
+<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ShowingColumns.gif" width="800" alt="Showing Columns"> 
+</p>
+
 
 # Filtering
 
