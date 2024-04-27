@@ -27,6 +27,7 @@ secret. If the property is left empty, no encryption is applied on the database.
 ```
 database.encryption.key=mypassword
 ```
+If you set your database to be encrypted, the property `database_populate_default_data` must be set to `never`, as the pre-made script has data that is not encrypted and therefore incompatible with your defined key.
 
 #### JWT secret key
 
