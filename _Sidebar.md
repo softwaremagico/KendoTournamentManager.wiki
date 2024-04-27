@@ -20,7 +20,7 @@
 
 * [Registering people into the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
 
-* [Tournament definition](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition.md)
+* [Tournament definition](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition)
    * [Tournament generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#how-to-define-a-tournament)
      * [Types of tournaments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament)
      * [Rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#rules)
