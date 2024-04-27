@@ -20,13 +20,13 @@
 
 * [Registering people into the system](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants)
 
-* Tournament definition
+* [Tournament definition](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition.md)
    * Tournament generation
-     * Types of tournaments
-     * Rules
-   * Adding roles to people
-   * Team definition
-   * Generating the matches
+     * [Types of tournaments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament)
+     * [Rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#rules)
+   * [Assigning roles to people](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles)
+   * [Team creation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
+   * [Match generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#match-generation)
 
 * Tournament execution
    * Scores
