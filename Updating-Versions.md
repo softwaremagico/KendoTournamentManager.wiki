@@ -1,6 +1,6 @@
 A guide for updating from one version to the next one. Only if an action is needed will be shown here.
 
-### 2.14.2
+### From 2.14.1 to 2.14.2
 Due to some changes into the database encryption, the database structure has changed some columns types. If you have a version prior to 2.14.2, remember to update the next columns:
 
 **Table 'duels'**
