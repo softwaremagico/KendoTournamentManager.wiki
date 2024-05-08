@@ -39,14 +39,16 @@
 
 * Statistics
    * Tournament statistics
-   * Competitor global statistics
+   * Club ranking
+   * Participants global statistics
+   * Participants ranking
 
-* Sheets for printing
+* Sheets to be used in your tournaments
    * Club list
    * Team list
    * Fights sheets and fights results
    * Rankings
-   * Accreditations generation
+   * Accreditation generation
 
 * Full Examples
    * League
