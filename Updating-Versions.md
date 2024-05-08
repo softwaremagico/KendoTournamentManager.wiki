@@ -1,1 +1,41 @@
 A guide for updating from one version to the next one. Only if an action is needed will be shown here.
+
+### 2.14.2
+Due to some changes into the database encryption, the database structure has changed some columns types. If you have a version prior to 2.14.2, remember to update the next columns:
+
+**Table 'duels'**
+
+`startedAt` has type Date.
+
+`finishedAt` has type Date.
+
+
+**Table 'fights'**
+
+`shiaijo` is now a number.
+
+`level` is now a number.
+
+
+**Table 'groups'**
+
+`shiaijo` is now a number.
+
+`number_of_winners` is now a number.
+
+
+**Table 'tournament_groups_links'**
+
+`winner_index` is now a number.
+
+
+**Table 'tournaments'**
+
+`locked` is now a boolean.
+
+
+**All Tables**
+
+`createdAt` has type Date.
+
+`updatedAt` has type Date.
