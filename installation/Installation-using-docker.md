@@ -55,8 +55,7 @@ Variable `jwt_secret` is used for encrypting JWT token related to the REST API a
 using the default one. If `jwt_secret` is left empty, the system will generate a random one on start. Random is more
 secure, but any user will be forced to log in into the system again if the server is restarted.
 
-Variable `database_encryption_key` will encrypt the database content, to ensure a higher level of privacy. If you want
-to check the content of your database using any other external software, please leave this variable with a blank value.
+Variable `database_encryption_key` will encrypt some personal data information that is stored on database, to ensure a higher level of privacy. If you want to check the content of your database using any other external software, please leave this variable with a blank value.
 Otherwise, change the default value to any other that only you know. Remember that if you set your database to be encrypted, the property `database_populate_default_data` must be set to `never`, as the pre-made script has data that is not encrypted and therefore incompatible with your encryption.
 
 # Using REVERSE PROXY and SSL certificates
