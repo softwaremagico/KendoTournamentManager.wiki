@@ -39,3 +39,6 @@ Due to some changes into the database encryption, the database structure has cha
 `createdAt` has type timestamp.
 
 `updatedAt` has type timestamp.
+
+
+An example of a script for migrating from `2.14.1` to `2.14.2` on a PostgreSQL database can been found [here](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/docker/2.14.1_to_2.14.2.postgres).
