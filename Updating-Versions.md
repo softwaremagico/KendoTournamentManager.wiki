@@ -5,7 +5,7 @@ Due to some changes into the database encryption, the database structure has cha
 
 **Table 'duels'**
 
-`startedAt` has type Date.
+`startedAt` has type timestamp.
 
 `finishedAt` has type Date.
 
@@ -36,6 +36,6 @@ Due to some changes into the database encryption, the database structure has cha
 
 **All Tables**
 
-`createdAt` has type Date.
+`createdAt` has type timestamp.
 
-`updatedAt` has type Date.
+`updatedAt` has type timestamp.
