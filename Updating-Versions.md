@@ -47,4 +47,4 @@ An example of a script for migrating from `2.14.1` to `2.14.2` on a PostgreSQL d
 
 ### Users
 
-The way that a user logins into the system has been changed and new data is required. Please, remove any user on the `authenticated_users` table (and therefore, remove any role on `authenticated_user_roles`). Generate them using the frontend.
+The way that a user logins into the system has been changed and new data is required. Please, remove any user on the `authenticated_users` table (and therefore, remove any role on `authenticated_user_roles`). Generate them again using the frontend as described [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access).
