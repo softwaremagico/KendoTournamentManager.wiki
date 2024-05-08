@@ -8,6 +8,8 @@
 
 # [Updating version](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions)
 
+* [2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
+
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
 * [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
