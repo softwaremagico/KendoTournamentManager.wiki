@@ -1,10 +1,28 @@
+On this software we call a tournament any kind of confrontation where multiple teams (composed by one or more competitors) fight each other. The tournament can have different rules and shapes: league, championship, kachinuki, ...
+
 # How to define a tournament
+
+Adding a tournament is quick and easy. Select the option `Competitions` on the top menu to navigate to the tournaments' view. Here, as usual, press the `+` icon to add a new tournament.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueGeneration.gif" width="800" alt="League Generation"> 
 </p>
 
 ## Types of tournament
+
+There are multiple kinds of tournaments. You can select any of them depending on your needs.
+
+### Championship
+Championship is the typical tournament bracket, where you have multiple groups. From each group a winner will advance in a tree, fighting other teams that cross it in any branch. On the top of the tree you have the final match, where a champion will be selected.
+
+
+
+### League
+This tournament is in a fight 
+
+### Loop
+### Kachinuki
+### Custom
 
 ### Tournament options
 
