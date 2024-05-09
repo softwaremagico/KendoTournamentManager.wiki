@@ -33,10 +33,10 @@
 
 * [Matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
 
-* [Tournament execution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md)
-   * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md#scores)
-   * [Draw resolution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md#draw-resolution)
-   * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md#timer)
+* [Tournament execution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution)
+   * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores)
+   * [Draw resolution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#draw-resolution)
+   * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer)
 
 * Statistics
    * Tournament statistics
