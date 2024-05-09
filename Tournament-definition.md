@@ -121,12 +121,4 @@ When you assign a competitor into a team, the role cannot be changed. And if a t
 You have an option to download all defined teams as a PDF, a sheet in a format that you can print. 
 
 
-# Match generation
-
-Depending on the selected tournament type, the match generation can vary. But always the idea is the same: select some team order, and apply an algorithm that will generate the matches needed for the tournament. 
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MatchGeneration.gif" width="800" alt="Match generation"> 
-</p>
-
 
