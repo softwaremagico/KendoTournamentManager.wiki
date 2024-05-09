@@ -1,13 +1,16 @@
 # Customizing the application
 
-On the file `docker/.env` you can customize easily some properties described [on the configuration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries#configuration). Please, take a look on the next sections to understand what can/must be changed:
+On the file `docker/.env` you can customize easily some properties
+described [on the configuration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries#configuration).
+Please take a look at the next sections to understand what can/must be changed:
 
 ## Domain
 
 ### Using localhost
 
-You can deploy the application in your desktop computer for testing it also with docker. It is not recommended for a real environment but
-is an easy way to check the state of the art of this application and if it fits to your needs or not.
+You can deploy the application in your desktop computer for testing it also with docker.
+It is not recommended for a real environment but is an easy way to check the state of the art on this application and if
+it fits to your needs or not.
 
 On `docker/.env` set:
 
@@ -23,9 +26,9 @@ they are not available for localhost domain.
 
 ### Using a custom domain
 
-By default, I am assuming that you are deploying this application as a docker container on a server on the cloud. That
-means that probably you already have a domain that you must set on the application. Please, update `machine_domain`
-variable on `docker/.env` to match your existing domain.
+By default, I am assuming that you are deploying this application as a docker container on a server in the cloud.
+That means that probably you already have a domain that you must set on the application.
+Please, update `machine_domain` variable on `docker/.env` to match your existing domain.
 
 ```
 machine_domain=mydomain.com
@@ -34,7 +37,12 @@ machine_domain=mydomain.com
 protocol=https
 ``` 
 
-Parameter `protocol` is assuming that you have also an SSL certificate. If is not the case, please change to `http`. I recommend you to use a `https` protocol with a certificate. If you do not have a certificate, please take a look on [Let's Encrypt](https://letsencrypt.org). Check section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
+Parameter `protocol` is assuming that you have also an SSL certificate.
+If is not the case, please change to `http`.
+I recommend you to use a `https` protocol with a certificate.
+If you do not have a certificate, please take a look at [Let's Encrypt](https://letsencrypt.org).
+Check
+section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
 ## Using a different database engine.
 
@@ -55,16 +63,28 @@ Variable `jwt_secret` is used for encrypting JWT token related to the REST API a
 using the default one. If `jwt_secret` is left empty, the system will generate a random one on start. Random is more
 secure, but any user will be forced to log in into the system again if the server is restarted.
 
-Variable `database_encryption_key` will encrypt some personal data information that is stored on database, to ensure a higher level of privacy. If you want to check the content of your database using any other external software, please leave this variable with a blank value.
-Otherwise, change the default value to any other that only you know. Remember that if you set your database to be encrypted, the property `database_populate_default_data` must be set to `never`, as the pre-made script has data that is not encrypted and therefore incompatible with your encryption.
+Variable `database_encryption_key` will encrypt some personal data information stored on a database, to ensure a
+higher level of privacy.
+If you want to check the content of your database using any other external software, please leave this variable with a
+blank value.
+Otherwise, change the default value to any other that only you know.
+Remember that if you set your database to be encrypted, the property `database_populate_default_data` must be set
+to `never`, as the pre-made script has data that is
+not encrypted and therefore incompatible with your encryption.
 
 # Using REVERSE PROXY and SSL certificates
 
-Currently we are using Traefik that handles the SSL certificate generation. No extra action is needed if you have your own domain. Wait for a few minutes and ensure that your domain is redirected to this application and Traefik will handle it. 
+Currently, we are using Traefik that handles the SSL certificate generation.
+No extra action is needed if you have your own domain.
+Wait for a few minutes and ensure that your domain is redirected to this application and Traefik will handle it.
 
 ### Changing Traefik dashboard password
 
-Remember that you can check the Traefik status accessing to its dashboard. By default, is protected by user `admin` and password `0b186336d5`. I recommend to change it as soon as possible. For this purpose, you can use `htpasswd` tool on an Unix system:
+Remember that you can check the Traefik status accessing to its dashboard.
+By default, is protected by user `admin` and password `0b186336d5`.
+I recommend changing it as soon as possible.
+For this purpose, you can use `htpasswd` tool on a
+Unix system:
 
 ```
 echo $(htpasswd -nB user) | sed -e s/\\$/\\$\\$/g
@@ -80,4 +100,6 @@ obtained from the value obtained on the previous step:
   - "traefik.http.middlewares.auth.basicauth.users=admin:<<put here your new hashed password>>"
 ```
 
-Regenerate the docker container with a `docker-compose build --no-cache kendo-tournament-rproxy && docker-compose up -d kendo-tournament-rproxy` and the new password will be used. 
+Regenerate the docker container with
+a `docker-compose build --no-cache kendo-tournament-rproxy && docker-compose up -d kendo-tournament-rproxy` and the new
+password will be used. 

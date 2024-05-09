@@ -1,4 +1,4 @@
-The project is divided in two parts frontend and backend. Each one must been compiled and run separately.
+The project is divided in two parts frontend and backend. Each one must be compiled and run separately.
 
 # Frontend
 
@@ -23,7 +23,7 @@ Run `ng serve` for a dev server. Open a browser and navigate to `http://localhos
 ## Build
 
 Run `ng build` to build the project (or `ng build --configuration=production`). The build artifacts will be stored in
-the `dist/` directory. This folder is the one you need to deploy on a standard web server (apache, nginx, ...). Nothing special is required as the `dist` folder only includes `html` and `javascript` files that will been run in your browser. 
+the `dist/` directory. This folder is the one you need to deploy on a standard web server (apache, nginx, ...). Nothing special is required as the `dist` folder only includes `html` and `javascript` files that will be run in your browser. 
 
 
 

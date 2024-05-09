@@ -1,6 +1,6 @@
 # Installation
 
-There are three different ways of installing this application. Depending on your needs you can choose the one you need:
+There are three different ways of installing this application. Depending on your needs, you can choose the one you need:
 
 * [Installing from source code.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-from-source-code)
 * [Installing from release binaries.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries)
