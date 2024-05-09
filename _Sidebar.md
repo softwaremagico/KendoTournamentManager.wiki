@@ -31,7 +31,7 @@
    * [Assigning roles to people](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles)
    * [Team creation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
 
-* [Match generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
+* [Matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
 
 * [Tournament execution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md)
    * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution.md#scores)
