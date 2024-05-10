@@ -8,14 +8,14 @@
 
 # [Updating version](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions)
 
-* [2.14.1 to 2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
+* [From 2.14.1 to 2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
 * [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 * [Adding and running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 
-# Extensive guide
+# [Extensive guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 * [First access](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 
 * [Controls](https://github.com/softwaremagico/KendoTournamentManager/wiki/Controls)
@@ -32,6 +32,10 @@
    * [Team creation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
 
 * [Matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
+   * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#league)
+   * [Kachinuki](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#kachinuki)
+   * [Loop](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#loop)
+   * [Championship](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#championship)
 
 * [Tournament execution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution)
    * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores)
