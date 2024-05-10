@@ -82,12 +82,45 @@ Feel free to stop at any time and look at the competitor's ranking to see the cu
 ### Draw resolution
 
 Remember that you can change the consequences of a draw match with the setting that is available when generating the
-order. 
+order.
 By default, if a match has no winner, both teams are disqualified. But you can change the behaviour and define
 that the *king* must win to remain on the shiaijo, or the opposite, the *king* must lose to be disqualified.
 
 # Loop
 
+A loop tournament is when one competitor fights against all the other competitors without resting. More exhausting than
+kachinuki, the idea is to improve the endurance of the competitor and his ability to save energy.
+Here the order is from the more experienced competitor to the less experienced competitor, specially if
+avoiding `repeated matches option` is enabled.
 
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
+</p>
+
+The number of matches is double compared to a league: $(t*(t-1)).
+
+### Avoiding repeated matches
+
+If this option is enabled, a team will only fight against another team one time.
+That means that the first team to enter into the shiaijo is the one that will perform more consecutive matches, and the
+last one will no perform any consecutive match.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LoopLimited.gif" width="800" alt="Match generation"> 
+</p>
+
+With this option enabled, the number of matches is the same as a league: $(t*(t-1))/4.
+Only the distribution of the teams is changed.
 
 # Championship
+
+# Custom
+
+A custom tournament is a tournament where you only can add matches manually. No algorithm is involved in the tournament
+generation.
+This option is useful if you want to create any tournament that is not represented on this software.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Custom.gif" width="800" alt="Match generation"> 
+</p>
+
