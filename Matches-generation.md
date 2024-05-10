@@ -84,4 +84,10 @@ Feel free to stop at any time and look at the competitor's ranking to see the cu
 Remember that you can change the consequences of a draw match with the setting that is available when generating the
 order. 
 By default, if a match has no winner, both teams are disqualified. But you can change the behaviour and define
-that the *king* must win to remain on the shiaijo, or the opposite, the king must lose to be disqualified.
+that the *king* must win to remain on the shiaijo, or the opposite, the *king* must lose to be disqualified.
+
+# Loop
+
+
+
+# Championship
