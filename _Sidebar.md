@@ -15,7 +15,7 @@
 * [Data registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 * [Adding and running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide#adding-and-running-a-tournament)
 
-# Extensive guide
+# [Extensive guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 * [First access](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access)
 
 * [Controls](https://github.com/softwaremagico/KendoTournamentManager/wiki/Controls)
