@@ -180,8 +180,14 @@ These changes are also represented on the tournament tree.
 
 If you prefer, you can define that two teams are selected as the winners from the first level groups.
 Press the corresponding button, and you can alternate between:
-only the first team from the ranking will pass to the next group, or the first and the second will pass to the next
+, or the first and the second will pass to the next
 level.
+
+**One winner** Only the first team from the ranking will pass to the next level.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/oneWinner.png">
+
+**Two winners** The first and the second team from the rankin will pass to the next level.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/twoWinners.png">
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TwoWinners.gif" width="800" alt="Match generation"> 
@@ -191,7 +197,7 @@ As you can see in the previous image, the tree structure changes depending on if
 The number of winners selected is shown directly in the icon of the button, and the second winner will be moved into the
 group connected by the dashed arrow.
 
-# Custom
+# Custom Tournament
 
 A custom tournament is a tournament where you only can add matches manually. No algorithm is involved in the tournament
 generation.
