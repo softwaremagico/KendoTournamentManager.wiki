@@ -189,6 +189,8 @@ level.
 **Two winners** The first and the second team from the rankin will pass to the next level.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/twoWinners.png">
 
+On the next image you can see an example switching between one and two winners:
+
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TwoWinners.gif" width="800" alt="Match generation"> 
 </p>
