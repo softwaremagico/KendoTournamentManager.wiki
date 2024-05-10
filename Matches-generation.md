@@ -180,8 +180,6 @@ These changes are also represented on the tournament tree.
 
 If you prefer, you can define that two teams are selected as the winners from the first level groups.
 Press the corresponding button, and you can alternate between:
-, or the first and the second will pass to the next
-level.
 
 **One winner** Only the first team from the ranking will pass to the next level.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/oneWinner.png">
