@@ -34,6 +34,8 @@
 * [Matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
    * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#league)
    * [Kachinuki](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#kachinuki)
+   * [Loop](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#loop)
+   * [Championship](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#championship)
 
 * [Tournament execution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution)
    * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores)
