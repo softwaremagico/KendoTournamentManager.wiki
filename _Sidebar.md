@@ -8,7 +8,7 @@
 
 # [Updating version](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions)
 
-* [2.14.1 to 2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
+* [From 2.14.1 to 2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
