@@ -62,3 +62,26 @@ Here you can see an example of execution:
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
 </p>
+
+# Kachinuki
+
+On kachinuki mode, you need to select the order of the teams that will fight.
+Traditionally, the order is from the less experienced competitor to the most experienced competitor, but you can do in
+the way that you want.
+
+When you define the order, only one match will be generated, as the next ones will depend on the result from the
+previous one.
+Finish the match and the next one will appear.
+Matches will be generated forever, repeating the order of the teams if needed.
+Feel free to stop at any time and look at the competitor's ranking to see the current score.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Kachinuki.gif" width="800" alt="Match generation"> 
+</p>
+
+### Draw resolution
+
+Remember that you can change the consequences of a draw match with the setting that is available when generating the
+order. 
+By default, if a match has no winner, both teams are disqualified. But you can change the behaviour and define
+that the *king* must win to remain on the shiaijo, or the opposite, the king must lose to be disqualified.
