@@ -69,7 +69,7 @@ On kachinuki mode, you need to select the order of the teams that will fight.
 Traditionally, the order is from the less experienced competitor to the most experienced competitor, but you can do in
 the way that you want.
 
-**Tip:** You can use the `wizard` button and will set the teams in ascending order depending on the statistics from the
+> **Tip:** You can use the `wizard` button and will set the teams in ascending order depending on the statistics from the
 members of the team.
 From teams with worse statistics to teams with better statistics.
 
@@ -97,13 +97,13 @@ kachinuki, the idea is to improve the endurance of the competitor and his abilit
 Here the order is from the more experienced competitor to the less experienced competitor, specially if
 avoiding `repeated matches option` is enabled.
 
-**Tip:** You can use the `wizard` button and will set the teams in descending order depending on the statistics from the
-members of the team.
-From teams with better statistics to teams with worse statistics.
-
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
 </p>
+
+> **Tip:** You can use the `wizard` button and will set the teams in descending order depending on the statistics from the
+members of the team. 
+From teams with better statistics to teams with worse statistics.
 
 The number of matches is double compared to a league: $(t*(t-1)).
 
