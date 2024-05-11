@@ -169,8 +169,14 @@ into the team name.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamCreation.gif" width="800" alt="Team generation"> 
 </p>
 
-You have two extra options, a wizard that will generate the teams for you. The wizard will use the statistics of the
-software for generating balanced teams. The other option is a random button that will generate complete random teams.
+You have two extra options, a `wizard` button that will generate the teams for you.
+The other option is a `random` button that will generate complete random teams.
+
+> **Tip:** The `wizard` button will generate the teams for you.
+> If the tournament only allows teams with one member, > will generate the teams,
+> assigning to the team name the name of the competitor.
+> If the tournament allows bigger teams,
+> will try to generate balanced teams based on the statistics of each competitor.
 
 When you assign a competitor into a team, the role cannot be changed. And if a team is already assigned to a match, the
 team cannot be changed neither.
