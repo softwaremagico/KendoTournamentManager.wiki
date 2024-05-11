@@ -69,6 +69,10 @@ On kachinuki mode, you need to select the order of the teams that will fight.
 Traditionally, the order is from the less experienced competitor to the most experienced competitor, but you can do in
 the way that you want.
 
+**Tip:** You can use the `wizard` button and will set the teams in ascending order depending on the statistics from the
+members of the team.
+From teams with worse statistics to teams with better statistics.
+
 When you define the order, only one match will be generated, as the next ones will depend on the result from the
 previous one.
 Finish the match and the next one will appear.
@@ -92,6 +96,10 @@ A loop tournament is when one competitor fights against all the other competitor
 kachinuki, the idea is to improve the endurance of the competitor and his ability to save energy.
 Here the order is from the more experienced competitor to the less experienced competitor, specially if
 avoiding `repeated matches option` is enabled.
+
+**Tip:** You can use the `wizard` button and will set the teams in descending order depending on the statistics from the
+members of the team.
+From teams with better statistics to teams with worse statistics.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
