@@ -162,6 +162,9 @@ On your left, all participants that have the competitor's role are available.
 You can drag and drop to the teams. A team will have multiple positions that allow you to define the member order on the
 team. Please drop the competitor into the desired order of the team.
 
+> **Tip:** It is not needed that all teams has the same size, but for a team that lacks some members will be harder to
+> win.
+
 On your right, you have the teams. You can add extra teams if needed, remove teams or change the team's name by clicking
 into the team name.
 

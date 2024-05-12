@@ -1,24 +1,49 @@
 # Scores
 
+When all matches are ready, and the tournament is started, you need to take notes of all the scores that will be
+performed.
+Adding a score is as simple as selecting the correct place for a score with your mouse (or finger in a
+touchscreen) and selecting from a menu the score.
+
+For adding faults, you have a small rectangle very close to the score.
+Clicking on there will pop up a different menu, with the option to add a fault.
+If two faults are added, a hansoku point will be automatically added to the opposite competitor.
+
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Scores.gif" width="800" alt="Scores"> 
 </p>
 
+# Advancing on the matches
+
+After the time is over or one competitor has performed two points, the match must be finished. Press the `finis` button
+to finish the match and automatically select on the next one.
+
+**Finish** Finishes the selected match.
+The selected match will be marked as over.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/finishFight.png">
+
+> **Tip:** You can also finish a match pressing the `[Enter]` key from your keyboard.
+
+If two competitors have the same score when the fight is over, the system will automatically mark the match with an 'X'.
+
+If for any reason you have finished a fight but you want to undo the action, press the `finish` button again and will
+remove the finished status.
+
 # Draw resolution
 
 In some tournaments, such as league or championship, a winner is needed.
-Therefore, if two teams have the same score and are in the first position from a league,
+Therefore, if two teams have the same ranking and are in the first position from a league
 or in a group from a championship, an extra fight must be generated to have a clear winner.
 
-When all involved matches are over, and the ranking window is shown, an option to generate extra fights to solve any tie
+When all involved matches are over and the ranking window is shown, an option to generate extra fights to solve any tie
 that is present will be available.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Undraw.gif" width="800" alt="Undraw"> 
 </p>
 
-Select a representative from both teams, that will fight in an extra fight. Only one point is needed to solve the draw
-score;
+Select a representative from both teams that will fight in an extra fight.
+Only one point is needed to solve the draw score;
 therefore, the match is represented slightly different from a standard one.
 
 > **Tip:** These extra fights for resolving a tie result, does not count for the statistics from a competitor in the
@@ -33,8 +58,42 @@ The system will help you to generate all of them.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MultiplesUndraw.gif" width="800" alt="Multiples Undraw"> 
 </p>
 
-On the previous example, all teams are involved in a draw situation. 
-Then a combination of fights is generated. 
+On the previous example, all teams are involved in a draw situation.
+Then a combination of fights is generated.
 Note that after solving these draw fights still a new draw result exists, new fights will be generated.
 
 # Timer
+
+This software has included a timer.
+Press the `timer` button to user it.
+
+**Timer** Open or close the timer for a match.
+A timer prepared for the selected match will be shown.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/timer.png">
+
+The default duration of match will appear. But you have some controls for adding or subtracting time.
+Giving you some extra flexibility.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Timer.gif" width="800" alt="Timer from a match"> 
+</p>
+
+Also, the timer has different colors, depending on the closer the time is to `00:00` the digits will change to yellow or
+red, to aware you how close you are for the end of the match.
+When finishing a match, the time is also stored with it.
+You can go back to any match to see the timer. And putting your mouse over a score will provide the time information for
+this score.
+
+> **Tip:** You can start/stop the timer pressing the `[Space]` key from your keyboard. Also, you can use `[Enter]` to
+> finish the match.
+
+If the time of a match finishes, you will hear an alarm to advise you.
+
+You can change the position of the timer at any moment.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MovingTimer.gif" width="800" alt="Timer from a match"> 
+</p>
+
+If you use this timer, some extra statistics will be generated for the competitors, as the system will be aware of the
+match duration, scoring time, etc. 
