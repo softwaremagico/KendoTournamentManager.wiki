@@ -1,3 +1,23 @@
+# Colors and team position
+
+This application by default assumes that you will be in front of the main referee.
+Then the red team would be on your left, and the white team will be on your right.
+But in some cases, this is not possible, and you have a different angle in the shiaijo.
+The software allows you to customize the view, and change the team and/or color positions.
+
+**Swap colors** Allows you to exchange the red and white colors.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapColors.png">
+
+**Swap teams** Allows you to invert the position of the teams from left to right.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapTeams.png">
+
+Play with both buttons until you find a visualization where you feel more comfortable.
+These changes are only visual changes and do not affect the internal data stored.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingElements.gif" width="800" alt="Swapping Elements"> 
+</p>
+
 # Scores
 
 When all matches are ready, and the tournament is started, you need to take notes of all the scores that will be
@@ -89,7 +109,7 @@ this score.
 
 If the time of a match finishes, you will hear an alarm to advise you.
 
-You can change the position of the timer at any moment. 
+You can change the position of the timer at any moment.
 Drag with your mouse or finger the two horizontal bars at the top of the timer to change the position.
 
 <p align="center">
