@@ -89,7 +89,8 @@ this score.
 
 If the time of a match finishes, you will hear an alarm to advise you.
 
-You can change the position of the timer at any moment.
+You can change the position of the timer at any moment. 
+Drag with your mouse or finger the two horizontal bars at the top of the timer to change the position.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MovingTimer.gif" width="800" alt="Timer from a match"> 
