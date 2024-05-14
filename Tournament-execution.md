@@ -33,6 +33,11 @@ If two faults are added, a hansoku point will be automatically added to the oppo
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Scores.gif" width="800" alt="Scores"> 
 </p>
 
+> **Tip:** you can put the scores from outside to inside, or from center to outside.
+> There is no difference for the system.
+> The first one is the most standard way to do it, and the one suggested by the European Kendo Federation, the second
+> one is the one that is shown in several examples here.
+
 # Advancing on the matches
 
 After the time is over or one competitor has performed two points, the match must be finished. Press the `finis` button
