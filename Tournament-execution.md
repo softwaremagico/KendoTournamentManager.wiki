@@ -18,6 +18,25 @@ These changes are only visual changes and do not affect the internal data stored
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingElements.gif" width="800" alt="Swapping Elements"> 
 </p>
 
+### Change team members order
+
+There is another action to customize your fights that allows you to change a team's member order meanwhile the
+tournament is executed.
+This option is not standard and must not be used in official tournaments, but can be useful in a training tournament of
+your club.
+
+**Swap members** Allows you to change the member order in a team.
+<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapMembers.png">
+
+Using this option will change the member's order for all the next matches.
+But not for the matches that have already finished.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingMembers.gif" width="800" alt="Swapping Members"> 
+</p>
+
+
+
 # Scores
 
 When all matches are ready, and the tournament is started, you need to take notes of all the scores that will be
