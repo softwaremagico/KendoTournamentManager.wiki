@@ -35,8 +35,6 @@ But not for the matches that have already finished.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingMembers.gif" width="800" alt="Swapping Members"> 
 </p>
 
-
-
 # Scores
 
 When all matches are ready, and the tournament is started, you need to take notes of all the scores that will be
@@ -59,8 +57,8 @@ If two faults are added, a hansoku point will be automatically added to the oppo
 
 # Advancing on the matches
 
-After the time is over or one competitor has performed two points, the match must be finished. Press the `finis` button
-to finish the match and automatically select on the next one.
+After the time is over or one competitor has performed two points, the match must be finished.
+Press the `finish` button to finish the match and automatically select on the next one.
 
 **Finish** Finishes the selected match.
 The selected match will be marked as over.
@@ -70,8 +68,18 @@ The selected match will be marked as over.
 
 If two competitors have the same score when the fight is over, the system will automatically mark the match with an 'X'.
 
-If for any reason you have finished a fight but you want to undo the action, press the `finish` button again and will
+If for any reason you have finished a fight, but you want to undo the action, press the `finish` button again and will
 remove the finished status.
+
+### Filtering
+
+As other views from the software, you have an option for filtering the matches.
+Type any letters and all matches where a competitor matches the filter by name or lastname, or the team name, or the
+club name, will be shown.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Filtering.gif" width="800" alt="Filtering a match"> 
+</p>
 
 # Draw resolution
 
@@ -129,7 +137,8 @@ You can go back to any match to see the timer. And putting your mouse over a sco
 this score.
 
 > **Tip:** You can start/stop the timer pressing the `[Space]` key from your keyboard. Also, you can use `[Enter]` to
-> finish the match.
+> finish the match. If you press `[Home]` or `[Backspace]` key the timer will be reset. And if you press `[Esc]` key,
+> the timer will be closed.
 
 If the time of a match finishes, you will hear an alarm to advise you.
 
