@@ -46,9 +46,10 @@
    * Tournament statistics
    * Club ranking
    * Participants global statistics
+     * Competitor's fights
    * Participants ranking
 
-* Sheets to be used in your tournaments
+* Sheets to help you in your tournaments
    * Club list
    * Team list
    * Fights sheets and fights results
