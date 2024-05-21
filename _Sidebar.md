@@ -42,7 +42,7 @@
    * [Draw resolution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#draw-resolution)
    * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer)
 
-* Statistics
+* [Statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics)
    * Participants ranking
    * Club ranking
    * Tournament statistics
