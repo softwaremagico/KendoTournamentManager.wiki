@@ -46,7 +46,7 @@ But there are other advantages:
   Not only you can get the statistics for a single tournament, but also you have access to global statistics by
   participant.
 
-* You can increase the participation of people in your events, as now feedback is provided.
+* You can increase the participation from people in your events, as now feedback is provided.
   Also, you can use this data to generate a more competitive area where people can compare to each other.
 
 ## What is required to run this tool?
