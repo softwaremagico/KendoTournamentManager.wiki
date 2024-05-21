@@ -47,7 +47,7 @@
    * [Club ranking](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Club-ranking)
    * [Tournament statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics)
    * [Participants statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics)
-     * [Achievements] (https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements)
+     * [Achievements](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements)
      * [Competitor's fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights)
 
 * Sheets to help you in your tournaments
