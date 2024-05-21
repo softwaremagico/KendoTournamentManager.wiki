@@ -43,11 +43,11 @@
    * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer)
 
 * [Statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics)
-   * Participants ranking
-   * Club ranking
-   * Tournament statistics
-   * Participants global statistics
-     * Competitor's fights
+   * [Participants ranking](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking)
+   * [Club ranking](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Club-ranking)
+   * [Tournament statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics)
+   * [Participants statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics)
+     * [Competitor's fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights)
 
 * Sheets to help you in your tournaments
    * Club list
