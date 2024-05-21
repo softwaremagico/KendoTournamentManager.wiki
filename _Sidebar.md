@@ -50,7 +50,7 @@
      * [Achievements](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements)
      * [Competitor's fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights)
 
-* Sheets to help you in your tournaments
+* Sheets to support you in your tournaments
    * Club list
    * Team list
    * Fights sheets and fights results
