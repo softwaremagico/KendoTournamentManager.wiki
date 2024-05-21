@@ -17,7 +17,7 @@ with the effort of adapting it to more modern technologies.
 The new architecture allows the deployment of this tool as a web application -rather than a desktop application-
 allowing some advantages such as better compatibility between
 devices, as now can be used in any Android/iOS through a browser.
-It Also improves the scoring synchronization between multiple devices as now everything can be centralized into the
+It Also improves the scoring synchronization between multiple devices as now everything is centralized into the
 cloud.
 
 ## What is Kendo Tournament Manager v2 for?
@@ -33,28 +33,28 @@ Mainly, it will help you to avoid using any homemade paper sheets, as now with a
 at anywhere and any moment your preferred scoring system.
 But there are other advantages:
 
-* You save a lot of time when creating a private tournament in your club, as can be prepared in less than 2 minutes if
-  all
+* You save a lot of time when creating a private tournament in your club, as can be [prepared](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition) in less than 2 minutes if all
   participants are already on the database.
 
-* And you save also time meanwhile the tournament is running, as you can update scores with one click using your tablet.
+* And you save also time meanwhile the tournament is running, as you can update [scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores) with one click using your tablet.
 
-* Scoring and rankings are automatically calculated, that can be a little annoying with medium and big size tournaments.
+* Scoring and [rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking) are automatically calculated, that can be a little annoying in a medium or big size tournaments.
 
-* You get tracking the progression of your club members, as multiple statistics are provided -individually or by
-  team-.
-  Not only you can get the statistics for a single tournament, but also you have access to global statistics by
+* You get tracking the progression of your club members, as multiple [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics) are provided -individually or by team-.
+  Not only you can get the statistics for a [single tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics), but also you have access to [global statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) by
   participant.
 
 * You can increase the participation from people in your events, as now feedback is provided.
   Also, you can use this data to generate a more competitive area where people can compare to each other.
+
+* A [gamification idea](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements) is included to increase participation of people. 
 
 ## What is required to run this tool?
 
 Unfortunately, cloud applications need a minimum skills on deploying applications on a server.
 Search in your club if somebody has these skills and if they are familiar with the concepts about server, clouds, and
 web applications.
-This is a standard web application, and if somebody has a little of experience with them, you can install it easily.
+This is a standard web application, and if somebody has a little of experience with them, he/she can install it easily.
 
 Also, you need some hardware.
 A server is needed that must be connected to the internet with a domain or at least a public IP.
