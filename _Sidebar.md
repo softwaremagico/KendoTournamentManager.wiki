@@ -51,11 +51,12 @@
      * [Competitor's fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights)
 
 * [Sheets to support your tournaments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets)
-   * Club list
-   * Team list
-   * Fights sheets and fights results
-   * Rankings
-   * Accreditation generation
+   * [Club list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Club-List)
+   * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Team-List)
+   * [Fights sheets](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Fights-Sheets)
+   * [Fights results](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Fights-Results)
+   * [Rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Ranking)
+   * [Accreditation generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations)
    * [Publishing on a webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Publishing-your-tournament's-results-on-a-Webpage)
 
 * Full Examples
