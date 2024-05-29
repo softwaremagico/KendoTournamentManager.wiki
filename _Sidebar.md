@@ -56,6 +56,7 @@
    * Fights sheets and fights results
    * Rankings
    * Accreditation generation
+   * [Publishing on a webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Publishing-your-tournament's-results-on-a-Webpage)
 
 * Full Examples
    * League
