@@ -49,6 +49,11 @@ select the download button that appears on the top menu.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightList.gif" width="800" alt="Fight List"> 
 </p>
 
+> **Tip:** On the tournaments that matches are generated meanwhile the tournament is progressing, you must print the
+> list each time the tournament matches are updated.
+> I.e., on a championship the system will only show the matches on the second level of the tree, 
+> when the first level is over.
+
 ## Fights Results
 
 Similar to the previous one, if you generate the sheet when the tournament is over, the PDF will include all results
