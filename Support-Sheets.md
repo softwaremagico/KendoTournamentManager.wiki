@@ -1,5 +1,17 @@
 # Sheets to support your tournaments
 
+## Club List
+
+## Team List
+
+## Fights Sheets
+
+## Fights Results
+
+## Ranking
+
+## Accreditations
+
 # Publishing your tournament's results on a Webpage
 
 If you have a webpage based on Wordpress, Joomla or similar, you can easily generate the code to show the results of
