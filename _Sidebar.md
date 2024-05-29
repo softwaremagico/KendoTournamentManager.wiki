@@ -59,8 +59,8 @@
    * [Accreditation generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations)
    * [Publishing on a webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Publishing-your-tournament's-results-on-a-Webpage)
 
-* Full Examples
-   * League
-   * League with a final match
-   * Tournament event
+# Full Examples
+* League
+* League with a final match
+* Tournament event
 
