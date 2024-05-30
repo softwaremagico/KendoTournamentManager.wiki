@@ -1,24 +1,25 @@
 # Adding new clubs to the system
 
-First of all, you need to create one or more clubs.
-If you are going to use the application only for internal use, adding here your club will be enough.
-But if you want to use the application for a tournament, you will need to add any other clubs that participate in it.
+To begin, the first step is to establish one or more clubs.
+If you plan on using the application internally, creating your own club is enough.
+However, if you intend to use the application for a tournament, you must include any other participating clubs.
 
-A club groups participants (and competitors).
-This is useful mainly due to some statistics can be generated at club level, allowing you to compare the performance
-between different clubs.
+A club serves as a way to organize participants and competitors.
+This becomes particularly beneficial because it allows for the generation of statistics at the club level,
+enabling performance comparisons between different clubs.
 
-For creating a club, is as simple as going to the `Registry` option on the main menu, and select later `Clubs` on the
-secondary menu.
-This option will navigate to the clubs view, where you can add, delete or modify any club.
+Creating a club is straightforward.
+Access the `Registry` option in the main menu and then choose 'Clubs' from the secondary menu.
+This selection will direct you to the clubs view where you can add, remove, or edit any club as
+needed.
 
 <img align="middle" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CreatingClub.gif" width="800" alt="Creating a club"> 
 
-When creating a club, populate the data with the desired one.
-As all fields are auto-explanatory, I will not go into details.
+When setting up a club, input the data as needed.
+The fields are self-explanatory, so specific details are not necessary.
 
-### What to do if a competitor changes from one existing club to a different one.
+### What to do if a competitor switches from one established club to another.
 
-If you face the case when a competitor moves from one club to any other club for any reason, my recommendation is that
-you generate it as a new participant on the second club.
-This will prevent for mixing statistics from one club to another one. 
+In the event that a competitor transitions from one club to another for any reason,
+it is advisable to register them as a new participant in the second club.
+This practice ensures that statistics remain distinct and do not get mixed up between the two clubs.

@@ -2,70 +2,82 @@
 
 # What is Kendo Tournament Manager v2?
 
-Kendo Tournament Manager v2 is the final tool for handling all your kendo tournament information in one single place.
-Designed for small to big size tournaments, it allows you to handle any kind of event that you can imagine for your
-kendo club.
-Including experience from several fighting structures that we had experienced in the last 15 years, the previous version
-of this software.
-The goal is to have enough flexibility to be at the service of your club, and not the other way around.
+Kendo Tournament Manager v2 is a versatile tool suitable for tournaments of various sizes, designed to streamline event
+organization for kendo clubs.
+Drawing on experience gained from diverse competition structures over the past 15 years, this software's previous
+version has been refined to offer enhanced flexibility, prioritizing seamless integration with your club's specific
+needs.
 
 ## History of Kendo Tournament Manager v2
 
-This tool is a complete rebuild from the old tool Kendo Tournament
-Generator [[1]](https://sourceforge.net/projects/kendotournament/files/) [[2]](https://github.com/softwaremagico/KendoTournament)
-with the effort of adapting it to more modern technologies.
-The new architecture allows the deployment of this tool as a web application -rather than a desktop application-
-allowing some advantages such as better compatibility between
-devices, as now can be used in any Android/iOS through a browser.
-It Also improves the scoring synchronization between multiple devices as now everything is centralized into the
-cloud.
+The history of Kendo Tournament Manager v2 traces back to its predecessor, the Kendo Tournament
+Generator [[1]](https://sourceforge.net/projects/kendotournament/files/) [[2]](https://github.com/softwaremagico/KendoTournament).
+This latest version represents a complete reconstruction, leveraging modern technologies to transform it into a web
+application rather than a desktop one.
+This transition offers several advantages, including improved device compatibility and synchronization capabilities
+across different platforms through centralized cloud storage.
 
 ## What is Kendo Tournament Manager v2 for?
 
-If you have some technical skills and want to have a complete platform to handle all your tournaments.
-Also, if you want to handle the statistics of your club members and give some feedback to them -such us global rankings,
-achievements and more- this is the tool you are looking for.
-KTMv2 will help you to track all the events in your club in an easy way, and add a little of gamification to them.
+The Kendo Tournament Manager v2 serves as a comprehensive platform for individuals with technical skills who are seeking
+to efficiently manage all aspects of their tournaments.
+This tool is ideal for those looking to handle club members' statistics and provide them with valuable feedback such
+as global rankings, achievements, and more. By using KTMv2, you can track all events within your club while
+incorporating elements of gamification.
 
 ## Why using Kendo Tournament Manager v2?
 
-Mainly, it will help you to avoid using any homemade paper sheets, as now with a simple digital tablet you can handle
-at anywhere and any moment your preferred scoring system.
-But there are other advantages:
+Primarily, using a digital tablet instead of homemade paper sheets can greatly enhance your ability
+to manage your preferred scoring system conveniently from anywhere and at any time.
+In addition to this key benefit, there are several other advantages:
 
-* You save a lot of time when creating a private tournament in your club, as can be [prepared](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition) in less than 2 minutes if all
-  participants are already on the database.
+- When setting up a private tournament in your club, you can save significant time by preparing it in less than two
+  minutes if all participants are already registered in the database. More information on how to do this can be
+  found [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition).
 
-* And you save also time meanwhile the tournament is running, as you can update [scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores) with one click using your tablet.
+- During the tournament, you can efficiently update scores with just one click on your tablet. Detailed instructions on
+  how to do this can be
+  accessed [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores).
 
-* Scoring and [rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking) are automatically calculated, that can be a little annoying in a medium or big size tournaments.
+- The system automatically calculates scoring
+  and [rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking), which
+  can be particularly helpful in medium to large
+  tournaments where manual calculations could become cumbersome.
 
-* You get tracking the progression of your club members, as multiple [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics) are provided -individually or by team-.
-  Not only you can get the statistics for a [single tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics), but also you have access to [global statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) by
-  participant.
+- You have the advantage of tracking the progress of your club members through
+  various [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics)
+  provided individually
+  or by team. These statistics cover not only single tournament data but also global statistics accessible by
+  participant. For more details, refer
+  to [this link](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics).
 
-* You can increase the participation from people in your events, as now feedback is provided.
-  Also, you can use this data to generate a more competitive area where people can compare to each other.
+- By utilizing these digital tools, you have the potential to increase participation from individuals in your events.
 
-* A [gamification idea](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements) is included to increase participation of people. 
+
+- To enhance participant engagement in your events, feedback can now be collected and utilized to create a more
+  competitive environment where individuals can compare their performance.
+
+- An idea for gamification has been implemented to boost participation levels. You may access this
+  concept [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements).
 
 ## What is required to run this tool?
 
-Unfortunately, cloud applications need a minimum skills on deploying applications on a server.
-Search in your club if somebody has these skills and if they are familiar with the concepts about server, clouds, and
-web applications.
-This is a standard web application, and if somebody has a little of experience with them, he/she can install it easily.
+To operate this tool, proficiency in deploying applications on a server is required for cloud-based applications.
+It is advisable to seek assistance within your club from someone knowledgeable about servers, clouds, and web
+applications.
+This tool functions as a standard web application and can be easily installed by individuals with some experience in the
+field.
 
-Also, you need some hardware.
-A server is needed that must be connected to the internet with a domain or at least a public IP.
-A simple Raspberry Pi device is enough if you have one, or any other solution based on cloud hosting will be
-perfect.
-The solution and the hardware are up to you as we only provide the software here.
-Remember that the server is not required to be hosted in your club.
-Can be in any professional solution or in any home computer that is available
-on-line.
-You will need only a tablet or a laptop to access to the system from your club.
-No special requirements are needed for these client devices apart from having an up-to-date browser.
+Additionally, you will need some hardware resources.
+A server connected to the internet with either a domain or public IP address is necessary.
+A basic Raspberry Pi device suffices if available, or alternatively, any cloud hosting solution
+can be suitable.
+The choice of solution and hardware lies with you as we solely provide the software.
+Note that the server does not have to be hosted within your club;
+it can reside in a professional setting or even on a home computer accessible online.
+
+Accessing the system from your club only requires a tablet or laptop with an up-to-date browser; no specific
+requirements are needed for these client devices apart from browser compatibility.
 
 
 

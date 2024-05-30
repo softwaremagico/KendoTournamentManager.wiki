@@ -1,35 +1,37 @@
 # Sheets to support your tournaments
 
-The software allows you to generate some PDF files with all information needed to manager your tournament if you like to
-use some pen and paper solution.
+The software enables users to create PDF files containing comprehensive information necessary for managing a tournament,
+particularly beneficial for those who prefer using pen and paper methods.
 
-Also, they are good to be printed and posted in the tournament area, to help people to understand the order, teams,
-classification, etc.
+Moreover, these PDFs can be effectively utilized by printing and displaying them in the tournament vicinity to aid
+participants in understanding the schedule, team details, rankings, and other pertinent information.
 
 ## Club List
 
-This sheet gives you a list of all people that are involved in a tournament, sorted by club.
-Also, the role is shown to ensure that everything is correct.
+These documents provide a detailed roster of all individuals involved in the tournament, organized by their respective
+clubs.
+Additionally, each person's role is clearly indicated to ensure accuracy.
 
-To download the PDF with the list of all clubs involved in a tournament.
-Select the desired tournament, go to the option
+To obtain the PDF featuring a list of all clubs participating in the tournament, please select the desired event,
+navigate to the option
 for [assigning roles](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles),
-and click on the `Download` button.
+and proceed by clicking on the `Download` button.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ClubList.gif" width="800" alt="Club List"> 
 </p>
 
-A Pdf is generated that you can print and show to everybody.
+Upon downloading the PDF document, it can be printed out and shared with all relevant parties.
 
 ## Team List
 
-A list of teams with their members.
-You can print and post in a place where all competitors can access, to check the team order, composition, etc.
+Furthermore, there is an option to generate a list of teams along with their members.
+This list can be printed and displayed in a common area accessible to all competitors for reviewing team details such as
+order and composition.
 
-For the generation of this list, select a tournament, click on
+For generating this team list, simply select a tournament, click on
 the [team generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
-button, and press the `Download` button.
+button, and then press `Download` action.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamList.gif" width="800" alt="Team List"> 
@@ -37,27 +39,25 @@ button, and press the `Download` button.
 
 ## Fights Sheets
 
-When the tournament is defined, you can generate a sheet with all defined matches and fights.
-If you generate before the tournament is started, you will have an empty sheet that can be used for populating the
-results using a pen.
+Once the tournament details are finalized, you can generate a document listing all scheduled matches and contests.
+If generated before the start of the tournament, this sheet will remain blank until results are manually entered using a
+pen.
 
-Go to the
-tournaments [matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation) and
-select the download button that appears on the top menu.
+To access this feature for generating match lists within tournaments, kindly navigate
+to [matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation) under
+'tournaments section' and opt for download from the top menu.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightList.gif" width="800" alt="Fight List"> 
 </p>
 
-> **Tip:** On the tournaments that matches are generated meanwhile the tournament is progressing, you must print the
-> list each time the tournament matches are updated.
-> I.e., on a championship the system will only show the matches on the second level of the tree, 
-> when the first level is over.
+> **Tip:** It is advisable to print the updated list of tournament matches as the tournament progresses.
+> As an example, during a championship, the system will display matches at the second level of the tree once the first
+> level is completed.
 
 ## Fights Results
 
-Similar to the previous one, if you generate the sheet when the tournament is over, the PDF will include all results
-from the fights performed.
+Similarly, when generating the report after the tournament concludes, the PDF will contain all fight results.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightResults.gif" width="800" alt="Fight Results"> 
@@ -65,12 +65,13 @@ from the fights performed.
 
 ## Ranking
 
-You can generate the teams' ranking at any moment, but makes only sense to publish it when the tournament is over.
-On this list you can see the teams ordered from up to bottom, where the upper team is the winner of the tournament, and
-the lower one is the team with the lowest score.
-In case of a tie between two teams, the systems use a lexicographic order.
+While it is possible to generate teams' rankings at any point, it is most relevant to publish them upon completion of
+the tournament.
+The ranking displays teams from top to bottom with the winning team at the top and the lowest-scoring team at the
+bottom.
+In cases of a tie between two teams, a lexicographic order is applied.
 
-For generating the teams' ranking, access to the fight view of a tournament and select the button with a cup icon.
+To create teams' rankings, navigate to a tournament's fight view and click on the cup icon button.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamRanking.gif" width="800" alt="Team Ranking"> 
@@ -78,13 +79,12 @@ For generating the teams' ranking, access to the fight view of a tournament and 
 
 ### Competitors Ranking
 
-If you want to give more importance to the competitors, you can also show a ranking with all competitors sorted by the
-performance of the tournament.
-Again, the competitor with more won matches will be at the upper part of the list, meanwhile, the competitor with fewer
-won matches will be at the bottom of the list.
+If emphasizing competitors is desired, a ranking showcasing all competitors sorted by their performance in the
+tournament can be displayed.
+Once again, competitors with more wins will be positioned higher on the list while those with fewer wins will be placed
+lower.
 
-For generating the competitors' ranking,
-access to the fight view of a tournament and select the button with an Oscar icon.
+To generate competitors' rankings, access a tournament's fight view and select the button marked with an `Oscar` icon.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsRanking.gif" width="800" alt="Competitors Ranking"> 
@@ -92,10 +92,10 @@ access to the fight view of a tournament and select the button with an Oscar ico
 
 ## Accreditations
 
-If you are on a big event, maybe you require some kind of accreditation.
-The software can help you to generate some tags by selecting the desired tournament and pressing the tag icon on the
-bottom menu.
-This will generate a PDF document with four tags by sheet, that you can later plasticize and cut.
+In the context of a significant event, it may be necessary to have appropriate accreditation.
+The software can assist you in creating tags by selecting the desired tournament on the tournaments' table, and
+utilizing the tag icon located in the lower menu.
+This action will produce a PDF document containing four tags per sheet, which can subsequently be laminated and trimmed.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Accreditations.gif" width="800" alt="Accreditations"> 
@@ -103,10 +103,10 @@ This will generate a PDF document with four tags by sheet, that you can later pl
 
 ### Customizing the accreditations
 
-The software provides a default image, but probably you can customize it to your event.
-On the tournament's properties, you can change all images related to the tournament.
-Choose the background of the accreditation and if needed, you can also upload a banner with your sponsors that will be
-shown in all accreditations.
+The software offers a default image for the tags; however, customization tailored to suit your event is possible.
+Within the tournament's settings, you have the option to modify all images associated with that specific tournament.
+Furthermore, you can select the background design for the accreditation and, if required, upload a banner featuring
+sponsors that will be displayed on all accreditations.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CutomizingImages.gif" width="800" alt="Customizing Images"> 
@@ -114,34 +114,36 @@ shown in all accreditations.
 
 ### Role selection
 
-When you generate the accreditations' list,
-you can choose if you want the diplomas to all participants or select only some roles to filter.
+During the compilation of the accreditation list, there is an option to decide whether accreditation should be issued to
+all
+participants or only specific roles based on selected filters.
 
 #### All Accreditations
 
-When generating the accreditations, you can generate all of them in one document.  
-This will generate a PDF document with the accreditations from all participants.
-I.e., if you have 100 participants, you will get a PDF document with 25 pages as you have four accreditations by page.
+When generating accreditations, there is an opportunity to consolidate them into a single document.
+This process results in a PDF document containing accreditations for all participants.
+For instance, if there are 100 participants, this would yield a 25-page PDF with four accreditations per page.
 
 #### New Ones
 
-When generating the accreditations,
-you can choose to generate a document with only the accreditations that have not been generated before.
-This will generate a PDF document with all the accreditations that you have not printed yet.
+Additionally, when producing accreditations, you can opt to create a document exclusively featuring those accreditations
+that have not been previously generated.
+Consequently, this generates a PDF document showcasing only all unprinted accreditations.
 
 ## Diplomas
 
-In case, you want to print a diploma
+Should there be a need to print diplomas:
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Diplomas.gif" width="800" alt="Diplomas"> 
 </p>
 
-As before, you can customize the diploma background with an image.
-The image must include any text you want to be shown on the diploma.
-For aligning the participant's name to the background, you can define the name's height.
-Go to the image and use the vertical slider to select the desired position of the name.
-When generating the diploma's PDF, the name will be on the selected position.
+As previously mentioned, it is possible to tailor the background of the diploma by incorporating an image.
+The chosen image should contain any text that is intended to appear on the diploma.
+To ensure proper alignment of the participant's name with the background, you can specify the desired position for the
+name.
+Adjust the vertical slider on the image to select where you want the name to be positioned.
+During the generation of the PDF diploma, the participant's name will be placed at the selected position.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CustomizingDiplomas.gif" width="800" alt="Customizing Diplomas"> 
@@ -149,38 +151,41 @@ When generating the diploma's PDF, the name will be on the selected position.
 
 ### Role selection
 
-When you generate the diplomas' list, you can choose if you want the diplomas to all participants or select only some
-roles to filter.
+When compiling a list of diplomas, you have the option to include diplomas for all participants or filter based on
+specific roles.
 
 #### All Diplomas
 
-When generating the diplomas, you can generate all of them in one document.  
-This will generate a PDF document with the diplomas from all participants.
-I.e., if you have 100 participants, you will get a PDF document with 100 pages.
+For diploma generation, there is an option to consolidate all diplomas into a single document.
+This will result in a PDF file containing diplomas for each participant; for instance, if there are 100 participants, a
+100-page PDF document will be produced.
 
 #### New Ones
 
-When generating the diplomas, you can choose to generate a document with only the diplomas that have not been generated
-before.
-This will generate a PDF document with all the diplomas that you have not printed yet.
+Furthermore, when generating diplomas, you can opt to create a document exclusively featuring diplomas that have not
+been previously generated.
+This process will yield a PDF document comprising only those diplomas that haven't yet been printed.
 
 # Publishing your tournament's results on a Webpage
 
-If you have a webpage based on WordPress, Joomla or similar, you can easily generate the code to show the results of
-your tournament.
-Select a tournament, and click on the cloud icon that appears below the tournament's table.
-A document with a peace of code that you can copy and paste on your web engine will be downloaded.
+If your website operates on platforms such as WordPress or Joomla, generating code to display tournament results is
+straightforward.
+Select a tournament and click on the cloud icon located below its respective table.
+Subsequently, a document containing code snippets will be available for download; this code can be copied and pasted
+into your web engine.
 
-Create a new page in your web engine. And on this page, select *code edition* or the option available in your engine to
-paste raw code (In WordPress is `Ctrl + Alt + Shift + M`).
-Paste the code obtained in the downloaded file, and the page will be populated with the results from your tournament.
+To integrate this code snippet into your website effectively, create a new page within your web engine interface.
+On this page, navigate to "code edition" or utilize any similar functionality provided by your platform to paste raw
+code (e.g., in WordPress use `Ctrl + Alt + Shift + M`).
+Please insert the code found in the downloaded file, and upon doing so, the page will be automatically filled with the
+outcomes of your tournament.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/BloggerCode.gif" width="800" alt="Blogger Code"> 
 </p>
 
-> **Tip:** If you mouse over a score, you will see the time when the score has been performed.
-> This option is only available if you have used the timer included on this software.
+> **Tip:** Should you hover over a score, you will be able to view the precise time at which that score was achieved. 
+> This functionality is solely accessible if you have utilized the integrated timer feature within this software.
 
-Remember that you are publishing some names and results on the internet.
-If needed, please protect the page with the required permissions to avoid that are publicly available. 
+Kindly bear in mind that by sharing names and results on the web, you are making them public. 
+Therefore, it is advisable to secure the page with appropriate permissions to prevent unauthorized access.

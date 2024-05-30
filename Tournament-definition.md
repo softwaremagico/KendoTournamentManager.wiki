@@ -1,11 +1,12 @@
-On this software, we call a tournament any kind of confrontation where multiple teams (composed by one or more
-competitors) fight each other. The tournament can have different rules and shapes: league, championship, kachinuki, ...
+Within this software platform, a tournament is defined as any form of competition involving multiple teams, each
+consisting of one or more competitors, engaging in confrontations.
+These tournaments may vary in rules and formats, such as leagues, championships, kachinuki, and others.
 
 # How to define a tournament
 
-Adding a tournament is quick and easy.
-Select the option `Competitions` on the top menu to navigate to the tournaments' view.
-Here, as usual, press the `+` icon to add a new tournament.
+The process of adding a new tournament is efficient and straightforward.
+To do so, simply access the `Competitions` option located in the top menu to navigate to the tournaments interface.
+Once there, proceed by clicking on the `+` icon to initiate the addition of a new tournament.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueGeneration.gif" width="800" alt="League Generation"> 
@@ -13,180 +14,196 @@ Here, as usual, press the `+` icon to add a new tournament.
 
 ## Types of tournament
 
-There are multiple kinds of tournaments. You can select any of them depending on your needs.
+A diverse array of tournament types is available for selection based on specific requirements.
 
 ### Championship
 
-Championship is the typical tournament bracket, where you have multiple groups. From each group a winner will advance in
-a tree, fighting other teams that cross it in any branch. On the top of the tree you have the final match, where a
-champion will be selected.
+For instance, a Championship entails a traditional bracket-style tournament structure where teams are divided into
+groups.
+Winners from each group progress through a tree format, competing against other teams that advance along different
+branches.
+The pinnacle of this structure culminates in the final match to determine the champion.
 
-As a picture is worth a thousand words:
+To illustrate visually:
 ![Tournament Tree](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/TournamentBrackets.svg)
 
-The groups on the left, where three teams are hosted, are resolved as a league. How these groups are defined will be
-explained later.
+The groups depicted on the left side hosting three teams each represent a league format.
+Further details regarding how these groups are determined will be provided subsequently.
 
 ### League
 
-This tournament is where all teams fight each other.
-Be careful as this can take quite long.
-To have an estimation, the number of fights in a league is: $(t*(t-1))/2 where 't' is the number of teams.
-That means that 5 teams are 10 matches. If each team is composed by three participants, that makes a total of 30 fights.
-If each fight has an average duration of 2 minutes, we are talking about 1 hour, plus protocol, preparation, etc. If we
-are talking about six teams, is 1 hour and a half, etc.
+In this particular type of tournament, all participating teams face off against one another.
+It is crucial to note that this format may consume significant time due to its comprehensive nature.
+For estimation purposes: In a league with `t` number of teams, the total number of matches can be calculated using the
+formula `$(t*(t-1))/2`.
+For example, 5 teams would result in 10 matches.
+If each team comprises three participants, this equates to 30 matches.
+Assuming an average duration of 2 minutes per match implies approximately 1 hour for completion, accounting for
+additional time for protocols and preparations.
+Scaling up to six teams would extend this duration accordingly to 1 hour and a half.
 
 ### Kachinuki
 
-Also known as "king of the mountain," kachinuki is a tournament where, meanwhile,
-a competitor is winning the fights, remains on the shiaijo and continues to fight against the next adversary.
+Referred to as the "king of the mountain," kachinuki is a competition in which a participant, while prevailing in bouts,
+remains on the shiaijo to face the next challenger.
 
 ### Loop
 
-Loop tournament is when a kendoka fights against all other kendokas despite if win or loses.
-That means that if eight competitors are present in this tournament,
-the first competitor will perform seven fights in a row without resting.
-Next, the second competitor will perform another seven fights in a row, etc.
+In a loop tournament, a kendoka competes against all other kendokas regardless of wins or losses.
+For instance, in an eight-competitor tournament, the first competitor engages in seven consecutive matches without
+breaks.
+Subsequently, the second contender participates in another seven successive bouts, and so forth.
 
 ### Custom
 
-There are no rules here, and you can add any match as you wish.
+No specific regulations are imposed here, allowing for flexibility in match arrangements according to preferences.
 
 ## Tournament options
 
-Depending on the selected type of tournament, you have different options to customize more the tournament.
+Various options are available to further tailor the tournament based on the chosen format.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentOptions.gif" width="800" alt="Tournament's options"> 
 </p>
 
-Options are only enabled when you have already saved the tournament. That means that you must first create the
-tournament, and later edit it again to set the options.
+These options become accessible after saving the tournament initially.
+Therefore, one must create and subsequently edit the tournament to apply these changes.
 
 ### Championship options
 
-* Generate the maximum number of matches. If selected will generate a complete league, where all teams fight each other.
-  If not selected, each team will fight only the next one and the previous one (only two matches by team).
+One such option is to generate the maximum number of matches.
+When selected, it will produce a comprehensive league where every team competes against each other.
+Conversely, if not chosen, each team will only face its immediate predecessor and successor (resulting in two matches
+per team).
 
-* The First team will be the first out when generating the match. For a league of three teams, if this options is not
-  selected, the matches will have the next order: team1 - team2, team3 - team2, team3 - team1. Where team2 remains after
-  the first match. If this option is selected, the team that will remain on the shiaijo will be team1, generating the
-  matches as follows: team1 - team2, team1 - team3, team2 - team3.
+Another customization choice involves determining which team initiates the match sequence.
+In a three-team league scenario, if this option is disregarded, matches will follow this pattern: Team 1 vs. Team 2,
+Team 3 vs. Team 2, Team 3 vs. Team 1—leaving Team 2 on standby after the first bout.
+However, when selected, Team 1 will persist on the shiaijo and matchups will unfold as follows: Team 1 vs. Team 2, Team
+1 vs. Team 3, Team 2 vs. Team 3.
 
 ### League options
 
-* The First team will be the first out when generating the match. For a league of three teams, if this options is not
-  selected, the matches will have the next order: team1 - team2, team3 - team2, team3 - team1. Where team2 remains after
-  the first match. If this option is selected, the team that will remain on the shiaijo will be team1, generating the
-  matches as follows: team1 - team2, team1 - team3, team2 - team3.
+The initial team to be selected for the match will be the first one out.
+In a league consisting of three teams, if this option is not chosen, the matches will proceed in the following sequence:
+team1 vs. team2, team3 vs. team2, and team3 vs. team1, with team2 remaining after the initial match.
+Opting for this selection will result in team1 remaining on the shiaijo, leading to matches as follows: team1 vs. team2,
+team1 vs. team3, and then finally, team2 vs. team3.
 
 ### Kachinuki options
 
-* Draw resolution. If a draw occurs in a match, this option defines how it is resolved. By default, both teams are
-  disqualified, but you can select if the king remains on the shiaijo or the new team will remain.
+In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
+resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
+shiaijo or if the last team takes their place.
 
 ### Loop options
 
-* Avoid duplicated matches. To speed up the tournament, you can avoid matches between teams that have already fought
-  each other. That means that if eight competitors are present in this tournament, the first competitor will perform
-  seven fights in a row without resting. Next, the second competitor will perform only six fights in a row (as has
-  already fought against the first competitor). The third competitor will perform only five fights in a row (as has
-  already fought against the first and the second competitor), etc.
+To expedite the tournament proceedings and prevent duplicated matches between teams that have already competed against
+each other, there is an option available where competitors engage in consecutive fights without breaks based on their
+previous matchups.
+For instance, in a tournament with eight competitors present, the first competitor would participate
+in seven consecutive fights initially without rest.
+Subsequently, the second competitor would engage in six fights sequentially (having already faced off against the first
+competitor), while the third competitor would partake in five
+successive matches (having contested against both the first and second competitors), and so forth.
 
 ### Custom options
 
-No options are available for this tournament.
+Please note that no alternative options are provided for this particular tournament format.
 
 ## Scoring Rules
 
-You have some options of how you can resolve the classification of the teams in your tournament. From my experience, it
-can be slightly different among different clubs, therefore, I let you choose the best that suites your case:
+Various methods exist for determining how to classify teams within your tournament structure.
+Based on my experience, these methods may slightly differ across different clubs; therefore, I suggest choosing what
+best suits your specific circumstances.
 
-* Classic: Winner is obtained by won matches, and if there is a tie on the number of matches won, by the won fights.
-  Also, if there is another tie, hits are taken into account. Draw matches or draw fights are ignored.
+* In the Classic format, the winner is determined by the number of matches won.
+  In case of a tie in match wins, the decision is based on won fights.
+  If there is still a tie, hits are taken into consideration while draw matches or fights are not considered.
 
-* European: Winner is obtained by won matches. If there is a tie, then draw matches are counted. If there is also a tie,
-  we use the same procedure with duels. If matches and duels won are also a tie, hits are counted.
+* In the European format, the winner is decided by the number of matches won.
+  If there is a tie, draw matches come into play.
+  If another tie occurs, a similar process is followed for duels.
+  In case of equal wins in both matches and duels, hits are then counted.
 
-* International: Winner is obtained by won matches. If there is a tie, then draw matches are counted. If there is also a
-  tie, we count the won fights. If still there is a tie, first count the number of hits and if the tie is not solved,
-  count the draw fights.
+* For International competitions, the winner is determined by the number of matches won.
+  In case of a tie in match wins, draw matches are taken into account.
+  If there's still a tie, won fights are considered next.
+  Should a further tie persist, hits are tallied first and if needed, draw fights come into play.
 
-* Custom: you can define your own scoring system assigning a weight to win and draw elements.
+* Under Custom rules, users have the flexibility to create their own scoring system by assigning weights to winning and
+  drawing elements to suit their preferences.
 
 # Assigning roles
 
-After you have defined the structure of your tournament.
-You need to assign which participant will help to it.
-Multiples roles are available, where `competitor` is the most important one,
-as is the only one allowed to be in a team.
+Once you have set up the structure of your tournament, it's time to designate participants to their roles.
+Various roles are available, with `competitor` being the key role as it is the only one permitted to be part of a team.
 
-Click on the icon that represents a kendoka Id Card.
-Here you will see a list of all the available participants on the system,
-and you can drag and drop each one in the desired role.
+To assign participants, click on the icon resembling a kendoka ID card.
+Here, you will find a list of all available participants in the system, and you can easily drag and drop each one into
+their respective roles.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/RoleAssignation.gif" width="800" alt="Role assignation"> 
 </p>
 
-Remember that you can filter by name, lastname or club to search for a participant.
+You can also filter by name, last name, or club to locate a specific participant.
 
-Referee, Press, Volunteer and Organizer roles are only used when generating the tournament lists, accreditation, etc.
-But has no real use on the tournament inside the application.
+Roles such as Referee, Press, Volunteer, and Organizer are solely used when creating tournament lists and
+[accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations);
+they do not impact the actual tournament within the application.
 
 ### Fights and Time estimation
 
-When you assign the roles, in the upper part, you will see a small estimation for the league.
-The estimation is calculated by the number of competitors, the tournament team size, and the average time of any
-previous fight:
+Upon assigning roles, an approximate time estimation for the league will appear at the top.
+This estimation considers factors like the number of competitors, team size for the tournament, and average duration of
+past fights.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Time Estimation.png" width="250" alt="Time estimation"> 
 </p>
 
-On the current example, as there is no previous tournament, the estimation is 0 seconds. But when you finish multiple
-tournaments, you will have some better estimations here.
+In this case study where no previous tournaments exist, the estimation shows 0 seconds. However, after multiple
+tournaments have been completed, more accurate estimations will be provided.
 
 ### Download Role List
 
-You can download all defined roles as a PDF, a sheet in a format that you can print.
+You can download all assigned roles in a PDF format suitable for printing purposes.
 
 # Team creation
 
-You must assign competitors into a team.
-This action is also required despite if the teams have the size of one competitor.
-Select the icon with the three kendokas, and similar to the role management,
-a window that helps you to define the teams will pop up.
+It's essential to allocate competitors into teams even if each team consists of just one competitor.
+To do this, select the icon featuring three kendokas.
+Similar to managing roles, a window will appear to assist in defining teams efficiently.
 
-On your left, all participants that have the competitor's role are available.
-You can drag and drop to the teams. A team will have multiple positions that allow you to define the member order on the
-team. Please drop the competitor into the desired order of the team.
+To the left, you will find all participants who are available to take on the role of a competitor.
+You can easily move them into different teams by dragging and dropping.
+Each team can consist of multiple positions, enabling you to set the order in which members appear within the team.
+Make sure to place the competitors in the desired order within their respective teams.
 
-> **Tip:** It is not needed that all teams has the same size, but for a team that lacks some members will be harder to
-> win.
+> **Tip:** Teams do not have to be of equal size, but teams with fewer members may face greater challenges in winning.
 
-On your right, you have the teams. You can add extra teams if needed, remove teams or change the team's name by clicking
-into the team name.
+On the right side, you will see a list of teams.
+Here, you can add extra teams as needed, remove existing ones, or modify team names by clicking on them.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamCreation.gif" width="800" alt="Team generation"> 
 </p>
 
-You have two extra options, a `wizard` button that will generate the teams for you.
-The other option is a `random` button that will generate complete random teams.
+You also have two additional options: a `wizard` button that automatically generates teams for you and a `random` button
+that creates completely random teams.
 
-> **Tip:** The `wizard` button will generate the teams for you.
-> If the tournament only allows teams with one member, > will generate the teams,
-> assigning to the team name the name of the competitor.
-> If the tournament allows bigger teams,
-> will try to generate balanced teams based on the statistics of each competitor.
+> **Tip:** The `wizard` button will handle team generation for you.
+> If the tournament requires single-member teams, it will create them accordingly and name each team after its sole
+> member.
+> For tournaments allowing larger teams, it aims to form balanced teams based on individual statistics.
 
-When you assign a competitor into a team, the role cannot be changed. And if a team is already assigned to a match, the
-team cannot be changed neither.
+Once a competitor is assigned to a team, their role cannot be changed.
+Similarly, once a team is assigned to a match, it cannot be altered.
 
 ### Download Team List
 
-You can download all defined teams as a PDF, a sheet in a format that you can print. 
+You have the option to download all defined teams as a printable PDF document for your convenience.
 
 
 

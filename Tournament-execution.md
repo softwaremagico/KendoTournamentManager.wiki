@@ -1,18 +1,18 @@
 # Colors and team position
 
-This application by default assumes that you will be in front of the main referee.
-Then the red team would be on your left, and the white team will be on your right.
-But in some cases, this is not possible, and you have a different angle in the shiaijo.
-The software allows you to customize the view, and change the team and/or color positions.
+This software is designed to position you in front of the main referee by default.
+In this setup, the red team will be on your left, and the white team on your right.
+However, there are instances where a different angle at the shiaijo might be required.
+The software offers customization options to adjust the view and switch team and/or color positions.
 
-**Swap colors** Allows you to exchange the red and white colors.
+**Swap colors** This feature enables you to switch between red and white colors.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapColors.png">
 
-**Swap teams** Allows you to invert the position of the teams from left to right.
+**Swap teams** You can use this function to reverse the positions of the teams from left to right.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapTeams.png">
 
-Play with both buttons until you find a visualization where you feel more comfortable.
-These changes are only visual changes and do not affect the internal data stored.
+Feel free to experiment with both buttons until you find a visual layout that suits you best.
+It's important to note that these changes are purely visual and do not impact any stored data.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingElements.gif" width="800" alt="Swapping Elements"> 
@@ -20,16 +20,15 @@ These changes are only visual changes and do not affect the internal data stored
 
 ### Change team members order
 
-There is another action to customize your fights that allows you to change a team's member order meanwhile the
-tournament is executed.
-This option is not standard and must not be used in official tournaments, but can be useful in a training tournament of
-your club.
+Another customization option allows you to alter the order of team members during the tournament.
+While this feature is not standard and should not be used in official tournaments, it can be beneficial for training
+events within your club.
 
-**Swap members** Allows you to change the member order in a team.
+**Swap members** With this function, you can rearrange the order of team members.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/swapMembers.png">
 
-Using this option will change the member's order for all the next matches.
-But not for the matches that have already finished.
+Using this feature will affect member order for all upcoming matches but will not retroactively change completed
+matches.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SwappingMembers.gif" width="800" alt="Swapping Members"> 
@@ -37,45 +36,42 @@ But not for the matches that have already finished.
 
 # Scores
 
-When all matches are ready, and the tournament is started, you need to take notes of all the scores that will be
-performed.
-Adding a score is as simple as selecting the correct place for a score with your mouse (or finger in a
-touchscreen) and selecting from a menu the score.
+Once all matches are set up and the tournament commences, it's essential to keep track of all scores.
+Adding a score is straightforward: simply select the appropriate spot with your mouse (or touchscreen) and choose the
+score from a menu.
 
-For adding faults, you have a small rectangle very close to the score.
-Clicking on there will pop up a different menu, with the option to add a fault.
-If two faults are added, a hansoku point will be automatically added to the opposite competitor.
+To add faults, locate a small rectangle near the score.
+Clicking on it will bring up a menu where you can add a fault.
+When two faults are added, a hansoku point will be automatically assigned to the opposing competitor.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Scores.gif" width="800" alt="Scores"> 
 </p>
 
-> **Tip:** you can put the scores from outside to inside, or from center to outside.
-> There is no difference for the system.
-> The first one is the most standard way to do it, and the one suggested by the European Kendo Federation, the second
-> one is the one that is shown in several examples here.
+> **Tip:** You can input scores from outside to inside or from center to outside; both methods are equally effective.
+> The first method is considered standard and recommended by the European Kendo Federation, while the second method is
+> demonstrated in various examples.
 
 # Advancing on the matches
 
-After the time is over or one competitor has performed two points, the match must be finished.
-Press the `finish` button to finish the match and automatically select on the next one.
+Once the time expires or one competitor earns two points, the match must conclude.
+Click on the `finish` button to end the match and proceed to the next one.
 
-**Finish** Finishes the selected match.
-The selected match will be marked as over.
+**Finish** Marks the selected match as completed.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/finishFight.png">
 
-> **Tip:** You can also finish a match pressing the `[Enter]` key from your keyboard.
+> **Tip:** You can also end a match by pressing the `[Enter]` key on your keyboard.
 
-If two competitors have the same score when the fight is over, the system will automatically mark the match with an 'X'.
+If both competitors have an equal score at the end of the fight, the system will automatically label it with an `X`.
 
-If for any reason you have finished a fight, but you want to undo the action, press the `finish` button again and will
-remove the finished status.
+If you accidentally finish a fight but wish to reverse this action, simply click on the `finish` button again to remove
+its finished status.
 
 ### Filtering
 
-As other views from the software, you have an option for filtering the matches.
-Type any letters and all matches where a competitor matches the filter by name or lastname, or the team name, or the
-club name, will be shown.
+In addition to other software views, there is an option for filtering matches.
+Enter any letters, and matches where a competitor's name or last name, team name, or club name matches your filter will
+be displayed.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Filtering.gif" width="800" alt="Filtering a match"> 
@@ -83,71 +79,69 @@ club name, will be shown.
 
 # Draw resolution
 
-In some tournaments, such as league or championship, a winner is needed.
-Therefore, if two teams have the same ranking and are in the first position from a league
-or in a group from a championship, an extra fight must be generated to have a clear winner.
+In certain tournaments, such as leagues or championships, determining a clear winner is essential.
+When two teams share the same ranking and hold the top position in a league or championship group, an additional match
+must be arranged to determine the ultimate victor.
 
-When all involved matches are over and the ranking window is shown, an option to generate extra fights to solve any tie
-that is present will be available.
+Once all scheduled matches have concluded and the rankings are displayed, an option to organize extra matches to break
+any ties that may exist will be provided.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Undraw.gif" width="800" alt="Undraw"> 
 </p>
 
-Select a representative from both teams that will fight in an extra fight.
-Only one point is needed to solve the draw score;
-therefore, the match is represented slightly different from a standard one.
+A representative from each tied team will be selected to compete in this decisive match.
+Just one point is required to resolve the tie, making these matches slightly different from standard ones.
 
-> **Tip:** These extra fights for resolving a tie result, does not count for the statistics from a competitor in the
-> same way.
-> If a competitor has won one or more of these special fights, an `*` will be present on the ranking.
+> **Tip:** It is important to note that these tie-breaking matches do not contribute towards a competitor's statistics
+> in the same manner.
+> If a competitor wins one or more of these special matches, their ranking will be marked with an asterisk.
 
-If for any reason, multiple teams are involved in a draw result, multiple matches must be generated to solve the
-situation.
-The system will help you to generate all of them.
+In cases where multiple teams are involved in a tie, several matches will need to be generated to resolve the situation.
+The system is designed to assist in creating all necessary tie-breaking matches efficiently.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MultiplesUndraw.gif" width="800" alt="Multiples Undraw"> 
 </p>
 
-On the previous example, all teams are involved in a draw situation.
-Then a combination of fights is generated.
-Note that after solving these draw fights still a new draw result exists, new fights will be generated.
+For instance, if all teams find themselves in a deadlock situation, a series of matches will be arranged accordingly.
+Even after these initial tie-breakers are resolved, should new ties emerge, additional matches will be organized.
 
 # Timer
 
-This software has included a timer.
-Press the `timer` button to user it.
+This software comes equipped with a timer feature for each match.
+By selecting the `timer` button, users can access and utilize this function effectively.
 
-**Timer** Open or close the timer for a match.
-A timer prepared for the selected match will be shown.
+**Timer** Use this feature to open or close a timer for each match.
+The timer assigned for the selected match will then become visible on screen.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/timer.png">
 
-The default duration of match will appear. But you have some controls for adding or subtracting time.
-Giving you some extra flexibility.
+The default match duration will be displayed, but you have the option to adjust the time by adding or subtracting it,
+providing additional flexibility.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Timer.gif" width="800" alt="Timer from a match"> 
 </p>
 
-Also, the timer has different colors, depending on the closer the time is to `00:00` the digits will change to yellow or
-red, to aware you how close you are for the end of the match.
-When finishing a match, the time is also stored with it.
-You can go back to any match to see the timer. And putting your mouse over a score will provide the time information for
-this score.
+The timer changes color as the match nears its end, with digits turning yellow or red to indicate proximity to `00:00`
+and alert you to the approaching conclusion.
+The time of each match is recorded upon completion, allowing you to revisit any match and view the timer.
+Hovering over a score will reveal its corresponding time information.
 
-> **Tip:** You can start/stop the timer pressing the `[Space]` key from your keyboard. Also, you can use `[Enter]` to
-> finish the match. If you press `[Home]` or `[Backspace]` key the timer will be reset. And if you press `[Esc]` key,
-> the timer will be closed.
+> **Tip:** You can control the timer by starting/stopping it with the `[Space]` key and finishing the match
+> with `[Enter]`.
+> Reset the timer by pressing `[Home]` or `[Backspace]`, while closing it can be done using `[Esc]`.
 
-If the time of a match finishes, you will hear an alarm to advise you.
+An alarm will sound when a match reaches its designated time limit to notify you.
 
-You can change the position of the timer at any moment.
-Drag with your mouse or finger the two horizontal bars at the top of the timer to change the position.
+You have the flexibility to reposition the timer at any point in time.
+Simply drag either of the two horizontal bars located at the top of the timer using your mouse or finger to change its
+position.
+
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MovingTimer.gif" width="800" alt="Timer from a match"> 
 </p>
 
-If you use this timer, some extra statistics will be generated for the competitors, as the system will be aware of the
-match duration, scoring time, etc. 
+By utilizing this timer, additional statistics will be generated for competitors as it tracks various data such as match
+duration and scoring times.

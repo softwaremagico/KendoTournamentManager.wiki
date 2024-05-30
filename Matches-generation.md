@@ -1,15 +1,16 @@
-Depending on the selected tournament type, the match generation can vary.
-But the idea is always the same: select some team order, and apply an algorithm that will generate the matches needed
-for the tournament.
+The process of generating matches for a tournament varies depending on the tournament type chosen.
+However, the underlying concept remains consistent: teams are selected in a certain order, and an algorithm is applied
+to create the necessary matches for the tournament.
 
 # League
 
-In a league, all teams fight against the others.
-That means that $t*(t-1)/2 fights will be generated, where 't' is the number of fights.
-The idea is that all teams (except the first) perform two consecutive matches to speed up the league.
+In a league setup, each team competes against all others.
+This results in a total of $t*(t-1)/2 matches being generated, where 't' represents the number of teams.
+An efficient way to speed up the league is by having all teams (except the first) engage in two consecutive matches.
 
-For generating the team order, you can drag and drop the teams from left to the right side of the window,
-or use two different options: `sorted`and `random`.
+To determine the team order, you have options available.
+You can drag and drop teams from left to right within the window or choose between two distinct methods: `sorted`
+and `random`.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MatchGeneration.gif" width="800" alt="Match generation"> 
@@ -17,23 +18,21 @@ or use two different options: `sorted`and `random`.
 
 ### Sorted order
 
-You can choose to do alphabetical order by the teams.
-Select the `sorted` option on the generation window and all teams will be added respecting the order.
-This options uses the team name to generate an order, and always the order will be the same despite how many times you
-click on the button.
+Opting for alphabetical order entails selecting the 'sorted' option in the generation window, which adds teams according
+to their name's order.
+This method ensures consistency in team placement regardless of how many times you click on the button.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueFIFO.gif" width="800" alt="Match generation"> 
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
 </p>
 
 ### Random order
 
-If you prefer, you can also choose a random order for the teams.
-Select the `random` option on the window, and different team order will be generated.
-Each time you click on the button, a new order will be generated.
+Alternatively, if you prefer a random arrangement of teams, you can choose the 'random' option in the window.
+Each click on this button generates a new random team order.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueRandom.gif" width="800" alt="Match generation"> 
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueRandom.gif" width="800" alt="League Random"> 
 </p>
 
 ## Changing the first team that remains in the shiaijo
@@ -47,8 +46,8 @@ Team3 - Team4
 ...
 ```
 
-Some clubs prefer a different order.
-If it is the case, disable the switch when generating the teams, and the generated order will be:
+In some cases, clubs may desire a specific sequence for their matches.
+In such instances, disabling the switch during team generation will result in a custom order as illustrated below:
 
 ```
 Team1 - Team2
@@ -57,7 +56,7 @@ Team4 - Team3
 ...
 ```
 
-Here you can see an example of execution:
+Here is an example execution showcasing how these processes unfold:
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
@@ -65,19 +64,17 @@ Here you can see an example of execution:
 
 # Kachinuki
 
-On kachinuki mode, you need to select the order of the teams that will fight.
-Traditionally, the order is from the less experienced competitor to the most experienced competitor, but you can do in
-the way that you want.
+In kachinuki mode, you have the flexibility to choose the sequence in which teams will compete.
+Traditionally, teams are arranged from least to most experienced members, but this can be customized according to your
+preference.
 
-> **Tip:** You can use the `wizard` button and will set the teams in ascending order depending on the statistics from the
-members of the team.
-From teams with worse statistics to teams with better statistics.
+> **Tip:** utilize the 'wizard' button which automatically organizes teams based on their statistics.
+> This feature arranges teams from those with lower statistics to those with better statistics.
 
-When you define the order, only one match will be generated, as the next ones will depend on the result from the
-previous one.
-Finish the match and the next one will appear.
-Matches will be generated forever, repeating the order of the teams if needed.
-Feel free to stop at any time and look at the competitor's ranking to see the current score.
+Once you establish the order, only one match will be initiated initially.
+Subsequent matches will depend on the outcome of the preceding one.
+Matches will continue indefinitely, repeating the team order if necessary.
+Feel free to pause at any point and review competitors' rankings for current scores.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Kachinuki.gif" width="800" alt="Match generation"> 
@@ -85,100 +82,95 @@ Feel free to stop at any time and look at the competitor's ranking to see the cu
 
 ### Draw resolution
 
-Remember that you can change the consequences of a draw match with the setting that is available when generating the
-order.
-By default, if a match has no winner, both teams are disqualified. But you can change the behaviour and define
-that the *king* must win to remain on the shiaijo, or the opposite, the *king* must lose to be disqualified.
+You have the option to modify how drawn matches are handled when setting up the order.
+By default, if there is no clear winner in a match, both teams are disqualified.
+However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
 
 # Loop
 
-A loop tournament is when one competitor fights against all the other competitors without resting. More exhausting than
-kachinuki, the idea is to improve the endurance of the competitor and his ability to save energy.
-Here the order is from the more experienced competitor to the less experienced competitor, specially if
-avoiding `repeated matches option` is enabled.
+In a loop tournament, each competitor faces all others without breaks.
+More demanding than kachinuki mode, this format aims to enhance competitors' endurance and energy conservation skills.
+In this case, matchups typically begin with the most experienced competitor and proceed towards less experienced ones,
+especially if avoiding `repeated matches option` is preferred.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
 </p>
 
-> **Tip:** You can use the `wizard` button and will set the teams in descending order depending on the statistics from the
-members of the team. 
-From teams with better statistics to teams with worse statistics.
+> **Tip:** To sort teams based on their statistics, use the 'wizard' button.
+> This feature arranges teams in descending order, starting with those boasting superior statistics and moving down to
+> those with lower performance metrics.
 
-The number of matches is double compared to a league: $(t*(t-1)).
+In a loop tournament, the number of matches is twice that of a regular league: t*(t-1).
 
 ### Avoiding repeated matches
 
-If this option is enabled, a team will only fight against another team one time.
-That means that the first team to enter into the shiaijo is the one that will perform more consecutive matches, and the
-last one will not perform any consecutive match.
+Enabling this option ensures each team faces every other team only once.
+Consequently, the first team entering the shiaijo will play more consecutive matches compared to the last team,
+which won't have any consecutive games.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LoopLimited.gif" width="800" alt="Match generation"> 
 </p>
 
-With this option enabled, the number of matches is the same as a league: $(t*(t-1))/4.
-Only the distribution of the teams is changed.
+With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
+The alteration lies solely in how teams are distributed.
 
 # Championship
 
-Championship tournaments are slightly different from other tournament types.
-The first thing you will notice is that the button for generating fights has disappeared, and instead of this, a new
-button has appeared.
-The new button represents the tournament brackets and opens a new view where you can define them.
+Championship tournaments differ slightly from other formats.
+Notably, the fight generation button is replaced by a new one representing tournament brackets.
+These brackets depict the championship's tree structure organized into levels from left to right.
 
-These tournament brackets represent the tree structure of the championship, and are separated by levels (from left to
-right).
-Only the first level is editable, and is where you can add the teams to define each pool -or group-.
-The first level is composed by the pools that are at the left of the screen.
-The next levels will be automatically populated by the winners from the previous levels, as is expected in this kind of
-tournament.
+Only the initial level is editable, where teams are added to define each pool or group located on the left side of the
+screen.
+Subsequent levels automatically populate with winners from prior rounds as standard practice in such tournaments.
 
-For populating a pool, drag and drop a team.
-The order of the team in the group is important, as is similar than the order on a league.
-In fact, each group will be a small league where the team that wins will pass to the next level.
-If the order is not important for you, you can use the `random` button.
+To populate a pool, simply drag and drop a team into it.
+The order of the teams within the group is significant, much like in a league setting.
+Each group essentially functions as a miniature league where the winning team progresses to the next stage.
+If you are indifferent to the order, feel free to utilize the `random` button.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentGroups.gif" width="800" alt="Match generation"> 
 </p>
 
-After populating the groups, you can generate the fights by pressing the `wizard` button.
-Remember that each group will generate a simple league.
+Once groups are populated, you can create matchups by clicking on the `wizard` button.
+Remember that each group will establish a basic league structure.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMatches.gif" width="800" alt="Match generation"> 
 </p>
 
-In this case, the property `Generating the maximum number of matches` is disabled by default.
-That means that each team will only have a maximum of two matches.
-In the previous example, the first pool has three teams, where each team will perform two matches.
-In the second pool, as only two teams are available, one match is enough.
+By default, the feature `Generating the maximum number of matches` is turned off.
+This means that each team participates in a maximum of two matches.
+For instance, if there are three teams in the first pool, each team plays two matches;
+while in the second pool with only two teams, one match suffices.
 
-If you want to change the behavior and perform a complete league by group (all versus all), you can change the option in
-the tournament edition window.
-For example, if we generate a tournament with individual teams with our 15 competitors, we can have a bigger tournament
-tree.
+To switch to a full round-robin format (all versus all) for each group, modify this setting in the tournament edition
+window.
+For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
+bracket.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMaximumFights.gif" width="800" alt="Match generation"> 
 </p>
 
-In the previous example, the first pool has four teams.
-That now generates six matches as the 'maximize' options is enabled.
-The second pool that only has three teams generates only three matches.
+In an instance where there are four teams in the first pool and 'maximize' option is enabled, six matches will be
+generated.
+Conversely, in the second pool with only three teams present, three matches will be created.
 
 ## Advancing on the championship.
 
-When all fights from the first level are finished, the system will generate the next level matches based on the winners
-of the pools.
-This is an automated action, only be sure that all fights are finished:
+Once all initial level matches conclude, the system will automatically set up subsequent level matchups based on pool
+winners.
+This process is automated but ensure that all fights have been completed before proceeding further:
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/AdvancingOnTheTournament.gif" width="800" alt="Match generation"> 
 </p>
 
-These changes are also represented on the tournament tree.
+The updates made are reflected in the tournament bracket.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentTree.gif" width="800" alt="Match generation"> 
@@ -186,33 +178,34 @@ These changes are also represented on the tournament tree.
 
 ## Changing the number of winners that passes the first level
 
-If you prefer, you can define that two teams are selected as the winners from the first level groups.
-Press the corresponding button, and you can alternate between:
+For your convenience, you have the option to specify that two teams will advance as winners from the initial group
+stage.
+You can do this by selecting either of the following options:
 
-**One winner** Only the first team from the ranking will pass to the next level.
+**One winner:** Only the top-ranked team will progress to the next round.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/oneWinner.png">
 
-**Two winners** The first and the second team from the rankin will pass to the next level.
+**Two winners:** Both the first and second ranked teams will advance to the next stage.
 <img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/twoWinners.png">
 
-On the next image you can see an example switching between one and two winners:
+In the illustration below, you can observe a demonstration of switching between one and two winners:
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TwoWinners.gif" width="800" alt="Match generation"> 
 </p>
 
-As you can see in the previous image, the tree structure changes depending on if one or two winners are selected.
-The number of winners selected is shown directly in the icon of the button, and the second winner will be moved into the
-group connected by the dashed arrow.
+As illustrated earlier, the structure of the bracket adjusts based on whether one or two winners are chosen.
+The number of winners selected is indicated directly on the button icon,
+with the second winner being transferred to the connected group via a dashed arrow.
 
 # Custom Tournament
 
-A custom tournament is a tournament where you only can add matches manually. No algorithm is involved in the tournament
-generation.
-This option is useful if you want to create any tournament not represented on this software.
+A custom tournament allows for manual addition of matches without any automated algorithm involved in generating
+fixtures.
+This feature is beneficial if you wish to create a tournament that isn't predefined in this software.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Custom.gif" width="800" alt="Match generation"> 
 </p>
 
-No special settings are related to this type of tournament.
+No specific settings are associated with this type of tournament.

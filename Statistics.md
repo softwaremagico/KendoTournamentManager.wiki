@@ -1,9 +1,17 @@
-This software collects a group of [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) that can be used to try to understand the strength and weakness of each competitor. Multiples charts shows data of the different scores done and received and the amount of fights win or lost.
+This software gathers a range
+of [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) that
+can be utilized to analyze the strengths and weaknesses of each competitor.
+Multiple charts display data on various scores achieved and received, as well as the number of fights won or lost.
 
+Furthermore, it aids in tracking
+the [progression](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking) of a
+competitor throughout all tournaments, facilitating an understanding of their development compared to other club
+members.
 
-Also helps to monitor the [progression](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking) of a competitor during all the tournaments, helping to understand the progression compared to the others club members.
-
-Last, the software includes the [achievements](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements) area, where we include gamification. Achievements are multiple secret goals that a competitor will discover meanwhile is participating in different tournaments.
+Additionally, the software features
+an [achievement](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements) section that
+incorporates gamification.
+Achievements consist of multiple secret goals that competitors can uncover while participating in different tournaments.
 
 # Participant ranking
 
@@ -11,7 +19,7 @@ Last, the software includes the [achievements](https://github.com/softwaremagico
 
 # Tournament statistics
 
-# Participants statistics 
+# Participants statistics
 
 ### Achievements
 
