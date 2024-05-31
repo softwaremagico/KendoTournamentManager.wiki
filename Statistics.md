@@ -80,7 +80,7 @@ The final section of the statistics covers the competitor's `achievements`.
 ### Achievements
 
 Towards the end of the statistics section lies the Achievements Wall.
-Achievements represent hidden objectives that any participant, including competitors, referees, volunteers, etc., can
+Achievements represent hidden goals that any participant, including competitors, referees, volunteers, etc., can
 unlock.
 These achievements come in various levels: normal, bronze, silver, and gold.
 Generally, achieving higher grades requires more significant challenges.
