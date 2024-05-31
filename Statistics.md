@@ -1,6 +1,6 @@
 This software gathers a range
 of [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) that
-can be utilized to analyze the strengths and weaknesses of each competitor.
+can be used to analyze the strengths and weaknesses of each competitor.
 Multiple charts display data on various scores achieved and received, as well as the number of fights won or lost.
 
 Furthermore, it aids in tracking
@@ -15,15 +15,91 @@ Achievements consist of multiple secret goals that competitors can uncover while
 
 # Participant ranking
 
+A global ranking is in place for all system competitors.
+This allows you to assess your performance against others based on various metrics such as matches won, fights won, or
+hits performed.
+
+To access the ranking, click on the `Register` option and choose the `Participants` list.
+At the bottom of the table, an icon will indicate where the ranking can be found.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantRanking.gif" width="800" alt="Participant Ranking"> 
+</p>
+
+You have the flexibility to generate rankings based on a specific time frame, like the past year.
+Once generated, you can download a PDF containing this data for sharing or printing purposes.
+
 # Club ranking
+
+Additionally, you can create rankings exclusive to competitors from a particular club.
+This feature proves valuable when comparing performances within your own club or during events involving multiple clubs.
+If only one club is registered in the system, there will be no distinction in participant rankings.
+
+For club-specific rankings, navigate to the `Register` option and select the `Clubs` list.
+A ranking icon will also be present at the bottom of this table.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ClubRanking.gif" width="800" alt="Club Ranking"> 
+</p>
 
 # Tournament statistics
 
+Detailed statistics are available for individual tournaments including scores, rankings, participants' details, and
+visual representations like charts for easy comparison.
+These visuals may include comparisons of scores achieved, participation rates across different tournaments, time
+allocation during events, among others.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentStatistics.gif" width="800" alt="Tournament Statistics"> 
+</p>
+
+When the `achievement` feature is activated, you have the ability to view all achievements earned during this
+tournament.
+
 # Participants statistics
+
+To assess a competitor's performance, you can access their statistics which include information on roles played,
+tournament participation, average data, scores, and more.
+The global ranking of the competitor is also provided for reference.
+
+Performance bars are generated to compare different statistics:
+- **Attack**: reflects the number of hits executed.
+- **Defense**: indicates the number of scores your opponent achieves against you.
+- **Willpower**: tracks attendance at tournaments.
+- **Aggressiveness**: measures the time a participant needs to score against an adversary; lower time indicates higher aggressiveness.
+- **Affection**: shows the time your opponent spends for scoring against you; more time suggests greater affection.
+
+Additionally, comparison charts are available.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
+</p>
+
+The final section of the statistics covers the competitor's `achievements`.
 
 ### Achievements
 
+Towards the end of the statistics section lies the Achievements Wall.
+Achievements represent hidden objectives that any participant, including competitors, referees, volunteers, etc., can
+unlock.
+These achievements come in various levels: normal, bronze, silver, and gold.
+Generally, achieving higher grades requires more significant challenges.
+
+> **Tip:** you can disable the achievements during the installation of the software.
+
 ## Competitor's fights
+
+To access a specific competitor's fight history, navigate to the 'Competitor's Statistics' section and click on
+the `matches` icon.
+Here you can review all your fights along with scores and duration.
+This feature proves beneficial if you wish to concentrate solely on your performance without having to sift through each
+tournament individually.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsFights.gif" width="800" alt="Competitors Fights"> 
+</p>
+
+> **Tip:** Utilize the filtering option to easily search for specific matches against particular opponents.
 
 
 
