@@ -63,8 +63,8 @@
 * [Guest Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access)
 * [Competitor Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access)
 
-# Full Examples
-* League
-* League with a final match
-* Tournament event
+# [Full Examples](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples)
+* [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League)
+* [League with a final match](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League-with-a-final-match)
+* [Big tournament event](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#Big-tournament-event)
 
