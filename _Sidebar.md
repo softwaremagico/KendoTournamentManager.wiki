@@ -59,6 +59,10 @@
    * [Accreditation generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations)
    * [Publishing on a webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Publishing-your-tournament's-results-on-a-Webpage)
 
+# [Extra Features](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features)
+* [Guest Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access)
+* [Competitor Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access)
+
 # Full Examples
 * League
 * League with a final match

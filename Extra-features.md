@@ -1,2 +1,2 @@
-# Guest QR Code
-# Competitor's QR Code
+# Guest Access
+# Competitor Access
