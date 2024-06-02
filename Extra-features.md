@@ -2,10 +2,12 @@
 
 A feature is available to grant secure access to individuals without needing individual accounts.
 The system can create QR codes for temporary access instead.
+Users can scan this QR code with their personal mobile devices to temporarily access various features.
 
 ### Public Access
 
-This functionality is designed for those interested in monitoring a tournament live.
+This feature is designed for significant events where you want to offer attendees the ability to follow a tournament's
+scores in real-time.
 Rather than relying on costly and limited big screens in your sports facility, you can generate a unique QR code for
 your tournament, convert it to PDF, and share it within the tournament area.
 Anyone can scan this QR code with their mobile phone to keep track of the tournament scores.
@@ -33,18 +35,18 @@ If the guest is using incognito mode or a similar feature, these credentials wil
 
 ### Competitor Access
 
-Competitors can be granted temporary access to view their own
-[statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics)
+Similarly, this feature is meant for internal use within your club, offering very long but temporary access to your
+members to view their
+own [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics)
 and [fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights) information
 by receiving a token.
-This enables competitors to track their progress without needing to create an account.
+This enables competitors to track their progress without needing to create an account for each member from your club.
 The duration of the session generated for a participant is determined by the 'jwt.participant.expiration' property,
 which defaults to 317098000000 milliseconds (equivalent to one year).
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsQR.gif" width="800" alt="Competitors QR"> 
 </p>
-
 
 As previously mentioned, these credentials are stored in the local storage of the guest's browser.
 If they are using incognito mode or a similar feature, these credentials will be lost upon closing the browser.
