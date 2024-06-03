@@ -50,7 +50,7 @@
      * [Achievements](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements)
      * [Competitor's fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights)
 
-* [Sheets to support your tournaments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets)
+* [Support PDF Files](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets)
    * [Club list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Club-List)
    * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Team-List)
    * [Fights sheets](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Fights-Sheets)
