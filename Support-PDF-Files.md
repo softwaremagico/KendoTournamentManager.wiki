@@ -1,4 +1,4 @@
-# Sheets to support your tournaments
+# PDF files to support your tournaments
 
 The software enables users to create PDF files containing comprehensive information necessary for managing a tournament,
 particularly beneficial for those who prefer using pen and paper methods.
