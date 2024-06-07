@@ -134,6 +134,31 @@ best suits your specific circumstances.
 * Under Custom rules, users have the flexibility to create their own scoring system by assigning weights to winning and
   drawing elements to suit their preferences.
 
+## Tournament pictures
+
+At a tournament, there are four images that can be personalized:
+
+1. Accreditation Background: This image is displayed when you print
+   the [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations)
+   and use them at your tournament event.
+2. Accreditation Photo: This is the default image for an accreditation if a participant does not have
+   a [picture](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants#Pictures) defined.
+3. Diplomas Background: This image appears when printing
+   [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas) for all
+   participants.
+4. Banner: A small space where you can showcase logos from sponsors. This image also appears on each accreditation.
+
+To customize these images, access the tournament settings and click on the `Images` button.
+Choose the specific option you wish to modify.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentPictures.png" width="800" alt="Tournament pictures"> 
+</p>
+
+In the top right corner, there are three buttons available: one allows you to upload a file from your device to replace
+the default image, the second lets you preview the final result, and the third enables you to remove the image and
+revert to the default one.
+
 # Assigning roles
 
 Once you have set up the structure of your tournament, it's time to designate participants to their roles.

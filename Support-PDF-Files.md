@@ -101,6 +101,9 @@ This action will produce a PDF document containing four tags per sheet, which ca
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Accreditations.gif" width="800" alt="Accreditations"> 
 </p>
 
+If you add the [participant](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants#Pictures)
+image, this will be displayed on the accreditation, if not a default image will be displayed instead.
+
 ### Customizing the accreditations
 
 The software offers a default image for the tags; however, customization tailored to suit your event is possible.
@@ -184,8 +187,8 @@ outcomes of your tournament.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/BloggerCode.gif" width="800" alt="Blogger Code"> 
 </p>
 
-> **Tip:** Should you hover over a score, you will be able to view the precise time at which that score was achieved. 
+> **Tip:** Should you hover over a score, you will be able to view the precise time at which that score was achieved.
 > This functionality is solely accessible if you have utilized the integrated timer feature within this software.
 
-Kindly bear in mind that by sharing names and results on the web, you are making them public. 
+Kindly bear in mind that by sharing names and results on the web, you are making them public.
 Therefore, it is advisable to secure the page with appropriate permissions to prevent unauthorized access.
