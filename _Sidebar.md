@@ -27,7 +27,7 @@
 * [Tournament definition](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition)
    * [Tournament generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#how-to-define-a-tournament)
      * [Types of tournaments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament)
-     * [Rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#rules)
+     * [Rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#Scoring-Rules)
    * [Assigning roles to people](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles)
    * [Team creation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
 
