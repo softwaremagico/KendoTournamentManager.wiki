@@ -1,5 +1,9 @@
 # League
 
+Please be reminded that it is possible to furnish each participant with
+a [QR code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access) for the
+purpose of monitoring their respective statistics.
+
 # League with a final match
 
 # Big tournament event
@@ -80,6 +84,12 @@ Your responsibility will include distributing badges and other necessary items.
 It is essential at this stage to focus on accommodating your guests, with only a few organizers required to manage
 incoming individuals.
 
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentDistribution.png" width="800" alt="Tournament Distribution"> 
+</p>
+
+### Supporting participants
+
 Shortly before the tournament commences, you have the option to display
 the [team assignments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)
 on a bulletin board or any other accessible platform for all participants.
@@ -87,13 +97,40 @@ Moreover, you have the option to release
 the [list of groups](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Group-List) along
 with the respective shiaijos assigned to each team.
 
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentDistribution.png" width="800" alt="Tournament Distribution"> 
-</p>
+Last, and only if applicable, you may then proceed with
+presenting [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas),
+trophies, etc., to participants.
 
-Last, and only if applicable, you may then proceed with presenting diplomas, trophies, etc., to participants.
+### Supporting control tables
+
+To effectively manage each competition table, it is essential to have a laptop or tablet for software interaction.
+This means that two devices and accounts will be required in this scenario.
+Each device needs to select its
+assigned [shiaijo](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#Shiaijo-Selection)
+to focus solely on the matches taking place at its designated table.
+Utilize the [fight panel](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores) to
+monitor scores and make use of the
+software's [timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer) for
+statistical purposes.
+Once all matches are concluded, wait until the final match at any other shiaijos finishes before new matches are
+scheduled.
+
+It is advisable to have a manual timer as a backup along with any additional tools used during tournaments.
+You can create
+blank [Fight Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets) in
+PDF format for manual tracking using a pen.
+Access to a printer is necessary as winners from previous levels will populate each subsequent championship tier.
+
+### Supporting the audience
+
+While a kendo tournament can be quite captivating, it may present challenges for spectators to follow.
+To facilitate the audience in keeping abreast of the scores, you have the option to share
+a [QR Code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access) which grants
+access to the scoring system.
+Kindly download it as a PDF file and make it available in close proximity to the terrace area.
 
 ## After the tournament
 
-Publish on
-a [webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage)
+Consider sharing tournament results on
+your [webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage).
+Over time, your webpage will serve as an archive of all past tournaments held at your club.
