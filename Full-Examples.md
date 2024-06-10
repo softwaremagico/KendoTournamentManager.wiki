@@ -73,12 +73,19 @@ issuing [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki
 These initial steps are primarily administrative and require a significant amount of time.
 However, it is advisable to progress as far as possible before the tournament day arrives.
 
-## During the tournament
+## During the day of the tournament
 
 On the day of the tournament, participants will gather at your sports center for the event.
 Your responsibility will include distributing badges and other necessary items.
 It is essential at this stage to focus on accommodating your guests, with only a few organizers required to manage
 incoming individuals.
+
+Shortly before the tournament commences, you have the option to display
+the [team assignments](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)
+on a bulletin board or any other accessible platform for all participants.
+Moreover, you have the option to release
+the [list of groups](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Group-List) along
+with the respective shiaijos assigned to each team.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentDistribution.png" width="800" alt="Tournament Distribution"> 
@@ -88,4 +95,5 @@ Last, and only if applicable, you may then proceed with presenting diplomas, tro
 
 ## After the tournament
 
-Publish on a webpage
+Publish on
+a [webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage)

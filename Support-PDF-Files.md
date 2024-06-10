@@ -37,6 +37,18 @@ button, and then press `Download` action.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamList.gif" width="800" alt="Team List"> 
 </p>
 
+## Group List
+
+The list indicating the group assignments for each team can be shared with participants.
+This feature is specifically available for championships.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupList.gif" width="800" alt="Group List"> 
+</p>
+
+In cases where a tournament has multiple playing areas assigned, the specific playing area where each team is assigned
+will also be indicated.
+
 ## Fights Sheets
 
 Once the tournament details are finalized, you can generate a document listing all scheduled matches and contests.
