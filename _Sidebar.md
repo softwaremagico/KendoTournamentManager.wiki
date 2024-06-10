@@ -53,6 +53,7 @@
 * [Support PDF Files](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files)
    * [Club list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Club-List)
    * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)
+   * [Group list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Group-List)
    * [Fights sheets](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
    * [Fights results](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Results)
    * [Rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Ranking)
