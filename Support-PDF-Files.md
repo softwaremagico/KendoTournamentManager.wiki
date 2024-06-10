@@ -94,8 +94,9 @@ To generate competitors' rankings, access a tournament's fight view and select t
 
 In the context of a significant event, it may be necessary to have appropriate accreditation.
 The software can assist you in creating tags by selecting the desired tournament on the tournaments' table, and
-utilizing the tag icon located in the lower menu.
+using the tag icon located in the lower menu.
 This action will produce a PDF document containing four tags per sheet, which can subsequently be laminated and trimmed.
+By adding a lanyard to wear around your neck, you can create your own personalized access badge.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Accreditations.gif" width="800" alt="Accreditations"> 

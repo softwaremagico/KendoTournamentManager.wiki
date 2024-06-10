@@ -4,74 +4,87 @@
 
 # Big tournament event
 
-This is an example of how we have used this application on previous events. Use this example only as a guide that can
-provide you some ideas for your event, but if something is not required from your side, please ignore it.
+This serves as an illustration of our utilization of this application during past occasions.
+Please regard this example solely as a reference that may offer you some insights for your event.
+Should any components not be necessary on your end, kindly disregard them.
 
 ## Before the tournament
 
-In this example, we are going to assume that you are preparing a big tournament where multiple clubs from multiple
-cities (or countries) are invited. I assume that you have advertised in some way the event and all the interested clubs
-know the rules of it. For example, people knows the time size of the event and which data must be provided.
+In this scenario, we shall presume that you are organizing a significant tournament where various clubs from multiple
+cities (or countries) have been extended invitations.
+It is assumed that you have promoted the event in some capacity and all interested clubs are familiar with its
+regulations.
+For instance, individuals are aware of the event's duration and the requisite data to be submitted.
 
-You can add the tournament into the system now. For this example I am going to assume that this tournament will be on
-championship mode. Add
-the [rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#Scoring-Rules), team
-size, number of shiaijos, etc. If you
-have some cool poster from the tournament, you
-can [add it](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations) as an image
-for the tournament. And also, if you have some advertisers you can compose an image with all of them and add it to the
-tournament also. If is the case, also you can prepare
+You now have the option to input the tournament details into the system. For this demonstration, let us consider that
+this tournament will operate in championship mode.
+Include the [rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#Scoring-Rules),
+team size, number of shiaijos, etc.
+If there exists an attractive poster for the tournament, you
+may [attach it](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations) as an
+image.
+Furthermore, if there are any sponsors involved, you can create an image featuring all of them and include it in the
+tournament materials as well.
+If is the case, also you can prepare
 the [diploma structure](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas). All
-this can be already ready.
+these preparations can already be completed.
 
-Let's assume that you have an inscription process where each invited club sends you
-the participants data and each team composition for the event. The way to collect this data is up to you, but for the
-purpose of this example I am going to assume that is as simple as the club sends all data by mail. In any case, you have
-beforehand multiple emails that at the end provides you a list of clubs with all members that will participate on this
-tournament, and the team composition is already decided by the club.
+Let's suppose that there is a registration process where each invited club provides participant information and team
+compositions for the event.
+The manner in which this data is collected is at your discretion;
+however, for illustrative purposes here, I will assume that clubs simply send all required data via email.
+In any case, you have received multiple emails in advance which conclude with a list of clubs containing all members
+slated to participate in the upcoming tournament.
+Each respective club has already determined the team compositions.
 
-Your next steps will be
-to [introduce all clubs](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs) into the system. If
-a club is already on the system, you skip this process for it. But probably you have one or more new clubs that must be
-added.
+Your subsequent actions should
+involve [entering all clubs](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-clubs) into the
+system.
+If a club is already registered in the system, you may skip this step.
+However, it is likely that there are one or more new clubs that need to be added.
 
-Second, you need to add
-any [new participant](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants). As on the
-email you have required the participant's minimum data you must have all needed to create the new participant entity on
-the system. Ensure that the participant it is not already on the system using
-the [filter](https://github.com/softwaremagico/KendoTournamentManager/wiki/Controls#Filter) option to search for it.
+Next, you are required to include
+any [new participant](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants).  
+Since the minimum participant data was requested in the email, you should possess all necessary information to create a
+new participant profile within the system.
+It is essential to verify that the participant is not already present in the system by utilizing
+the [filter](https://github.com/softwaremagico/KendoTournamentManager/wiki/Controls#Filter) function for search
+purposes.
 
-AS you also know the team composition, you know which participants will became competitors. Therefore you can add them
-with
+The team composition provided by the clubs indicates the participants who will be competing.
+You may proceed to assign them the necessary roles as outlined in
 the [needed role](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles).
-And later you can create
+Subsequently, you can proceed with creating
 the [teams](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
-respecting the order provided by the club's mail.
+in accordance with the order specified in the club's communication.
 
-As you know the total number of teams, you can start preparing the tournament brackets, positioning the teams and
-deciding how many levels are needed until the final match.
+With an understanding of the total number of teams involved, you can begin organizing the tournament brackets,
+positioning teams accordingly and determining how many levels are required until reaching the final match.
 
-In a tournament, not only competitors are needed, but also referees, organizers, etc. You must have all this information
-already, then add them to the system.
+In addition to competitors, tournaments necessitate referees, organizers, and other personnel.
+Ensure that all relevant information regarding these individuals is readily available and inputted into the system.
 
-Last, remember that if everybody is on the system, it is time to print
-the [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations)
-and [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas).
+Lastly, once all individuals are registered in the system, it is time to
+generate [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations),
+and affix lanyards for the creation of personalized access passes.
+As preparations draw near completion for the tournament's conclusion, make arrangements for
+issuing [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas).
 
-All described before is the most administrative action, that takes lot of time. But you can advance as much as possible
-before the day of the tournament.
+These initial steps are primarily administrative and require a significant amount of time.
+However, it is advisable to progress as far as possible before the tournament day arrives.
 
 ## During the tournament
 
-Now the day of the tournament has arrived. People arrive at your sport center where it will be celebrated, and you
-start to distribute the accreditations, etc. The idea now is that you focus on your guests. And only some few organizers
-must be needed to handle the people meanwhile arrives.
+On the day of the tournament, participants will gather at your sports center for the event.
+Your responsibility will include distributing badges and other necessary items.
+It is essential at this stage to focus on accommodating your guests, with only a few organizers required to manage
+incoming individuals.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentDistribution.png" width="800" alt="Tournament Distribution"> 
 </p>
 
-If it is the case, now you can deliver the diplomas, trophies, etc.
+Last, and only if applicable, you may then proceed with presenting diplomas, trophies, etc., to participants.
 
 ## After the tournament
 
