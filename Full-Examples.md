@@ -1,10 +1,68 @@
 # League
 
+If your club doesn't have a large number of kendokas, organizing a league tournament may be the most suitable option for
+your training sessions.
+Assuming that you regularly hold leagues at your dojo and all the necessary data is already in the system.
+
+Your initial step should involve setting up the league with its
+specific [rules](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#Scoring-Rules).
+Determine the team size based on the league's duration; note that larger team sizes lead to quicker leagues.
+
+Ensure that all new participants are registered in the system if their data is not already there, and if
+needed, [register it](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants).
+Assign them their roles as outlined in
+the [guidelines](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles).
+
+Next, proceed with
+creating [teams](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation).
+You can add them manually, randomly, or in a balanced manner, depending on your strategy.
+Ultimately, you will have a collection of teams.
+Verify
+the [time estimation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#fights-and-time-estimation)
+for your league to ensure it can be completed within the allocated timeframe.
+
+Once the league is nearly set up, it's time to create
+the [matches](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#league), and kick off
+your
+tournament.
+It's advisable to utilize the
+integrated [timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer) as it
+offers more detailed statistics for each participant.
+
+After all matches have concluded,
+the [rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Ranking) will be
+revealed, showcasing the winner or
+how [tie](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#draw-resolution) can be
+settled following standard Kendo procedures.
+
+Consider posting the tournament outcomes on
+your [website](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage).
+Over time, your webpage will become a repository of all previous tournaments organized by your club.
+
 Please be reminded that it is possible to furnish each participant with
 a [QR code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access) for the
 purpose of monitoring their respective statistics.
 
 # League with a final match
+
+Feel free to explore various tournament formats and rules to suit your preferences. 
+For instance, you can design a league where teams with the highest scores compete in an additional match to determine the ultimate tournament winner.
+
+To implement this idea in your championship, but do not create a tournament as a league, but as a championship. Select the
+option for generating
+the [maximum number of matches](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#championship-options)
+to simulate a league structure.  Now select [two
+winners](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#changing-the-number-of-winners-that-passes-the-first-level)
+for the tournament, and the result must be something like the next picture:
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Customized League.png" width="800" alt="Customized League"> 
+</p>
+
+
+As you can see, the league will be performed as usual, but when finished and extra match will be added to include the
+desired final match. 
+Perform it and the results will be reflected in the ranking.
 
 # Big tournament event
 
@@ -128,6 +186,11 @@ To facilitate the audience in keeping abreast of the scores, you have the option
 a [QR Code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access) which grants
 access to the scoring system.
 Kindly download it as a PDF file and make it available in close proximity to the terrace area.
+
+Following the conclusion of the tournament, you have the option to release
+the [Fight Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
+containing all scores for reference purposes.
+This allows interested parties, such as the audience, to access and track the final result of the event if desired.
 
 ## After the tournament
 
