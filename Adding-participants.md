@@ -52,6 +52,8 @@ those without a photo for identification.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueWithParticipantPhoto.png" width="600" alt="League with Participant Photo"> 
 </p>
 
+>**Tip:** To enlarge a picture from a competitor in a match, simply double click on it.
+
 ### Uploading a picture
 
 Additionally, you can use images stored on your hard disk. Participants can submit their pictures via

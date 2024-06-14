@@ -228,7 +228,7 @@ Similarly, once a team is assigned to a match, it cannot be altered.
 
 ### Download Team List
 
-You have the option to download all defined teams as a printable PDF document for your convenience.
+You have the option to download all defined teams as a printable [PDF document](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#team-list) for your convenience.
 
 
 
