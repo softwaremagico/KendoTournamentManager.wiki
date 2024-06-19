@@ -125,7 +125,7 @@ Despite this structure, there are two notable benefits:
    without facing crucial matches.
 2. Groups 4 and 5 are the exclusive ones with matches scheduled; however, they are assigned - whenever possible - teams
    that did not secure first place in their previous group.
-   This approach penalizes groups that did not emerge as the main winners initially.
+   This method only imposes penalties on teams that did not come out as the primary victors at the beginning.
 
 It is essential to note that changing the setting to 'Resolve matches without combat as soon as possible' after some
 groups have already been created will result in those groups being deleted.
