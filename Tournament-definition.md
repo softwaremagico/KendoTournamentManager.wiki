@@ -20,7 +20,7 @@ A diverse array of tournament types is available for selection based on specific
 
 For instance, a Championship entails a traditional bracket-style tournament structure where teams are divided into
 groups.
-Winners from each group progress through a tree format, competing against other teams that advance along different
+Winners from each pool progress through a tree format, competing against other teams that advance along different
 branches.
 The pinnacle of this structure culminates in the final match to determine the champion.
 
@@ -83,58 +83,60 @@ Team 3 vs. Team 2, Team 3 vs. Team 1—leaving Team 2 on standby after the first
 However, when selected, Team 1 will persist on the shiaijo and matchups will unfold as follows: Team 1 vs. Team 2, Team
 1 vs. Team 3, Team 2 vs. Team 3.
 
-Starting from version `2.15`, a new feature has been introduced named 'Resolve matches without combat as soon as
-possible'.
+Starting from version `2.15`, a new feature has been introduced named `Resolve team byes as soon as possible`.
 This option alters the algorithm responsible for creating the tournament's tree structure,
-particularly in how it defines groups of matches.
+particularly in how it defines pools of matches.
 
-Prior to this update, if the user-defined initial number of groups was not a power of two, some groups with only one
-team would be included in the tree.
+Prior to this update, if the user-defined initial number of pools was not a power of two, some pools with only one
+team would be included in the tree. In sports, this is called *byes*. Bye refers to a team
+automatically advancing to the next round of tournament play without competing.
 These lone teams could potentially end up in advanced stages of the tournament, even reaching the semifinals
 unexpectedly.
 This scenario might not always be desirable as it could lead to a team securing a medal without having to play a
 crucial match.
 
-By enabling this option, all groups without matches are guaranteed to be placed in the second phase of the tournament,
+By enabling this option, all pools without matches (*byes*) are guaranteed to be placed in the second phase of the
+tournament,
 away from its final stages.
-However, this adjustment may result in more groups being formed with just one team each, subsequently eliminating any
-possibility of a match taking place.
+However, this adjustment may result in more pools being formed with just one team each, subsequently eliminating any
+possibility of a match taking place and increasing the number of byes.
 
-To illustrate, let's consider a tournament with an initial setup of five groups.
+To illustrate, let's consider a tournament with an initial setup of five pools.
 Below is an example showcasing how the tree structure appears when the aforementioned option is not selected.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
 </p>
 
-In this scenario, only five groups are formed in the second phase.
-However, in the third phase, 'Group 3' consists of just one team, making it impossible to hold a match.
-Consequently, this team automatically advances to the semifinals, which may not be an ideal outcome compared to the
-alternative.
+In this scenario, only five pools are formed in the second phase.
+However, in the third phase, 'Pool 3' consists of just one team, making it impossible to hold a match, and the team that
+reaches this pool will become a *bye*.
+Consequently, this team automatically advances to the semifinals and wins a medal, which may not be an ideal outcome
+compared to the alternative.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
 </p>
 
-Now, in the revised setup, phase two comprises eight groups.
-Among these, only groups four and five have two teams each and thus will participate in matches.
-The remaining teams in the other groups will progress automatically to phase 3.
+Now, in the revised setup, phase two comprises eight pools.
+Among these, only pools four and five have two teams each and thus will participate in matches.
+The remaining teams in the other pools are byes and will progress automatically to phase 3.
 Despite this structure, there are two notable benefits:
 
 1. No team advances directly to the later stages of the tournament, preventing a team from potentially winning a medal
    without facing crucial matches.
 2. Groups 4 and 5 are the exclusive ones with matches scheduled; however, they are assigned - whenever possible - teams
-   that did not secure first place in their previous group.
+   that did not secure first place in their previous pool.
    This method only imposes penalties on teams that did not come out as the primary victors at the beginning.
 
-It is essential to note that changing the setting to 'Resolve matches without combat as soon as possible' after some
-groups have already been created will result in those groups being deleted.
+It is essential to note that changing the setting to `Resolve team byes as soon as possible` after some
+pools have already been created will result in those pools being deleted.
 
-> **Tip:** If you decide to create a specific number of groups in the initial phase that is not a power of two, it's
+> **Tip:** If you decide to create a specific number of pools in the initial phase that is not a power of two, it's
 > crucial to understand that there won't be an ideal solution available.
 > The decision to choose any of the generation options mentioned earlier is up to you.
-> If none of these options meet your needs, you might want to consider forming fewer groups with more teams and ensuring
-> that the total number of groups in the first phase is a power of two.
+> If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
+> that the total number of pools in the first phase is a power of two.
 
 ### League options
 
