@@ -16,7 +16,7 @@ Once there, proceed by clicking on the `+` icon to initiate the addition of a ne
 
 A diverse array of tournament types is available for selection based on specific requirements.
 
-### Championship
+### Championship (Tentori Shiai)
 
 For instance, a Championship entails a traditional bracket-style tournament structure where teams are divided into
 groups.
@@ -30,7 +30,7 @@ To illustrate visually:
 The groups depicted on the left side hosting three teams each represent a league format.
 Further details regarding how these groups are determined will be provided subsequently.
 
-### League
+### League (Saotori shiai)
 
 In this particular type of tournament, all participating teams face off against one another.
 It is crucial to note that this format may consume significant time due to its comprehensive nature.
@@ -44,10 +44,11 @@ Scaling up to six teams would extend this duration accordingly to 1 hour and a h
 
 ### Kachinuki
 
-Referred to as the "king of the mountain," kachinuki is a competition in which a participant, while prevailing in bouts,
-remains on the shiaijo to face the next challenger.
+Kachinuki is a competition in which a participant, while prevailing in bouts, remains on the shiaijo to face the next
+challenger.
+Referred also as the "king of the mountain" or "king of the hill".
 
-### Loop
+### Loop (Saotori shiai without rest)
 
 In a loop tournament, a kendoka competes against all other kendokas regardless of wins or losses.
 For instance, in an eight-competitor tournament, the first competitor engages in seven consecutive matches without
