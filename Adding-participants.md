@@ -24,7 +24,7 @@ follow these steps:
 
 3. You have the option to take multiple photos. Afterward, choose the best one by using the select button. Once you
    close the picture panel, you will return to the participant editing window where you can view and select your image.
-   Remember to click 'Update' to save all changes securely.
+   Remember to click `Update` to save all changes securely.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantPicture.png" width="400" alt="Participant Picture"> 

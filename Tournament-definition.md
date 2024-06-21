@@ -110,7 +110,7 @@ Below is an example showcasing how the tree structure appears when the aforement
 </p>
 
 In this scenario, only five pools are formed in the second phase.
-However, in the third phase, 'Pool 3' consists of just one team, making it impossible to hold a match, and the team that
+However, in the third phase, `Pool 3` consists of just one team, making it impossible to hold a match, and the team that
 reaches this pool will become a *bye*.
 Consequently, this team automatically advances to the semifinals and wins a medal, which may not be an ideal outcome
 compared to the alternative.

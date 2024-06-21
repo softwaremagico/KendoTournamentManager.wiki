@@ -9,7 +9,7 @@ This becomes particularly beneficial because it allows for the generation of sta
 enabling performance comparisons between different clubs.
 
 Creating a club is straightforward.
-Access the `Registry` option in the main menu and then choose 'Clubs' from the secondary menu.
+Access the `Registry` option in the main menu and then choose `Clubs` from the secondary menu.
 This selection will direct you to the clubs view where you can add, remove, or edit any club as
 needed.
 

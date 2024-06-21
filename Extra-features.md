@@ -41,7 +41,7 @@ own [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/S
 and [fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights) information
 by receiving a token.
 This enables competitors to track their progress without needing to create an account for each member from your club.
-The duration of the session generated for a participant is determined by the 'jwt.participant.expiration' property,
+The duration of the session generated for a participant is determined by the `jwt.participant.expiration` property,
 which defaults to 317098000000 milliseconds (equivalent to one year).
 
 <p align="center">
@@ -49,4 +49,4 @@ which defaults to 317098000000 milliseconds (equivalent to one year).
 </p>
 
 As previously mentioned, these credentials are stored in the local storage of the guest's browser.
-If they are using incognito mode or a similar feature, these credentials will be lost upon closing the browser.
+If they are using *incognito mode* or a similar feature, these credentials will be lost upon closing the browser.

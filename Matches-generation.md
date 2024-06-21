@@ -18,7 +18,7 @@ and `random`.
 
 ### Sorted order
 
-Opting for alphabetical order entails selecting the 'sorted' option in the generation window, which adds teams according
+Opting for alphabetical order entails selecting the `sorted` option in the generation window, which adds teams according
 to their name's order.
 This method ensures consistency in team placement regardless of how many times you click on the button.
 
@@ -28,7 +28,7 @@ This method ensures consistency in team placement regardless of how many times y
 
 ### Random order
 
-Alternatively, if you prefer a random arrangement of teams, you can choose the 'random' option in the window.
+Alternatively, if you prefer a random arrangement of teams, you can choose the `random` option in the window.
 Each click on this button generates a new random team order.
 
 <p align="center">
@@ -68,7 +68,7 @@ In kachinuki mode, you have the flexibility to choose the sequence in which team
 Traditionally, teams are arranged from least to most experienced members, but this can be customized according to your
 preference.
 
-> **Tip:** utilize the 'wizard' button which automatically organizes teams based on their statistics.
+> **Tip:** utilize the `wizard` button which automatically organizes teams based on their statistics.
 > This feature arranges teams from those with lower statistics to those with better statistics.
 
 Once you establish the order, only one match will be initiated initially.
@@ -97,7 +97,7 @@ especially if avoiding `repeated matches option` is preferred.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
 </p>
 
-> **Tip:** To sort teams based on their statistics, use the 'wizard' button.
+> **Tip:** To sort teams based on their statistics, use the `wizard` button.
 > This feature arranges teams in descending order, starting with those boasting superior statistics and moving down to
 > those with lower performance metrics.
 
@@ -156,7 +156,7 @@ bracket.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMaximumFights.gif" width="800" alt="Match generation"> 
 </p>
 
-In an instance where there are four teams in the first pool and 'maximize' option is enabled, six matches will be
+In an instance where there are four teams in the first pool and `maximize` option is enabled, six matches will be
 generated.
 Conversely, in the second pool with only three teams present, three matches will be created.
 

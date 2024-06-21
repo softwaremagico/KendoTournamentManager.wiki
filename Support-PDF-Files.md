@@ -57,7 +57,7 @@ pen.
 
 To access this feature for generating match lists within tournaments, kindly navigate
 to [matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation) under
-'tournaments section' and opt for download from the top menu.
+`tournaments section` and opt for download from the top menu.
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightList.gif" width="800" alt="Fight List"> 
