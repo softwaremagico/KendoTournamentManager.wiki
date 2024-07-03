@@ -116,15 +116,15 @@ which won't have any consecutive games.
 With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
 The alteration lies solely in how teams are distributed.
 
-# Championship
+# Championship (Senshuken)
 
 Championship tournaments differ slightly from other formats.
 Notably, the fight generation button is replaced by a new one representing tournament brackets.
 These brackets depict the championship's tree structure organized into levels from left to right.
 
-Only the initial level is editable, where teams are added to define each pool or group located on the left side of the
+Only the initial phase is editable, where teams are added to define each pool or group located on the left side of the
 screen.
-Subsequent levels automatically populate with winners from prior rounds as standard practice in such tournaments.
+Subsequent phases automatically populate with winners from prior rounds as standard practice in such tournaments.
 
 To populate a pool, simply drag and drop a team into it.
 The order of the teams within the group is significant, much like in a league setting.
@@ -142,12 +142,12 @@ Remember that each group will establish a basic league structure.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMatches.gif" width="800" alt="Match generation"> 
 </p>
 
-By default, the feature `Generating the maximum number of matches` is turned off.
-This means that each team participates in a maximum of two matches.
+By default, the feature `saotori Shiai` is turned on, generating a round-robin league. 
+If turned off, it means that each team participates in a maximum of two matches:
 For instance, if there are three teams in the first pool, each team plays two matches;
 while in the second pool with only two teams, one match suffices.
 
-To switch to a full round-robin format (all versus all) for each group, modify this setting in the tournament edition
+To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, modify this setting in the tournament edition
 window.
 For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
 bracket.
@@ -164,7 +164,7 @@ Conversely, in the second pool with only three teams present, three matches will
 
 Once all initial level matches conclude, the system will automatically set up subsequent level matchups based on pool
 winners.
-This process is automated but ensure that all fights have been completed before proceeding further:
+This process is automated but ensures that all fights have been completed before proceeding further:
 
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/AdvancingOnTheTournament.gif" width="800" alt="Match generation"> 

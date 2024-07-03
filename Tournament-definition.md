@@ -16,13 +16,19 @@ Once there, proceed by clicking on the `+` icon to initiate the addition of a ne
 
 A diverse array of tournament types is available for selection based on specific requirements.
 
-### Championship (Tentori Shiai)
+### Championship (Senshuken)
 
 For instance, a Championship entails a traditional bracket-style tournament structure where teams are divided into
 groups.
 Winners from each pool progress through a tree format, competing against other teams that advance along different
 branches.
 The pinnacle of this structure culminates in the final match to determine the champion.
+
+During the initial phase of the championship, when there are only two teams in each pool,
+matches are generated using a *tentori shiai* mode.
+However, if a pool contains more than two teams, *saotori shiai* is used to generate the matches if
+the [default configuration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#championship-options)
+is not changed.
 
 To illustrate visually:
 ![Tournament Tree](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/TournamentBrackets.svg)
