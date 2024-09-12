@@ -86,7 +86,7 @@ You have the option to modify how drawn matches are handled when setting up the 
 By default, if there is no clear winner in a match, both teams are disqualified.
 However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
 
-# Sorting Tournament
+# Dethrone the King Tournament
 
 Exhibits a behavior akin to Kachinuki.
 
