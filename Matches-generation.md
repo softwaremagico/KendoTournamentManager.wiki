@@ -86,6 +86,15 @@ You have the option to modify how drawn matches are handled when setting up the 
 By default, if there is no clear winner in a match, both teams are disqualified.
 However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
 
+# Sorting Tournament
+
+Exhibits a behavior akin to Kachinuki.
+
+### Draw resolution
+
+When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
+However, unlike the Kachinuki option, there must always be a declared winner.
+
 # Loop
 
 In a loop tournament, each competitor faces all others without breaks.
@@ -142,7 +151,7 @@ Remember that each group will establish a basic league structure.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMatches.gif" width="800" alt="Match generation"> 
 </p>
 
-By default, the feature `saotori Shiai` is turned on, generating a round-robin league. 
+By default, the feature `saotori shiai` is turned on, generating a round-robin league. 
 If turned off, it means that each team participates in a maximum of two matches:
 For instance, if there are three teams in the first pool, each team plays two matches;
 while in the second pool with only two teams, one match suffices.

@@ -61,6 +61,21 @@ For instance, in an eight-competitor tournament, the first competitor engages in
 breaks.
 Subsequently, the second contender participates in another seven successive bouts, and so forth.
 
+### Sorting Tournament
+
+A sorting tournament is a competitive event where participants strive to secure the highest rankings.
+Typically, competitors are arranged according to their previous standings, beginning with those ranked lowest.
+Each competitor faces off against the next until they are defeated.
+In the initial round, one participant will emerge as the first-place winner,
+followed by subsequent rounds to determine second place, third place, and so on.
+
+This format tends to produce a significant number of matches among lower-ranked competitors while fewer matches occur at
+higher ranks.
+This structure benefits less skilled participants by providing ample training opportunities, whereas more skilled
+competitors primarily focus on defending their positions.
+
+The tournament is inspired by the "Senbatsu shiai" method and incorporates principles from the bubble sort algorithm.
+
 ### Custom
 
 No specific regulations are imposed here, allowing for flexibility in match arrangements according to preferences.
@@ -158,6 +173,11 @@ team1 vs. team3, and then finally, team2 vs. team3.
 In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
 resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
 shiaijo or if the last team takes their place.
+
+### Sorting Tournament options
+
+When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
+However, unlike the Kachinuki option, there must always be a declared winner.
 
 ### Loop options
 
