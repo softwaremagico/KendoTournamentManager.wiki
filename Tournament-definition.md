@@ -61,7 +61,7 @@ For instance, in an eight-competitor tournament, the first competitor engages in
 breaks.
 Subsequently, the second contender participates in another seven successive bouts, and so forth.
 
-### Sorting Tournament
+### Dethrone the King tournament
 
 A sorting tournament is a competitive event where participants strive to secure the highest rankings.
 Typically, competitors are arranged according to their previous standings, beginning with those ranked lowest.
@@ -175,7 +175,7 @@ In case of a draw during a match, the resolution can be determined by selecting 
 resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
 shiaijo or if the last team takes their place.
 
-### Sorting Tournament options
+### Dethrone the King Tournament options
 
 When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
 However, unlike the Kachinuki option, there must always be a declared winner.
