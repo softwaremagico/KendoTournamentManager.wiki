@@ -74,7 +74,8 @@ higher ranks.
 This structure benefits less skilled participants by providing ample training opportunities, whereas more skilled
 competitors primarily focus on defending their positions.
 
-The tournament is inspired by the "Senbatsu shiai" method and incorporates principles from the bubble sort algorithm.
+The tournament is inspired by the "Senbatsu shiai" method and incorporates principles from the 
+[bubble sort](https://en.wikipedia.org/wiki/Bubble_sort) algorithm.
 
 ### Custom
 
