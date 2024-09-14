@@ -68,6 +68,9 @@ Typically, competitors are arranged according to their previous standings, begin
 Each competitor faces off against the next until they are defeated.
 In the initial round, one participant will emerge as the first-place winner,
 followed by subsequent rounds to determine second place, third place, and so on.
+Basically, at the initial round, a king will be declared as the tournament winner.
+However, the tournament will continue, with subsequent rounds determining the hierarchy among the vassals based on the
+outcomes of previous rounds.
 
 This format tends to produce a significant number of matches among lower-ranked competitors while fewer matches occur at
 higher ranks.
