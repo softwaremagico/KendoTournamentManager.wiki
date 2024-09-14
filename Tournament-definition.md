@@ -74,8 +74,11 @@ higher ranks.
 This structure benefits less skilled participants by providing ample training opportunities, whereas more skilled
 competitors primarily focus on defending their positions.
 
-The tournament is inspired by the "Senbatsu shiai" method and incorporates principles from the 
+The tournament is inspired by the "Koten shiai" method and incorporates principles from the
 [bubble sort](https://en.wikipedia.org/wiki/Bubble_sort) algorithm.
+In the initial iteration, this game mode functions as a standard "Koten shiai" mode until a king is established.
+Additional iterations are included to create a comprehensive ranking that organizes all participants based on their
+skill levels.
 
 ### Custom
 
