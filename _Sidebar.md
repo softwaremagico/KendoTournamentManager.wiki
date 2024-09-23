@@ -34,7 +34,8 @@
 * [Matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation)
    * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#league)
    * [Kachinuki](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#kachinuki)
-   * [Sorting Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#sorting-tournament)
+   * [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#senbatsu)
+   * [Dethrone the King](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#dethrone-the-king)
    * [Loop](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#loop)
    * [Championship](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#championship)
 
@@ -69,4 +70,5 @@
 * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League)
 * [League with a final match](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League-with-a-final-match)
 * [Big tournament event](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#Big-tournament-event)
+* [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#senbatsu)
 

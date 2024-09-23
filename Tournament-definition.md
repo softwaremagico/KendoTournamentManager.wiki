@@ -61,6 +61,28 @@ For instance, in an eight-competitor tournament, the first competitor engages in
 breaks.
 Subsequently, the second contender participates in another seven successive bouts, and so forth.
 
+### Senbatsu
+
+In a Senbatsu tournament, also known as Senbatsu shiai, participants are ranked based on their abilities,
+with those exhibiting higher skills positioned at the top.
+This ranking resembles a "ladder" that competitors must ascend to achieve victory.
+Matches are conducted by the lowest-ranked competitor, who selects an opponent for their fight.
+This competitor can only challenge someone positioned within a specified distance above them,
+referred to as challenge distance, which can be adjusted for each tournament.
+If the challenger wins, they take the place of the defeated opponent;
+there are no draws allowed, and winning is necessary for replacing the challenged competitor.
+The loser is then eliminated from the tournament.
+Following this match, a new bout begins with the next competitor at the bottom of the ladder,
+continuing until only one team remains.
+
+The structure of this tournament emphasizes competitors with lower rankings since they are likely to engage in more
+matches if successful.
+Each participant will compete in at least one fight and potentially up to as many matches as there are teams minus one.
+In this context, where `t` represents the number of teams, the total number of matches can be calculated using the
+formula `$(t-1)`.
+This format allows for a quick progression through rounds and is well-suited for accommodating a large number of
+competitors.
+
 ### Dethrone the King tournament
 
 A sorting tournament is a competitive event where participants strive to secure the highest rankings.
@@ -71,6 +93,8 @@ followed by subsequent rounds to determine second place, third place, and so on.
 Basically, at the initial round, a king will be declared as the tournament winner.
 However, the tournament will continue, with subsequent rounds determining the hierarchy among the vassals based on the
 outcomes of previous rounds.
+In this tournament, where we call `t` as the number of teams,
+the total number of matches can be calculated using the formula `$(t*(t-1))/2`.
 
 This format tends to produce a significant number of matches among lower-ranked competitors while fewer matches occur at
 higher ranks.
@@ -180,6 +204,12 @@ team1 vs. team3, and then finally, team2 vs. team3.
 In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
 resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
 shiaijo or if the last team takes their place.
+
+### Senbatsu options
+
+The sole customizable feature available in this tournament is the "Challenge distance." 
+This refers to the maximum distance from which a challenger can select an opponent.
+In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking ladder.
 
 ### Dethrone the King Tournament options
 

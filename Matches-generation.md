@@ -86,6 +86,35 @@ You have the option to modify how drawn matches are handled when setting up the 
 By default, if there is no clear winner in a match, both teams are disqualified.
 However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
 
+# Senbatsu
+
+Utilize the `wizard` to establish the ladder structure.
+The system will rank competitors based on their performance from the previous year,
+placing those with lower ranks at the bottom of the ladder.
+Once the ranking is established, press the '+' button to initiate a new challenge each time the prior one concludes.
+The user experience will provide guidance according to the selected 'challenge distance.'
+
+In this example, we present a Senbatsu tournament with rankings arranged from lowest to highest. :
+
+```
+"M. López", "Fabbro, C.", "Beranard, P.", "Colombo, S.", "Durand, J.", "Radríguez, Z." and "Fernández, F."
+```
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuOrder.png" width="800" alt="Senbatsu Order Generation"> 
+</p>
+
+The subsequent image illustrates the standard process for generating challenges.
+In this scenario, the red team remains unchanged as it always consists of the lowest-ranked team that has not been
+disqualified;
+in this case, it is represented by "M. López." He has the option to challenge any of the following opponents:
+"Fabbro, C." (not shown in the image), "Beranard, P.," and "Colombo, S." However, "Durand, J." and others cannot be
+challenged due to exceeding the permissible challenge distance for this tournament.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuFightGeneration.png" width="800" alt="Senbatsu Match Generation"> 
+</p>
+
 # Dethrone the King Tournament
 
 Exhibits a behavior akin to Kachinuki.
@@ -151,12 +180,13 @@ Remember that each group will establish a basic league structure.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMatches.gif" width="800" alt="Match generation"> 
 </p>
 
-By default, the feature `saotori shiai` is turned on, generating a round-robin league. 
+By default, the feature `saotori shiai` is turned on, generating a round-robin league.
 If turned off, it means that each team participates in a maximum of two matches:
 For instance, if there are three teams in the first pool, each team plays two matches;
 while in the second pool with only two teams, one match suffices.
 
-To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, modify this setting in the tournament edition
+To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, modify this setting in the
+tournament edition
 window.
 For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
 bracket.

@@ -45,13 +45,15 @@ purpose of monitoring their respective statistics.
 
 # League with a final match
 
-Feel free to explore various tournament formats and rules to suit your preferences. 
-For instance, you can design a league where teams with the highest scores compete in an additional match to determine the ultimate tournament winner.
+Feel free to explore various tournament formats and rules to suit your preferences.
+For instance, you can design a league where teams with the highest scores compete in an additional match to determine
+the ultimate tournament winner.
 
-To implement this idea in your championship, but do not create a tournament as a league, but as a championship. Select the
+To implement this idea in your championship, but do not create a tournament as a league, but as a championship. Select
+the
 option for generating
 the [maximum number of matches](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#championship-options)
-to simulate a league structure.  Now select [two
+to simulate a league structure. Now select [two
 winners](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#changing-the-number-of-winners-that-passes-the-first-level)
 for the tournament, and the result must be something like the next picture:
 
@@ -61,7 +63,7 @@ for the tournament, and the result must be something like the next picture:
 
 
 As you can see, the league will be performed as usual, but when finished and extra match will be added to include the
-desired final match. 
+desired final match.
 Perform it and the results will be reflected in the ranking.
 
 # Big tournament event
@@ -197,3 +199,32 @@ This allows interested parties, such as the audience, to access and track the fi
 Consider sharing tournament results on
 your [webpage](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage).
 Over time, your webpage will serve as an archive of all past tournaments held at your club.
+
+# Senbatsu
+
+To organize quick tournaments focused on competitors with lower skill levels, you can set up a Senbatsu tournament.
+
+Begin by defining the tournament and selecting the Senbatsu option.
+If desired, you may adjust the challenge distance, although keeping it at the default value is recommended.
+
+Next, access the match panel and select the `wizard` to establish the ladder structure,
+allowing the system to automatically rank competitors based on their skills.
+This ranking is derived from statistics collected over the past year;
+therefore, it is essential to have conducted previous tournaments within the system for this feature to function
+correctly.
+
+The lowest-ranked competitor will initiate the tournament by challenging another participant.
+The winner will ascend in rank and replace their opponent if that opponent held a higher position on the ladder.
+Conversely, the loser will be disqualified immediately.
+The tournament continues until all teams are eliminated, leaving only one victorious team.
+
+Examine this tournament format and evaluate various scenarios based on match outcomes:
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Senbatsu.gif" width="800" alt="Senbatsu"> 
+</p>
+
+It’s important to note that in the final rankings,
+the winning team may not necessarily be the one with the highest number of matches won;
+rather, victory is determined by which team remains at the top of the ladder.
+
