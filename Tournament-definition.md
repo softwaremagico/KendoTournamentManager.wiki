@@ -101,7 +101,8 @@ lower ranks, depending on their performance.
 More experienced competitors will engage in multiple consecutive matches, beginning with the most challenging ones. 
 This setup provides an advantage to less experienced competitors, as their opponents are likely to be fatigued.
 
-Reversing the team's order allows less skilled participants to take advantage of numerous training opportunities, 
+[Reversing the team's order](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#reverse-order)
+allows less skilled participants to take advantage of numerous training opportunities, 
 while more skilled competitors mainly concentrate on maintaining their positions.
 
 The tournament is inspired by the "Koten shiai" method and incorporates principles from the

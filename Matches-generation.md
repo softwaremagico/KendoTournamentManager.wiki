@@ -126,6 +126,10 @@ challenged due to exceeding the permissible challenge distance for this tourname
 
 Exhibits a behavior akin to Kachinuki.
 
+> **Tip:** To organize teams according to their statistics, click the `wizard` button. 
+> You can either maintain the default setting, which arranges the teams in descending order based on their skills, 
+> or select the reverse option to switch to ascending order.
+
 ### Draw resolution
 
 When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
