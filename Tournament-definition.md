@@ -86,7 +86,7 @@ competitors.
 ### Dethrone the King tournament
 
 A sorting tournament is a competitive event where participants strive to secure the highest rankings.
-Typically, competitors are arranged according to their previous standings, beginning with those ranked lowest.
+Typically, competitors are arranged according to their previous standings, beginning with those ranked highest.
 Each competitor faces off against the next until they are defeated.
 In the initial round, one participant will emerge as the first-place winner,
 followed by subsequent rounds to determine second place, third place, and so on.
@@ -96,16 +96,22 @@ outcomes of previous rounds.
 In this tournament, where we call `t` as the number of teams,
 the total number of matches can be calculated using the formula `$(t*(t-1))/2`.
 
-This format tends to produce a significant number of matches among lower-ranked competitors while fewer matches occur at
-higher ranks.
-This structure benefits less skilled participants by providing ample training opportunities, whereas more skilled
-competitors primarily focus on defending their positions.
+This format tends to produce a significant number of matches among high-ranked competitors while fewer matches occur at
+lower ranks, depending on their performance. 
+More experienced competitors will engage in multiple consecutive matches, beginning with the most challenging ones. 
+This setup provides an advantage to less experienced competitors, as their opponents are likely to be fatigued.
+
+Reversing the team's order allows less skilled participants to take advantage of numerous training opportunities, 
+while more skilled competitors mainly concentrate on maintaining their positions.
 
 The tournament is inspired by the "Koten shiai" method and incorporates principles from the
 [bubble sort](https://en.wikipedia.org/wiki/Bubble_sort) algorithm.
 In the initial iteration, this game mode functions as a standard "Koten shiai" mode until a king is established.
 Additional iterations are included to create a comprehensive ranking that organizes all participants based on their
 skill levels.
+
+After the conclusion of the matches, all competitors will be ranked based on their performance, 
+with the top performer designated as the "king," followed by others in descending order of their performance.
 
 ### Custom
 

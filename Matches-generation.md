@@ -62,6 +62,13 @@ Here is an example execution showcasing how these processes unfold:
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
 </p>
 
+### Reverse order
+
+This button, as its name suggests, reverses the current ranking of the teams. 
+For instance, if the ranking button organizes the teams from those with higher skills to those with lower skills, 
+using this button will rearrange them to display from the team with lower abilities to the one with higher abilities.
+This button will only be effective if teams have already been selected.
+
 # Kachinuki
 
 In kachinuki mode, you have the flexibility to choose the sequence in which teams will compete.
