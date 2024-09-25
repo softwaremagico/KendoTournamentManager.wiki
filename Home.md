@@ -35,6 +35,8 @@ In addition to this key benefit, there are several other advantages:
   minutes if all participants are already registered in the database. More information on how to do this can be
   found [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition).
 
+- There are various [tournament modes](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament) available that can meet your needs or inspire new modes you may not have considered.
+
 - During the tournament, you can efficiently update scores with just one click on your tablet. Detailed instructions on
   how to do this can be
   accessed [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores).
@@ -52,7 +54,6 @@ In addition to this key benefit, there are several other advantages:
   to [this link](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics).
 
 - By utilizing these digital tools, you have the potential to increase participation from individuals in your events.
-
 
 - To enhance participant engagement in your events, feedback can now be collected and utilized to create a more
   competitive environment where individuals can compare their performance.

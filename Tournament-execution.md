@@ -140,6 +140,8 @@ providing additional flexibility.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Timer.gif" width="800" alt="Timer from a match"> 
 </p>
 
+> **Tip:** You can open or close the timer by pressing `[t]` key.
+
 The timer changes color as the match nears its end, with digits turning yellow or red to indicate proximity to `00:00`
 and alert you to the approaching conclusion.
 The time of each match is recorded upon completion, allowing you to revisit any match and view the timer.
