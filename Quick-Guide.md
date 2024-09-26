@@ -30,3 +30,6 @@ Ultimately, you can retrieve rankings, result lists, and additional tournament-r
 
 ![Running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/Running%20a%20Tournament.svg)
 
+If everything is clear, you can [explore further](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access) 
+how this software functions, or you can directly view some examples [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples).
+
