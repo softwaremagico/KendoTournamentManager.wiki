@@ -1,6 +1,6 @@
-Guidance for upgrading from version 2.14.1 to 2.14.2:
-
 # From 2.14.1 to 2.14.2
+
+Guidance for upgrading from version 2.14.1 to 2.14.2:
 
 Changes have been made to the database encryption, resulting in modifications to certain column types in the database
 structure.
@@ -50,3 +50,58 @@ To update the system, all users in the `authenticated_users` table need to be re
 in the `authenticated_user_roles` table. 
 Users can then be re-added using the frontend following the instructions provided at this
 link: [First Access Instructions](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access).
+
+
+# From 2.14.X to 2.15.0
+
+New properties for a tournament must be included:
+
+```               
+alter table public.tournament_extra_properties
+    drop constraint tournament_extra_properties_property_key_check;
+
+alter table public.tournament_extra_properties
+    add constraint tournament_extra_properties_property_key_check
+        check ((property_key)::text = ANY
+               (ARRAY [('MAXIMIZE_FIGHTS'::character varying)::text, ('AVOID_DUPLICATES'::character varying)::text, ('KING_INDEX'::character varying)::text, ('KING_DRAW_RESOLUTION'::character varying)::text, ('DIPLOMA_NAME_HEIGHT'::character varying)::text, ('NUMBER_OF_WINNERS'::character varying)::text, ('LEAGUE_FIGHTS_ORDER_GENERATION'::character varying)::text, ('ODD_FIGHTS_RESOLVED_ASAP'::character varying)::text]));
+
+```
+
+# From version 2.15.X to 2.16.0
+
+Add the constraints needed for the new tournament types:
+
+```
+alter table public.tournaments
+    drop constraint tournaments_tournament_type_check;
+
+alter table public.tournaments
+    add constraint tournaments_tournament_type_check
+        check ((tournament_type)::text = ANY
+               (ARRAY [('CHAMPIONSHIP'::character varying)::text, ('TREE'::character varying)::text, ('LEAGUE'::character varying)::text, ('LOOP'::character varying)::text, ('CUSTOM_CHAMPIONSHIP'::character varying)::text, ('KING_OF_THE_MOUNTAIN'::character varying)::text, ('CUSTOMIZED'::character varying)::text, ('BUBBLE_SORT'::character varying)::text]));
+
+```
+
+# From version 2.16.0 to 2.17.0
+
+Add the constraints needed for the new tournament types:
+
+```
+alter table public.tournaments
+    drop constraint tournaments_tournament_type_check;
+
+alter table public.tournaments
+    add constraint tournaments_tournament_type_check
+        check ((tournament_type)::text = ANY
+               (ARRAY [('CHAMPIONSHIP'::character varying)::text, ('TREE'::character varying)::text, ('LEAGUE'::character varying)::text, ('LOOP'::character varying)::text, ('CUSTOM_CHAMPIONSHIP'::character varying)::text, ('KING_OF_THE_MOUNTAIN'::character varying)::text, ('CUSTOMIZED'::character varying)::text, ('SENBATSU'::character varying)::text, ('BUBBLE_SORT'::character varying)::text]));
+               
+               
+alter table public.tournament_extra_properties
+    drop constraint tournament_extra_properties_property_key_check;
+
+alter table public.tournament_extra_properties
+    add constraint tournament_extra_properties_property_key_check
+        check ((property_key)::text = ANY
+               (ARRAY [('MAXIMIZE_FIGHTS'::character varying)::text, ('AVOID_DUPLICATES'::character varying)::text, ('KING_INDEX'::character varying)::text, ('KING_DRAW_RESOLUTION'::character varying)::text, ('DIPLOMA_NAME_HEIGHT'::character varying)::text, ('NUMBER_OF_WINNERS'::character varying)::text, ('LEAGUE_FIGHTS_ORDER_GENERATION'::character varying)::text, ('ODD_FIGHTS_RESOLVED_ASAP'::character varying)::text, ('SENBATSU_CHALLENGE_DISTANCE'::character varying)::text]));
+
+```
