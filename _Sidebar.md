@@ -9,6 +9,9 @@
 # [Updating version](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions)
 
 * [From 2.14.1 to 2.14.2](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#2.14.2)
+* [From 2.14.X to 2.15.0](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#from-214x-to-2150)
+* [From 2.15.0 to 2.16.0](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#from-version-215x-to-2160)
+* [From 2.16.0 to 2.17.0](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions#from-version-2160-to-2170)
 
 # [Quick guide](https://github.com/softwaremagico/KendoTournamentManager/wiki/Quick-Guide)
 
