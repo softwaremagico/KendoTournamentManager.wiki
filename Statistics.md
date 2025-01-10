@@ -58,15 +58,17 @@ tournament.
 
 # Participants statistics
 
-To assess a competitor's performance, you can access their statistics which include information on roles played,
+To assess a competitor's performance, you can access their statistics, which include information on roles played,
 tournament participation, average data, scores, and more.
 The global ranking of the competitor is also provided for reference.
 
 Performance bars are generated to compare different statistics:
+
 - **Attack**: reflects the number of hits executed.
 - **Defense**: indicates the number of scores your opponent achieves against you.
 - **Willpower**: tracks attendance at tournaments.
-- **Aggressiveness**: measures the time a participant needs to score against an adversary; lower time indicates higher aggressiveness.
+- **Aggressiveness**: measures the time a participant needs to score against an adversary; lower time indicates higher
+  aggressiveness.
 - **Affection**: shows the time your opponent spends for scoring against you; more time suggests greater affection.
 
 Additionally, comparison charts are available.
@@ -74,6 +76,12 @@ Additionally, comparison charts are available.
 <p align="center">
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
 </p>
+
+The values for the sections 'your worst nightmare' and 'you are the worst nightmare of' indicate which opponent you have
+lost to the most and which one you have defeated the most, respectively. In the event of a tie, if multiple competitors
+have won an equal number of matches against you, or you are the worst nightmare of multiple opponents, the system will
+randomly select one to be displayed. It is also possible for the field 'you are the worst nightmare of' to be empty if
+there is no participant that you have defeated the most.
 
 The final section of the statistics covers the competitor's `achievements`.
 
