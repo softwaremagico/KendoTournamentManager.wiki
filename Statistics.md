@@ -77,11 +77,10 @@ Additionally, comparison charts are available.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
 </p>
 
-The values for the sections 'your worst nightmare' and 'you are the worst nightmare of' indicate which opponent you have
-lost to the most and which one you have defeated the most, respectively. In the event of a tie, if multiple competitors
-have won an equal number of matches against you, or you are the worst nightmare of multiple opponents, the system will
-randomly select one to be displayed. It is also possible for the field 'you are the worst nightmare of' to be empty if
-there is no participant that you have defeated the most.
+The values for the sections '**your worst nightmare**' and '**you are the worst nightmare of**' indicate which opponent
+you have lost to the most and which one you have defeated the most, respectively.
+In the event of a tie, all opponents who meet the criteria for inclusion will be displayed.
+Additionally, both fields may be empty if there are no participants who have defeated you or whom you have defeated.
 
 The final section of the statistics covers the competitor's `achievements`.
 
