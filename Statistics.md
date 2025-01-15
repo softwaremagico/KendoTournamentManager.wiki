@@ -95,7 +95,9 @@ Generally, achieving higher grades requires more significant challenges.
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/a_little_of_everything.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/billy_the_kid.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/bone_breaker.svg" width="60" alt="Achievement"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/climb_the_ladder.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/daruma.svg" width="60" alt="Achievement"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/dethrone_the_king.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/entrenched.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/first_blood.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/flexible_as_bamboo.svg" width="60" alt="Achievement"> 
