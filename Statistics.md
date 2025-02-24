@@ -44,6 +44,8 @@ A ranking icon will also be present at the bottom of this table.
 
 # Tournament statistics
 
+You can view the Participants statistics by selecting the appropriate button in the tournament list.
+
 Detailed statistics are available for individual tournaments including scores, rankings, participants' details, and
 visual representations like charts for easy comparison.
 These visuals may include comparisons of scores achieved, participation rates across different tournaments, time
@@ -58,8 +60,9 @@ tournament.
 
 # Participants statistics
 
-To assess a competitor's performance, you can access their statistics, which include information on roles played,
-tournament participation, average data, scores, and more.
+To assess a competitor's performance, you can access their statistics by selecting the appropriate button in the
+participant list, or alternatively, by double-clicking on a competitor's name in the fight panel.
+These statistics include information on roles played, tournament participation, average data, scores, and more.
 The global ranking of the competitor is also provided for reference.
 
 Performance bars are generated to compare different statistics:
