@@ -6,6 +6,26 @@ Please take a look at the next sections to understand what can/must be changed:
 
 ## Domain
 
+### Using a custom domain
+
+By default, I am assuming that you are deploying this application as a docker container on a server in the cloud.
+That means that probably you already have a domain that you must set on the application.
+Please, update `machine_domain` variable on `docker/.env` to match your existing domain.
+
+```
+machine_domain=mydomain.com
+[...]
+#Frontend
+protocol=https
+``` 
+
+Parameter `protocol` is assuming that you have also an SSL certificate.
+If is not the case, please change to `http`.
+I recommend you to use a `https` protocol with a certificate.
+If you do not have a certificate, please take a look at [Let's Encrypt](https://letsencrypt.org).
+Check
+section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
+
 ### Using localhost
 
 You can deploy the application in your desktop computer for testing it also with docker.
@@ -73,26 +93,6 @@ entryPoints:
 ```
 
 Finally, deploy the application using the usual `docker-compose` command.
-
-### Using a custom domain
-
-By default, I am assuming that you are deploying this application as a docker container on a server in the cloud.
-That means that probably you already have a domain that you must set on the application.
-Please, update `machine_domain` variable on `docker/.env` to match your existing domain.
-
-```
-machine_domain=mydomain.com
-[...]
-#Frontend
-protocol=https
-``` 
-
-Parameter `protocol` is assuming that you have also an SSL certificate.
-If is not the case, please change to `http`.
-I recommend you to use a `https` protocol with a certificate.
-If you do not have a certificate, please take a look at [Let's Encrypt](https://letsencrypt.org).
-Check
-section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
 ## Using a different database engine.
 
