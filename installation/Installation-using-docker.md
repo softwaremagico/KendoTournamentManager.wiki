@@ -20,9 +20,59 @@ machine_domain=localhost
 #Frontend
 protocol=http
 ``` 
+Since the system will be installed on localhost, SSL certificates are not required.
 
-And deploy the application using `docker-compose` command as usual. Ignore any information about SSL certificates as
-they are not available for localhost domain.
+In the `docker/docker-compose.yml` file, comment out the following lines by adding a `#` at the beginning:
+
+```
+kendo-tournament-rproxy:
+# - "traefik.http.routers.dashboard.tls.certresolver=https"
+
+kendo-tournament-frontend:
+# - "traefik.http.routers.kendo-tournament-frontend.tls.certresolver=https"
+
+kendo-tournament-backend:
+# - "traefik.http.routers.kendo-tournament-backend.tls.certresolver=https"
+```
+
+Additionally, change `https` to `http` in these lines:
+
+```
+kendo-tournament-rproxy:
+- "traefik.http.routers.dashboard.entrypoints=http"
+
+kendo-tournament-frontend:
+- "traefik.http.routers.kendo-tournament-frontend.entrypoints=http"
+
+kendo-tournament-backend:
+- "traefik.http.routers.kendo-tournament-backend.entrypoints=http"
+```
+
+Next, remove all SSL configurations from the reverse proxy by commenting out this line in `/docker/traefik/Dockerfile`:
+
+```
+#ADD config/* /config/
+```
+
+This prevents copying SSL configurations to the server.
+Then, disable all HTTP to HTTPS redirections in `/docker/traefik/traefik.yml` by commenting out the following lines:
+
+```
+entryPoints:
+  http:
+    address: ":80"
+#    http:
+#      redirections:
+#        entryPoint:
+#          to: https
+#          scheme: https
+#          permanent: true
+#  https:
+#    address: ":443"
+
+```
+
+Finally, deploy the application using the usual `docker-compose` command.
 
 ### Using a custom domain
 
