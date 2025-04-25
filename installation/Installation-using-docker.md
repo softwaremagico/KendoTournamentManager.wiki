@@ -22,8 +22,8 @@ protocol=https
 Parameter `protocol` is assuming that you have also an SSL certificate.
 If is not the case, please change to `http`.
 I recommend you to use a `https` protocol with a certificate.
-If you do not have a certificate, please take a look at [Let's Encrypt](https://letsencrypt.org).
-Check
+The system will automatically generate the certificate for you.
+For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
 section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
 ### Using localhost
@@ -40,6 +40,7 @@ machine_domain=localhost
 #Frontend
 protocol=http
 ``` 
+
 Since the system will be installed on localhost, SSL certificates are not required.
 
 In the `docker/docker-compose.yml` file, comment out the following lines by adding a `#` at the beginning:
