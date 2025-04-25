@@ -95,6 +95,10 @@ entryPoints:
 
 Finally, deploy the application using the usual `docker-compose` command.
 
+> **Note:** When accessing the tool via the localhost configuration without a domain, your computer will be isolated,
+> and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating multiple
+> devices for each shiaijo will not work because they are unable to communicate with your server.
+
 ## Using a different database engine.
 
 If you want to use a different database engine, add the correct jar dependency with the jdbc connector
