@@ -19,10 +19,7 @@ machine_domain=mydomain.com
 protocol=https
 ``` 
 
-Parameter `protocol` is assuming that you have also an SSL certificate.
-If is not the case, please change to `http`.
-I recommend you to use a `https` protocol with a certificate.
-The system will automatically generate the certificate for you.
+Use a `https` protocol as the system will automatically generate a certificate for you.
 For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
 section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
@@ -96,7 +93,8 @@ entryPoints:
 Finally, deploy the application using the usual `docker-compose` command.
 
 > **Note:** When accessing the tool via the localhost configuration without a domain, your computer will be isolated,
-> and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating multiple
+> and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating
+> multiple
 > devices for each shiaijo will not work because they are unable to communicate with your server.
 
 ## Using a different database engine.
