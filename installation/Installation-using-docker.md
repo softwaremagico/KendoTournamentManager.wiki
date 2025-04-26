@@ -101,7 +101,8 @@ Finally, deploy the application using the usual `docker-compose` command.
 > HTTP has been cached in your browser.
 > Ensure that the final URL in your browser is `http://localhost` and that it does not change to `https://localhost`
 > automatically.
-> If this is the case, temporarily disable your browser cache or clear it completely.
+> If this is the case, temporarily disable your browser cache or clear it completely. 
+> You can also try using a different browser or switch to incognito mode.
 
 ## Using a different database engine.
 
