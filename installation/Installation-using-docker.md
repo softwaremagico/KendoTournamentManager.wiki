@@ -29,6 +29,11 @@ You can deploy the application in your desktop computer for testing it also with
 It is not recommended for a real environment but is an easy way to check the state of the art on this application and if
 it fits to your needs or not.
 
+> **Note:** When accessing the tool via the localhost configuration without a domain, your computer will be isolated,
+> and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating
+> multiple
+> devices for each shiaijo will not work because they are unable to communicate with your server.
+
 On `docker/.env` set:
 
 ```
@@ -92,10 +97,11 @@ entryPoints:
 
 Finally, deploy the application using the usual `docker-compose` command.
 
-> **Note:** When accessing the tool via the localhost configuration without a domain, your computer will be isolated,
-> and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating
-> multiple
-> devices for each shiaijo will not work because they are unable to communicate with your server.
+> **Tip:** If you have attempted to access localhost with HTTPS enabled, it is possible that the redirect from HTTPS to
+> HTTP has been cached in your browser.
+> Ensure that the final URL in your browser is `http://localhost` and that it does not change to `https://localhost`
+> automatically.
+> If this is the case, temporarily disable your browser cache or clear it completely.
 
 ## Using a different database engine.
 
