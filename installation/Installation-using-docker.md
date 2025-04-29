@@ -23,6 +23,8 @@ Use a `https` protocol as the system will automatically generate a certificate f
 For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
 section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
+The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using `https://<your-domain>/`
+
 ### Using localhost
 
 You can deploy the application in your desktop computer for testing it also with docker.
@@ -103,6 +105,8 @@ Finally, deploy the application using the usual `docker-compose` command.
 > automatically.
 > If this is the case, temporarily disable your browser cache or clear it completely. 
 > You can also try using a different browser or switch to incognito mode.
+
+When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
 
 ## Using a different database engine.
 
