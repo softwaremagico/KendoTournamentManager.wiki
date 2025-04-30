@@ -117,6 +117,18 @@ Alternatively, wait for at least 30 seconds to confirm that all services have st
 
 When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
 
+#### Troubleshooting
+
+If you continue to experience issues when accessing `localhost`, please follow these steps:
+
+1. Verify that you have completed all the instructions outlined above. Consider downloading a fresh copy of the tool to ensure all configuration files are correct.
+
+2. Confirm that the backend is operational by checking the logs using the command `docker logs kendo-tournament-backend`. Look for a `### Server started ###` message within the log, typically appearing shortly after the tool’s title.
+
+3. Try accessing the backend directly at `http://localhost/kendo-tournament-backend` to confirm if the API is reachable.
+
+4. Make sure that any third-party software, such as antivirus programs or firewalls, is not interfering with the application. Adjust their settings accordingly if necessary.
+
 ## Using a different database engine.
 
 If you want to use a different database engine, add the correct jar dependency with the jdbc connector
