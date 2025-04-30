@@ -17,6 +17,7 @@ machine_domain=mydomain.com
 [...]
 #Frontend
 protocol=https
+websocket_protocol=https
 ``` 
 
 Use a `https` protocol as the system will automatically generate a certificate for you.
@@ -43,6 +44,7 @@ machine_domain=localhost
 [...]
 #Frontend
 protocol=http
+websocket_protocol=http
 ``` 
 
 Since the system will be installed on localhost, SSL certificates are not required.
