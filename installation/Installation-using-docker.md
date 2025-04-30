@@ -108,6 +108,13 @@ Finally, deploy the application using the usual `docker-compose` command.
 > If this is the case, temporarily disable your browser cache or clear it completely. 
 > You can also try using a different browser or switch to incognito mode.
 
+Finally, verify that all services are running properly by executing the command:
+
+```
+docker ps
+```
+Alternatively, wait for at least 30 seconds to confirm that all services have started.
+
 When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
 
 ## Using a different database engine.
