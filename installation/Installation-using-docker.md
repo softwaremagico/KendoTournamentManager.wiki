@@ -13,7 +13,7 @@ That means that probably you already have a domain that you must set on the appl
 Please, update `machine_domain` variable on `docker/.env` to match your existing domain.
 
 ```
-machine_domain=mydomain.com
+machine_domain=<your-domain>
 [...]
 #Frontend
 protocol=https
