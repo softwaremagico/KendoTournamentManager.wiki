@@ -101,6 +101,24 @@ entryPoints:
 
 ```
 
+Optionally, to prevent the tool from running continuously on your computer when not desired, modify the `docker/docker-compose.yml` file as follows:
+
+```
+kendo-tournament-rproxy:
+  # restart: always
+  restart: unless-stopped
+
+kendo-tournament-frontend:
+  # restart: always
+  restart: unless-stopped
+
+kendo-tournament-backend:
+  # restart: always
+  restart: unless-stopped
+```
+
+This configuration allows you to stop the tool at any time by executing `docker-compose stop` within its docker directory.
+
 Finally, deploy the application using the usual `docker-compose` command.
 
 > **Tip:** If you have attempted to access localhost with HTTPS enabled, it is possible that the redirect from HTTPS to
