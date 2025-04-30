@@ -58,6 +58,7 @@ kendo-tournament-frontend:
 
 kendo-tournament-backend:
 # - "traefik.http.routers.kendo-tournament-backend.tls.certresolver=https"
+# - "traefik.http.routers.kendo-tournament-backend-api.tls.certresolver=https"
 ```
 
 Additionally, change `https` to `http` in these lines:
@@ -71,6 +72,7 @@ kendo-tournament-frontend:
 
 kendo-tournament-backend:
 - "traefik.http.routers.kendo-tournament-backend.entrypoints=http"
+- "traefik.http.routers.kendo-tournament-backend-api.entrypoints=http"
 ```
 
 Next, remove all SSL configurations from the reverse proxy by commenting out this line in `/docker/traefik/Dockerfile`:
