@@ -35,7 +35,9 @@ In addition to this key benefit, there are several other advantages:
   minutes if all participants are already registered in the database. More information on how to do this can be
   found [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition).
 
-- There are various [tournament modes](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament) available that can meet your needs or inspire new modes you may not have considered.
+- There are
+  various [tournament modes](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament)
+  available that can meet your needs or inspire new modes you may not have considered.
 
 - During the tournament, you can efficiently update scores with just one click on your tablet. Detailed instructions on
   how to do this can be
@@ -60,6 +62,11 @@ In addition to this key benefit, there are several other advantages:
 
 - An idea for gamification has been implemented to boost participation levels. You may access this
   concept [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements).
+
+In addition to the previously mentioned technical advantages, it is important to note that Kendo Tournament Manager is a
+free tool utilized by numerous clubs.
+This allows us to incorporate experience from various clubs and countries into a single platform.
+Our goal is to develop an excellent tool that meets the needs of users in a wide range of situations.
 
 ## What is required to run this tool?
 
