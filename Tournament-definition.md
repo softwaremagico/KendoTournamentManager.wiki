@@ -97,12 +97,12 @@ In this tournament, where we call `t` as the number of teams,
 the total number of matches can be calculated using the formula `$(t*(t-1))/2`.
 
 This format tends to produce a significant number of matches among high-ranked competitors while fewer matches occur at
-lower ranks, depending on their performance. 
-More experienced competitors will engage in multiple consecutive matches, beginning with the most challenging ones. 
+lower ranks, depending on their performance.
+More experienced competitors will engage in multiple consecutive matches, beginning with the most challenging ones.
 This setup provides an advantage to less experienced competitors, as their opponents are likely to be fatigued.
 
 [Reversing the team's order](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#reverse-order)
-allows less skilled participants to take advantage of numerous training opportunities, 
+allows less skilled participants to take advantage of numerous training opportunities,
 while more skilled competitors mainly concentrate on maintaining their positions.
 
 The tournament is inspired by the "Koten shiai" method and incorporates principles from the
@@ -111,7 +111,7 @@ In the initial iteration, this game mode functions as a standard "Koten shiai" m
 Additional iterations are included to create a comprehensive ranking that organizes all participants based on their
 skill levels.
 
-After the conclusion of the matches, all competitors will be ranked based on their performance, 
+After the conclusion of the matches, all competitors will be ranked based on their performance,
 with the top performer designated as the "king," followed by others in descending order of their performance.
 
 ### Custom
@@ -198,6 +198,12 @@ pools have already been created will result in those pools being deleted.
 > If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
 > that the total number of pools in the first phase is a power of two.
 
+#### Changing the number of winners that passes the first level
+
+In certain championships, it is preferable to advance two winners from the first pool.
+This option can be selected when creating
+the [matches from the tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#changing-the-number-of-winners-that-passes-the-first-level).
+
 ### League options
 
 The initial team to be selected for the match will be the first one out.
@@ -214,9 +220,10 @@ shiaijo or if the last team takes their place.
 
 ### Senbatsu options
 
-The sole customizable feature available in this tournament is the "Challenge distance." 
+The sole customizable feature available in this tournament is the "Challenge distance."
 This refers to the maximum distance from which a challenger can select an opponent.
-In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking ladder.
+In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking
+ladder.
 
 ### Dethrone the King Tournament options
 
