@@ -13,15 +13,18 @@ That means that probably you already have a domain that you must set on the appl
 Please, update `machine_domain` variable on `docker/.env` to match your existing domain.
 
 ```
-machine_domain=mydomain.com
+machine_domain=<your-domain>
 [...]
 #Frontend
 protocol=https
+websocket_protocol=https
 ``` 
 
 Use a `https` protocol as the system will automatically generate a certificate for you.
 For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
 section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
+
+The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using `https://<your-domain>/`
 
 ### Using localhost
 
@@ -41,6 +44,7 @@ machine_domain=localhost
 [...]
 #Frontend
 protocol=http
+websocket_protocol=http
 ``` 
 
 Since the system will be installed on localhost, SSL certificates are not required.
@@ -56,6 +60,7 @@ kendo-tournament-frontend:
 
 kendo-tournament-backend:
 # - "traefik.http.routers.kendo-tournament-backend.tls.certresolver=https"
+# - "traefik.http.routers.kendo-tournament-backend-api.tls.certresolver=https"
 ```
 
 Additionally, change `https` to `http` in these lines:
@@ -69,6 +74,7 @@ kendo-tournament-frontend:
 
 kendo-tournament-backend:
 - "traefik.http.routers.kendo-tournament-backend.entrypoints=http"
+- "traefik.http.routers.kendo-tournament-backend-api.entrypoints=http"
 ```
 
 Next, remove all SSL configurations from the reverse proxy by commenting out this line in `/docker/traefik/Dockerfile`:
@@ -95,6 +101,24 @@ entryPoints:
 
 ```
 
+Optionally, to prevent the tool from running continuously on your computer when not desired, modify the `docker/docker-compose.yml` file as follows:
+
+```
+kendo-tournament-rproxy:
+  # restart: always
+  restart: unless-stopped
+
+kendo-tournament-frontend:
+  # restart: always
+  restart: unless-stopped
+
+kendo-tournament-backend:
+  # restart: always
+  restart: unless-stopped
+```
+
+This configuration allows you to stop the tool at any time by executing `docker-compose stop` within its docker directory.
+
 Finally, deploy the application using the usual `docker-compose` command.
 
 > **Tip:** If you have attempted to access localhost with HTTPS enabled, it is possible that the redirect from HTTPS to
@@ -103,6 +127,27 @@ Finally, deploy the application using the usual `docker-compose` command.
 > automatically.
 > If this is the case, temporarily disable your browser cache or clear it completely. 
 > You can also try using a different browser or switch to incognito mode.
+
+Finally, verify that all services are running properly by executing the command:
+
+```
+docker ps
+```
+Alternatively, wait for at least 30 seconds to confirm that all services have started.
+
+When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
+
+#### Troubleshooting
+
+If you continue to experience issues when accessing `localhost`, please follow these steps:
+
+1. Verify that you have completed all the instructions outlined above. Consider downloading a fresh copy of the tool to ensure all configuration files are correct.
+
+2. Confirm that the backend is operational by checking the logs using the command `docker logs kendo-tournament-backend`. Look for a `### Server started ###` message within the log, typically appearing shortly after the tool’s title.
+
+3. Try accessing the backend directly at `http://localhost/kendo-tournament-backend` to confirm if the API is reachable.
+
+4. Make sure that any third-party software, such as antivirus programs or firewalls, is not interfering with the application. Adjust their settings accordingly if necessary.
 
 ## Using a different database engine.
 
