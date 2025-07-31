@@ -86,6 +86,8 @@ it can reside in a professional setting or even on a home computer accessible on
 
 Accessing the system from your club only requires a tablet or laptop with an up-to-date browser; no specific
 requirements are needed for these client devices apart from browser compatibility.
+Mobile devices are not advised for use because their small screen size and resolution make it challenging to operate
+this tool effectively.
 
 
 
