@@ -24,7 +24,8 @@ Use a `https` protocol as the system will automatically generate a certificate f
 For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
 section [Using REVERSE PROXY and Generating SSL](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
 
-The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using `https://<your-domain>/`
+The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using
+`https://<your-domain>/`
 
 ### Using localhost
 
@@ -125,7 +126,7 @@ Finally, deploy the application using the usual `docker-compose` command.
 > HTTP has been cached in your browser.
 > Ensure that the final URL in your browser is `http://localhost` and that it does not change to `https://localhost`
 > automatically.
-> If this is the case, temporarily disable your browser cache or clear it completely. 
+> If this is the case, temporarily disable your browser cache or clear it completely.
 > You can also try using a different browser or switch to incognito mode.
 
 Finally, verify that all services are running properly by executing the command:
@@ -133,6 +134,7 @@ Finally, verify that all services are running properly by executing the command:
 ```
 docker ps
 ```
+
 Alternatively, wait for at least 30 seconds to confirm that all services have started.
 
 When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
@@ -141,13 +143,16 @@ When accessing the tool via `localhost` without SSL and using the HTTP protocol,
 
 If you continue to experience issues when accessing `localhost`, please follow these steps:
 
-1. Verify that you have completed all the instructions outlined above. Consider downloading a fresh copy of the tool to ensure all configuration files are correct.
+1. Verify that you have completed all the instructions outlined above. Consider downloading a fresh copy of the tool to ensure all configuration files are
+   correct.
 
-2. Confirm that the backend is operational by checking the logs using the command `docker logs kendo-tournament-backend`. Look for a `### Server started ###` message within the log, typically appearing shortly after the tool’s title.
+2. Confirm that the backend is operational by checking the logs using the command `docker logs kendo-tournament-backend`. Look for a `### Server started ###`
+   message within the log, typically appearing shortly after the tool’s title.
 
 3. Try accessing the backend directly at `http://localhost/kendo-tournament-backend` to confirm if the API is reachable.
 
-4. Make sure that any third-party software, such as antivirus programs or firewalls, is not interfering with the application. Adjust their settings accordingly if necessary.
+4. Make sure that any third-party software, such as antivirus programs or firewalls, is not interfering with the application. Adjust their settings accordingly
+   if necessary.
 
 ## Using a different database engine.
 
@@ -207,4 +212,134 @@ obtained from the value obtained on the previous step:
 
 Regenerate the docker container with
 a `docker-compose build --no-cache kendo-tournament-rproxy && docker-compose up -d kendo-tournament-rproxy` and the new
-password will be used. 
+password will be used.
+
+# Using docker official image from DockerHub
+
+Since version `2.17.9`, a Docker image has been published on DockerHub, making it readily available for direct use on your system.
+
+> **Note**: In this section, it is assumed that you already have access to a database server or can utilize any database container of your choice.
+
+## Using the official backend image
+
+It is necessary to specify certain configuration details required for the tool to function correctly.
+For instance, create an `application.properties` file with the following content:
+
+```
+server.port=8080
+server.schema=https
+server.domain=<<machine-domain>>
+spring.kendo.datasource.platform=mysql
+spring.usermanager.datasource.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+spring.usermanager.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.kendo.datasource.jdbc-url=jdbc:mysql://<<container-server>>:3306/kendotournament?useSSL=false&autoReconnect=true
+spring.kendo.datasource.username=<<database-user>>
+spring.kendo.datasource.password=<<database-password>>
+database.encryption.key=<<key>>
+jwt.secret=<<a-secret>>
+```
+
+> **Note**: In this example, it is assumed that you are connecting to a MySQL server.
+> If this is not the case, please refer to
+>
+section "[Using a different database engine](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-a-different-database-engine)"
+
+Additionally, you may include optional properties such as:
+
+```
+enable.guest.user=false
+enable.participant.access=false
+```
+
+Subsequently, create the container using the official Docker image:
+
+```
+docker run --name kendo-tournament-backend --rm softwaremagico/kendo-tournament-manager-backend \
+-v ./application.properties:/opt/application.properties \
+-e EXTERNAL_CONFIG_FILE='/opt/application.properties'
+```
+
+The environment variable `EXTERNAL_CONFIG_FILE` directs Spring to locate an alternative `application.properties` file;
+therefore, it must correspond to the volume you have just created.
+
+This configuration will ensure that your properties override the default settings.
+
+## Using the official frontend image
+
+On the frontend side, basic configuration is required to establish a connection with the backend server. Create a `config.js` file as follows:
+
+```
+__config = {
+  backendUrl: '"https://<<machine-domain>>/kendo-tournament-backend',
+  websocketsUrl: 'https://<<machine-domain>>/kendo-tournament-backend/websockets',
+  achievementsEnabled: true,
+  checkForNewVersion: false,
+}
+```
+
+When creating the frontend container, mount this file as a volume in the following manner:
+
+```
+docker run --name kendo-tournament-frontend --rm softwaremagico/kendo-tournament-manager-frontend \
+-v ./config.js:/www/config/config.js
+```
+
+## Using reverse proxy image
+
+To utilize the reverse proxy necessary for operating this tool as a public web server, create a `traefik.yml` file with content similar to the example below:
+
+```
+api:
+  dashboard: true
+  debug: true
+
+log:
+  level: DEBUG
+
+
+
+entryPoints:
+  http:
+    address: ":80"
+    http:
+      redirections:
+        entryPoint:
+          to: https
+          scheme: https
+          permanent: true
+  https:
+    address: ":443"
+
+
+providers:
+  file:
+    directory: /config/
+    watch: true
+  docker:
+    endpoint: "unix:///var/run/docker.sock"
+    exposedByDefault: false
+
+
+certificatesResolvers:
+  https:
+    acme:
+      email: "<<YOUR EMAIL HERE>>"
+      storage: /letsencrypt/acme.json
+      httpChallenge:
+        entryPoint: http
+
+
+```
+
+Please remember to replace the placeholder string `<<YOUR EMAIL HERE>>` with a valid email address, as it is required for obtaining the SSL certificate.
+
+Finally, you may deploy the container including this file by mounting it as a volume that replaces the original configuration:
+
+```
+docker run --name kendo-tournament-rproxy --rm softwaremagico/kendo-tournament-manager-rproxy \
+-v ./traefik.yml:/traefik.yml   
+```
+
+> **Note:** The previously provided examples assume that you possess a custom domain and that the server will be publicly accessible.
+> If this is not the case, please refer to the section
+> titled "[Using a custom domain.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-a-custom-domain)"
