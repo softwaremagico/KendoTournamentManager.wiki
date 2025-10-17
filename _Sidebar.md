@@ -75,3 +75,4 @@
 * [Big tournament event](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#Big-tournament-event)
 * [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#senbatsu)
 
+# [FAQs](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs)
