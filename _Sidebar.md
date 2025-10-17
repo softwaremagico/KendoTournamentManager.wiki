@@ -4,7 +4,8 @@
 
 * [From Source code](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-from-source-code)
 * [Using release binaries](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries)
-* [Using Docker](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker)
+* [Creating custom Docker images](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker)
+* [Downloading existing Docker images](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker-hub)
 
 # [Updating version](https://github.com/softwaremagico/KendoTournamentManager/wiki/Updating-Versions)
 
