@@ -77,4 +77,4 @@
 * [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#senbatsu)
 
 # [FAQs](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs)
-* [Error related](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs#after-reinstalling-the-docker-containers-i-get-this-error-when-accessing-to-the-tool)
+* [Error related](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs#questions-related-to-errors)
