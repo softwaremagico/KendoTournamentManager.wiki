@@ -35,8 +35,7 @@ it fits to your needs or not.
 
 > **Note:** When accessing the tool via the localhost configuration without a domain, your computer will be isolated,
 > and certain features will be unavailable. Actions such as using QR codes to connect to scoreboards or operating
-> multiple
-> devices for each shiaijo will not work because they are unable to communicate with your server.
+> multiple devices for each shiaijo will not work because they are unable to communicate with your server.
 
 On `docker/.env` set:
 
@@ -78,7 +77,12 @@ kendo-tournament-backend:
 - "traefik.http.routers.kendo-tournament-backend-api.entrypoints=http"
 ```
 
-Next, remove all SSL configurations from the reverse proxy by commenting out this line in `/docker/traefik/Dockerfile`:
+For the subsequent steps, you may opt to either utilize the reverse proxy or remove it in order to execute the tool on localhost.
+
+#### Utilizing localhost with a reverse proxy
+
+Should you wish to maintain the reverse proxy operational, it is necessary to configure it to avoid using certificates and HTTPS connections.
+Remove all SSL configurations from the reverse proxy by commenting out the relevant line in `/docker/traefik/Dockerfile`.
 
 ```
 #ADD config/* /config/
@@ -102,6 +106,31 @@ entryPoints:
 
 ```
 
+This adjustment will ensure that Traefik disregards any SSL connections.
+
+#### Utilizing localhost without a reverse proxy
+
+Alternatively, you may choose to bypass the reverse proxy configuration entirely and access the containers directly.
+To do so, expose port `8080` and add the container to the `external` network.
+
+```
+  kendo-tournament-rproxy:
+      [...]
+      networks:
+      - containers
+      - external
+      ports:
+      - "8080:8080"
+      [...]
+```
+
+We would like to express our gratitude to user [dim-geo](https://github.com/softwaremagico/KendoTournamentManager/pull/586) for providing this straightforward
+approach.
+
+An example of this configuration can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost).
+
+#### Final steps with or without a reverse proxy
+
 Optionally, to prevent the tool from running continuously on your computer when not desired, modify the `docker/docker-compose.yml` file as follows:
 
 ```
@@ -120,7 +149,11 @@ kendo-tournament-backend:
 
 This configuration allows you to stop the tool at any time by executing `docker-compose stop` within its docker directory.
 
-Finally, deploy the application using the usual `docker-compose` command.
+Finally, deploy the application using the usual `docker-compose` command:
+
+```
+docker-compose build && docker-compose up -d
+```
 
 > **Tip:** If you have attempted to access localhost with HTTPS enabled, it is possible that the redirect from HTTPS to
 > HTTP has been cached in your browser.
