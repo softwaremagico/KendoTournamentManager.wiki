@@ -108,6 +108,8 @@ entryPoints:
 
 This adjustment will ensure that Traefik disregards any SSL connections.
 
+An example of the final result can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-with-reverse-proxy).
+
 #### Utilizing localhost without a reverse proxy
 
 Alternatively, you may choose to bypass the reverse proxy configuration entirely and access the containers directly.
@@ -127,7 +129,7 @@ To do so, expose port `8080` and add the container to the `external` network.
 We would like to express our gratitude to user [dim-geo](https://github.com/softwaremagico/KendoTournamentManager/pull/586) for providing this straightforward
 approach.
 
-An example of this configuration can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost).
+An example of this configuration can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-without-reverse-proxy).
 
 #### Final steps with or without a reverse proxy
 
