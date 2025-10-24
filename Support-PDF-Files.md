@@ -49,7 +49,7 @@ This feature is specifically available for championships.
 In cases where a tournament has multiple playing areas assigned, the specific playing area where each team is assigned
 will also be indicated.
 
-## Fights Sheets
+## Matches Sheets
 
 Once the tournament details are finalized, you can generate a document listing all scheduled matches and contests.
 If generated before the start of the tournament, this sheet will remain blank until results are manually entered using a
@@ -67,7 +67,7 @@ to [matches generation](https://github.com/softwaremagico/KendoTournamentManager
 > As an example, during a championship, the system will display matches at the second level of the tree once the first
 > level is completed.
 
-## Fights Results
+## Matches Results
 
 Similarly, when generating the report after the tournament concludes, the PDF will contain all fight results.
 

@@ -312,7 +312,7 @@ Roles such as Referee, Press, Volunteer, and Organizer are solely used when crea
 [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations);
 they do not impact the actual tournament within the application.
 
-### Fights and Time estimation
+### Matches and Time estimation
 
 Upon assigning roles, an approximate time estimation for the league will appear at the top.
 This estimation considers factors like the number of competitors, team size for the tournament, and average duration of

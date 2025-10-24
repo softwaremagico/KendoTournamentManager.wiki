@@ -177,7 +177,7 @@ scheduled.
 
 It is advisable to have a manual timer as a backup along with any additional tools used during tournaments.
 You can create
-blank [Fight Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets) in
+blank [Match Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets) in
 PDF format for manual tracking using a pen.
 Access to a printer is necessary as winners from previous levels will populate each subsequent championship tier.
 
@@ -190,7 +190,7 @@ access to the scoring system.
 Kindly download it as a PDF file and make it available in close proximity to the terrace area.
 
 Following the conclusion of the tournament, you have the option to release
-the [Fight Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
+the [Match Lists](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
 containing all scores for reference purposes.
 This allows interested parties, such as the audience, to access and track the final result of the event if desired.
 
