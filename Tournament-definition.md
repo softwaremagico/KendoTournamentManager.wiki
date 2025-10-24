@@ -264,6 +264,7 @@ best suits your specific circumstances.
   In case of a tie in match wins, draw matches are taken into account.
   If there's still a tie, won fights are considered next.
   Should a further tie persist, hits are tallied first and if needed, draw fights come into play.
+  Please note that, unlike the European format, draw duels are not considered.
 
 * Under Custom rules, users have the flexibility to create their own scoring system by assigning weights to winning and
   drawing elements to suit their preferences.
