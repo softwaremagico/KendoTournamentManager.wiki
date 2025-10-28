@@ -175,6 +175,17 @@ Only the initial phase is editable, where teams are added to define each pool or
 screen.
 Subsequent phases automatically populate with winners from prior rounds as standard practice in such tournaments.
 
+When calculating tournament progressions (indicated by arrows in the display), the system will endeavor to adhere to the following rules:
+- Each pool (except the first column) must always have exactly one incoming arrow.
+- No pool may have more than two incoming arrows.
+- Two first-place winners’ arrows cannot be assigned to the same pool.
+- Whenever possible, first-place winners should remain in the same shiaijo (competition area).
+- A bye may only be assigned to a second-place winner if all first-place winners are already on a bye; first-place winners always take precedence for a bye.
+- Teams that have competed against each other in the first round should, as much as possible, avoid facing each other again until the conclusion of the tournament.
+
+Please note that arrows are generated prior to team assignment; therefore, 
+it is the user’s responsibility to ensure appropriate balance within each pool as necessary.
+
 To populate a pool, simply drag and drop a team into it.
 The order of the teams within the group is significant, much like in a league setting.
 Each group essentially functions as a miniature league where the winning team progresses to the next stage.
