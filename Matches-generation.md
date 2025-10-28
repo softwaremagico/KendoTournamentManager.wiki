@@ -2,169 +2,6 @@ The process of generating matches for a tournament varies depending on the tourn
 However, the underlying concept remains consistent: teams are selected in a certain order, and an algorithm is applied
 to create the necessary matches for the tournament.
 
-# League
-
-In a league setup, each team competes against all others.
-This results in a total of $t*(t-1)/2 matches being generated, where 't' represents the number of teams.
-An efficient way to speed up the league is by having all teams (except the first) engage in two consecutive matches.
-
-To determine the team order, you have options available.
-You can drag and drop teams from left to right within the window or choose between two distinct methods: `sorted`
-and `random`.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MatchGeneration.gif" width="800" alt="Match generation"> 
-</p>
-
-### Sorted order
-
-Opting for alphabetical order entails selecting the `sorted` option in the generation window, which adds teams according
-to their name's order.
-This method ensures consistency in team placement regardless of how many times you click on the button.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
-</p>
-
-### Random order
-
-Alternatively, if you prefer a random arrangement of teams, you can choose the `random` option in the window.
-Each click on this button generates a new random team order.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueRandom.gif" width="800" alt="League Random"> 
-</p>
-
-## Changing the first team that remains in the shiaijo
-
-As you can see on the previous example, the order of the fights usually is:
-
-```
-Team1 - Team2
-Team3 - Team3
-Team3 - Team4
-...
-```
-
-In some cases, clubs may desire a specific sequence for their matches.
-In such instances, disabling the switch during team generation will result in a custom order as illustrated below:
-
-```
-Team1 - Team2
-Team1 - Team3
-Team4 - Team3
-...
-```
-
-Here is an example execution showcasing how these processes unfold:
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
-</p>
-
-### Reverse order
-
-This button, as its name suggests, reverses the current ranking of the teams. 
-For instance, if the ranking button organizes the teams from those with higher skills to those with lower skills, 
-using this button will rearrange them to display from the team with lower abilities to the one with higher abilities.
-This button will only be effective if teams have already been selected.
-
-# Kachinuki
-
-In kachinuki mode, you have the flexibility to choose the sequence in which teams will compete.
-Traditionally, teams are arranged from least to most experienced members, but this can be customized according to your
-preference.
-
-> **Tip:** utilize the `wizard` button which automatically organizes teams based on their statistics.
-> This feature arranges teams from those with lower statistics to those with better statistics.
-
-Once you establish the order, only one match will be initiated initially.
-Subsequent matches will depend on the outcome of the preceding one.
-Matches will continue indefinitely, repeating the team order if necessary.
-Feel free to pause at any point and review competitors' rankings for current scores.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Kachinuki.gif" width="800" alt="Match generation"> 
-</p>
-
-### Draw resolution
-
-You have the option to modify how drawn matches are handled when setting up the order.
-By default, if there is no clear winner in a match, both teams are disqualified.
-However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
-
-# Senbatsu
-
-Utilize the `wizard` to establish the ladder structure.
-The system will rank competitors based on their performance from the previous year,
-placing those with lower ranks at the bottom of the ladder.
-Once the ranking is established, press the '+' button to initiate a new challenge each time the prior one concludes.
-The user experience will provide guidance according to the selected 'challenge distance.'
-
-In this example, we present a Senbatsu tournament with rankings arranged from lowest to highest. :
-
-```
-"M. López", "Fabbro, C.", "Beranard, P.", "Colombo, S.", "Durand, J.", "Radríguez, Z." and "Fernández, F."
-```
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuOrder.png" width="800" alt="Senbatsu Order Generation"> 
-</p>
-
-The subsequent image illustrates the standard process for generating challenges.
-In this scenario, the red team remains unchanged as it always consists of the lowest-ranked team that has not been
-disqualified;
-in this case, it is represented by "M. López." He has the option to challenge any of the following opponents:
-"Fabbro, C." (not shown in the image), "Beranard, P.," and "Colombo, S." However, "Durand, J." and others cannot be
-challenged due to exceeding the permissible challenge distance for this tournament.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuFightGeneration.png" width="800" alt="Senbatsu Match Generation"> 
-</p>
-
-# Dethrone the King Tournament
-
-Exhibits a behavior akin to Kachinuki.
-
-> **Tip:** To organize teams according to their statistics, click the `wizard` button. 
-> You can either maintain the default setting, which arranges the teams in descending order based on their skills, 
-> or select the reverse option to switch to ascending order.
-
-### Draw resolution
-
-When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
-However, unlike the Kachinuki option, there must always be a declared winner.
-
-# Loop
-
-In a loop tournament, each competitor faces all others without breaks.
-More demanding than kachinuki mode, this format aims to enhance competitors' endurance and energy conservation skills.
-In this case, matchups typically begin with the most experienced competitor and proceed towards less experienced ones,
-especially if avoiding `repeated matches option` is preferred.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
-</p>
-
-> **Tip:** To sort teams based on their statistics, use the `wizard` button.
-> This feature arranges teams in descending order, starting with those boasting superior statistics and moving down to
-> those with lower performance metrics.
-
-In a loop tournament, the number of matches is twice that of a regular league: t*(t-1).
-
-### Avoiding repeated matches
-
-Enabling this option ensures each team faces every other team only once.
-Consequently, the first team entering the shiaijo will play more consecutive matches compared to the last team,
-which won't have any consecutive games.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LoopLimited.gif" width="800" alt="Match generation"> 
-</p>
-
-With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
-The alteration lies solely in how teams are distributed.
-
 # Championship (Senshuken)
 
 Championship tournaments differ slightly from other formats.
@@ -176,14 +13,17 @@ screen.
 Subsequent phases automatically populate with winners from prior rounds as standard practice in such tournaments.
 
 When calculating tournament progressions (indicated by arrows in the display), the system will endeavor to adhere to the following rules:
+
 - Each pool (except the first column) must always have exactly one incoming arrow.
 - No pool may have more than two incoming arrows.
 - Two first-place winners’ arrows cannot be assigned to the same pool.
 - Whenever possible, first-place winners should remain in the same shiaijo (competition area).
-- A bye may only be assigned to a second-place winner if all first-place winners are already on a bye; first-place winners always take precedence for a bye.
-- Teams that have competed against each other in the first round should, as much as possible, avoid facing each other again until the conclusion of the tournament.
+- A bye may only be assigned to a second-place winner (dashed arrow) if all first-place winners are already on a bye; first-place winners always take precedence
+  for a bye.
+- Teams that have competed against each other in the first round should, as much as possible, avoid facing each other again until the conclusion of the
+  tournament.
 
-Please note that arrows are generated prior to team assignment; therefore, 
+Please note that arrows are generated prior to team assignment; therefore,
 it is the user’s responsibility to ensure appropriate balance within each pool as necessary.
 
 To populate a pool, simply drag and drop a team into it.
@@ -255,9 +95,172 @@ In the illustration below, you can observe a demonstration of switching between 
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TwoWinners.gif" width="800" alt="Match generation"> 
 </p>
 
-As illustrated earlier, the structure of the bracket adjusts based on whether one or two winners are chosen.
+As illustrated earlier, the structure of the pools adjusts based on whether one or two winners are chosen.
 The number of winners selected is indicated directly on the button icon,
 with the second winner being transferred to the connected group via a dashed arrow.
+
+# League
+
+In a league setup, each team competes against all others.
+This results in a total of $t*(t-1)/2 matches being generated, where 't' represents the number of teams.
+An efficient way to speed up the league is by having all teams (except the first) engage in two consecutive matches.
+
+To determine the team order, you have options available.
+You can drag and drop teams from left to right within the window or choose between two distinct methods: `sorted`
+and `random`.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MatchGeneration.gif" width="800" alt="Match generation"> 
+</p>
+
+### Sorted order
+
+Opting for alphabetical order entails selecting the `sorted` option in the generation window, which adds teams according
+to their name's order.
+This method ensures consistency in team placement regardless of how many times you click on the button.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
+</p>
+
+### Random order
+
+Alternatively, if you prefer a random arrangement of teams, you can choose the `random` option in the window.
+Each click on this button generates a new random team order.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueRandom.gif" width="800" alt="League Random"> 
+</p>
+
+## Changing the first team that remains in the shiaijo
+
+As you can see on the previous example, the order of the fights usually is:
+
+```
+Team1 - Team2
+Team3 - Team3
+Team3 - Team4
+...
+```
+
+In some cases, clubs may desire a specific sequence for their matches.
+In such instances, disabling the switch during team generation will result in a custom order as illustrated below:
+
+```
+Team1 - Team2
+Team1 - Team3
+Team4 - Team3
+...
+```
+
+Here is an example execution showcasing how these processes unfold:
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
+</p>
+
+### Reverse order
+
+This button, as its name suggests, reverses the current ranking of the teams.
+For instance, if the ranking button organizes the teams from those with higher skills to those with lower skills,
+using this button will rearrange them to display from the team with lower abilities to the one with higher abilities.
+This button will only be effective if teams have already been selected.
+
+# Kachinuki
+
+In kachinuki mode, you have the flexibility to choose the sequence in which teams will compete.
+Traditionally, teams are arranged from least to most experienced members, but this can be customized according to your
+preference.
+
+> **Tip:** utilize the `wizard` button which automatically organizes teams based on their statistics.
+> This feature arranges teams from those with lower statistics to those with better statistics.
+
+Once you establish the order, only one match will be initiated initially.
+Subsequent matches will depend on the outcome of the preceding one.
+Matches will continue indefinitely, repeating the team order if necessary.
+Feel free to pause at any point and review competitors' rankings for current scores.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Kachinuki.gif" width="800" alt="Match generation"> 
+</p>
+
+### Draw resolution
+
+You have the option to modify how drawn matches are handled when setting up the order.
+By default, if there is no clear winner in a match, both teams are disqualified.
+However, you can adjust this setting so that either the *king* must win to stay in contention or vice versa.
+
+# Senbatsu
+
+Utilize the `wizard` to establish the ladder structure.
+The system will rank competitors based on their performance from the previous year,
+placing those with lower ranks at the bottom of the ladder.
+Once the ranking is established, press the '+' button to initiate a new challenge each time the prior one concludes.
+The user experience will provide guidance according to the selected 'challenge distance.'
+
+In this example, we present a Senbatsu tournament with rankings arranged from lowest to highest. :
+
+```
+"M. López", "Fabbro, C.", "Beranard, P.", "Colombo, S.", "Durand, J.", "Radríguez, Z." and "Fernández, F."
+```
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuOrder.png" width="800" alt="Senbatsu Order Generation"> 
+</p>
+
+The subsequent image illustrates the standard process for generating challenges.
+In this scenario, the red team remains unchanged as it always consists of the lowest-ranked team that has not been
+disqualified;
+in this case, it is represented by "M. López." He has the option to challenge any of the following opponents:
+"Fabbro, C." (not shown in the image), "Beranard, P.," and "Colombo, S." However, "Durand, J." and others cannot be
+challenged due to exceeding the permissible challenge distance for this tournament.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuFightGeneration.png" width="800" alt="Senbatsu Match Generation"> 
+</p>
+
+# Dethrone the King Tournament
+
+Exhibits a behavior akin to Kachinuki.
+
+> **Tip:** To organize teams according to their statistics, click the `wizard` button.
+> You can either maintain the default setting, which arranges the teams in descending order based on their skills,
+> or select the reverse option to switch to ascending order.
+
+### Draw resolution
+
+When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
+However, unlike the Kachinuki option, there must always be a declared winner.
+
+# Loop
+
+In a loop tournament, each competitor faces all others without breaks.
+More demanding than kachinuki mode, this format aims to enhance competitors' endurance and energy conservation skills.
+In this case, matchups typically begin with the most experienced competitor and proceed towards less experienced ones,
+especially if avoiding `repeated matches option` is preferred.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
+</p>
+
+> **Tip:** To sort teams based on their statistics, use the `wizard` button.
+> This feature arranges teams in descending order, starting with those boasting superior statistics and moving down to
+> those with lower performance metrics.
+
+In a loop tournament, the number of matches is twice that of a regular league: t*(t-1).
+
+### Avoiding repeated matches
+
+Enabling this option ensures each team faces every other team only once.
+Consequently, the first team entering the shiaijo will play more consecutive matches compared to the last team,
+which won't have any consecutive games.
+
+<p align="center">
+	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LoopLimited.gif" width="800" alt="Match generation"> 
+</p>
+
+With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
+The alteration lies solely in how teams are distributed.
 
 # Custom Tournament
 
