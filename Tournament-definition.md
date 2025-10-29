@@ -257,17 +257,140 @@ best suits your specific circumstances.
 
 * In the European format, the winner is decided by the number of matches won.
   If there is a tie, draw matches come into play.
-  If another tie occurs, a similar process is followed for duels.
-  In case of equal wins in both matches and duels, hits are then counted.
+  If another tie occurs, a similar process is followed for fights.
+  In the case of equal wins in both matches and fights, hits are then counted.
 
 * For International competitions, the winner is determined by the number of matches won.
   In case of a tie in match wins, draw matches are taken into account.
   If there's still a tie, won fights are considered next.
-  Should a further tie persist, hits are tallied first and if needed, draw fights come into play.
+  Should a further tie persist, hits are counted.
   Please note that, unlike the European format, draw duels are not considered.
+
+* Victory over tie.
+  Victory is determined by the total number of matches won.
+  In the event of a tie, the number of fights won will be considered.
+  If a tie persists, the number of hits will be taken into account.
+  Should a tie still remain, drawn matches will be evaluated, followed by drawn fights if necessary.
 
 * Under Custom rules, users have the flexibility to create their own scoring system by assigning weights to winning and
   drawing elements to suit their preferences.
+  Still, matches score takes precedence over fights, and fights score over hits.
+
+> **Tip:** If you are uncertain about which scoring method is most suitable for your situation,
+> I recommend utilizing the *International score*, as it is the most widely adopted.
+
+### Example of scoring rules
+
+Selecting the appropriate scoring rules is essential for the successful management of your tournament,
+as different scoring systems can significantly influence its outcome.
+To illustrate how the score can affect your tournament, let us examine the final team standings under various scoring systems for the same tournament.
+Please refer to the following example:
+
+Imagine a pool from a tournament with four teams. And the final values are:
+
+| Team 1    |   |   |   |   |   | Team 2  |
+|-----------|---|---|---|---|---|---------|
+| Sempronio | M | M |   |   |   | Zutano  |
+| Tizio     |   |   | X |   |   | Fulano  |
+| Caio      |   | K | X | M |   | Mengano |
+
+| Team 1    |   |   |   |   |   | Team 3 |
+|-----------|---|---|---|---|---|--------|
+| Sempronio | M | K |   | M |   | Harry  |
+| Tizio     |   |   |   | K |   | Tom    |
+| Caio      |   | D | X | M |   | Dick   |
+
+| Team 4  |   |   |   |   |   | Team 3 |
+|---------|---|---|---|---|---|--------|
+| Paul    | M | M |   | K |   | Harry  |
+| Pierre  | M | K |   | D |   | Tom    |
+| Jacques |   |   | X |   |   | Dick   |
+
+| Team 4  |   |   |   |   |   | Team 2  |
+|---------|---|---|---|---|---|---------|
+| Paul    |   |   |   | M |   | Zutano  |
+| Pierre  |   |   |   | M |   | Fulano  |
+| Jacques |   |   |   | M |   | Mengano |
+
+| Team 3 |   |   |   |   |   | Team 2  |
+|--------|---|---|---|---|---|---------|
+| Harry  |   | M | X | M |   | Zutano  |
+| Tom    |   | M |   |   |   | Fulano  |
+| Dick   |   |   | X |   |   | Mengano |
+
+| Team 4  |   |   |   |   |   | Team 1    |
+|---------|---|---|---|---|---|-----------|
+| Paul    | M | M | X |   |   | Sempronio |
+| Pierre  |   | M | X | M |   | Tizio     |
+| Jacques |   |   | X |   |   | Caio      |
+
+With a total of:
+
+| Team  | Won Matches | Draw Matches | Won Fights | Draw Fights | Hits |
+|-------|-------------|--------------|------------|-------------|------|
+| Team1 | 1           | 1            | 2          | 5           | 7    |
+| Team2 | 1           | 0            | 3          | 4           | 5    |
+| Team3 | 1           | 1            | 2          | 4           | 7    |
+| Team4 | 2           | 0            | 3          | 3           | 7    |
+
+So, depending on the scores rules selected, the final classification will be:
+
+**Classic**
+
+| Classification | Won Matches | Won Fights | Hits |
+|----------------|-------------|------------|------|
+| Team4          | 2           | 3          | 7    |
+| Team2          | 1           | 3          | 5    |
+| Team1  - Team3 | 1           | 2          | 7    | 
+
+There is a tie between Team1 and Team3 for the 3rd place. If needed, it must be resolved.
+
+**European**
+
+| Classification | Won Matches | Draw Matches | Won Fights | Draw Fights | Hits |
+|----------------|-------------|--------------|------------|-------------|------|
+| Team4          | 2           | 0            | 3          | 3           | 7    |
+| Team1          | 1           | 1            | 2          | 5           | 7    |
+| Team3          | 1           | 1            | 2          | 4           | 7    |
+| Team2          | 1           | 0            | 3          | 4           | 5    |
+
+**International**
+
+| Classification | Won Matches | Draw Matches | Won Fights | Hits |
+|----------------|-------------|--------------|------------|------|
+| Team4          | 2           | 0            | 3          | 7    |
+| Team1 - Team3  | 1           | 1            | 2          | 7    |
+| Team2          | 1           | 0            | 3          | 5    |
+
+There is a tie between Team1 and Team3. If needed, it must be resolved. Compared with the *Classic* classification, now they have a tie for the 2nd place.
+
+**Victory over tie**
+
+| Classification | Won Matches | Won Fights | Hits | Draw Matches | Draw Fights |
+|----------------|-------------|------------|------|--------------|-------------|
+| Team4          | 2           | 3          | 7    | 0            | 3           |
+| Team2          | 1           | 3          | 5    | 0            | 4           |
+| Team1          | 1           | 2          | 7    | 1            | 5           |
+| Team3          | 1           | 2          | 7    | 1            | 4           |
+
+**Custom**
+
+If we set a score of 1 point by won match, and one point by draw fight (These values do not make so much sense in a real tournament,
+and are only set for the purpose of this example).
+
+| Classification | Score by Matches | Score by Fights | Hits |
+|----------------|------------------|-----------------|------|
+| Team1          | 2                | 7               | 7    |
+| Team3 - Team4  | 2                | 6               | 7    |
+| Team2          | 1                | 7               | 5    |
+
+There is a tie between Team3 and Team4 for the 2nd place.
+
+#### Conclusion
+
+As demonstrated in the previous example, selecting different scoring systems can significantly influence the results of your tournament.
+It is essential to select the system that best aligns with your tournament's requirements and to ensure that all participants are fully informed of the scoring
+rules prior to commencement.
 
 ## Tournament pictures
 
@@ -313,7 +436,7 @@ Roles such as Referee, Press, Volunteer, and Organizer are solely used when crea
 [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations);
 they do not impact the actual tournament within the application.
 
-### Matches and Time estimation
+### Fights and Time estimation
 
 Upon assigning roles, an approximate time estimation for the league will appear at the top.
 This estimation considers factors like the number of competitors, team size for the tournament, and average duration of
