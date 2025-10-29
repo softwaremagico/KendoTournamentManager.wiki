@@ -109,6 +109,7 @@ any ties that may exist will be provided.
 
 Each participating team selects one representative to compete in a match that determines the winning team, referred to as **daihyōsen**. 
 The daihyōsen is a single-point contest, where the first competitor to score a point is declared the winner, and there is no time limit imposed.
+Sometimes this is also called *Golden Point*. 
 
 > **Tip:** It is important to note that these daihyōsen matches do not contribute towards a competitor's statistics
 > in the same manner.
