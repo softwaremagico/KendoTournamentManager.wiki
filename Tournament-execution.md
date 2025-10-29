@@ -94,11 +94,11 @@ this feature.
 This ensures that each device focuses on the correct matches, with data being exchanged automatically between the
 devices.
 
-# Draw resolution
+# Draw resolution (Daihyōsen)
 
 In certain tournaments, such as leagues or championships, determining a clear winner is essential.
 When two teams share the same ranking and hold the top position in a league or championship group, an additional match
-must be arranged to determine the ultimate victor.
+must be arranged to determine the ultimate victor. 
 
 Once all scheduled matches have concluded and the rankings are displayed, an option to organize extra matches to break
 any ties that may exist will be provided.
@@ -107,12 +107,12 @@ any ties that may exist will be provided.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Undraw.gif" width="800" alt="Undraw"> 
 </p>
 
-A representative from each tied team will be selected to compete in this decisive match.
-Just one point is required to resolve the tie, making these matches slightly different from standard ones.
+Each participating team selects one representative to compete in a match that determines the winning team, referred to as **daihyōsen**. 
+The daihyōsen is a single-point contest, where the first competitor to score a point is declared the winner, and there is no time limit imposed.
 
-> **Tip:** It is important to note that these tie-breaking matches do not contribute towards a competitor's statistics
+> **Tip:** It is important to note that these daihyōsen matches do not contribute towards a competitor's statistics
 > in the same manner.
-> If a competitor wins one or more of these special matches, their ranking will be marked with an asterisk.
+> If a competitor wins one or more of these special matches, their ranking will be marked with an asterisk on the board.
 
 In cases where multiple teams are involved in a tie, several matches will need to be generated to resolve the situation.
 The system is designed to assist in creating all necessary tie-breaking matches efficiently.
