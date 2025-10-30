@@ -198,6 +198,8 @@ pools have already been created will result in those pools being deleted.
 > If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
 > that the total number of pools in the first phase is a power of two.
 
+>**Warning:** The system is tested until 16 pools. Avoid to use a number of pools **higher than 16**. 
+
 #### Changing the number of winners that passes the first level
 
 In certain championships, it is preferable to advance two winners from the first pool.
