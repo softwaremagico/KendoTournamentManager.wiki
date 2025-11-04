@@ -76,5 +76,8 @@
 * [Big tournament event](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#Big-tournament-event)
 * [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#senbatsu)
 
+# [Success Stories]
+
+
 # [FAQs](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs)
 * [Error related](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs#questions-related-to-errors)
