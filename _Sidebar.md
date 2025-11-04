@@ -58,7 +58,7 @@
 
 * [Support PDF Files](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files)
    * [Club list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Club-List)
-   * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)
+   * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)imag
    * [Group list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Group-List)
    * [Matches sheets](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
    * [Matches results](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Results)
@@ -77,6 +77,7 @@
 * [Senbatsu](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#senbatsu)
 
 # [Success Stories](https://github.com/softwaremagico/KendoTournamentManager/wiki/Success-Stories)
+* [21 Greek Championship](https://github.com/softwaremagico/KendoTournamentManager/wiki/Success-Stories#21-greek-championship)
 
 
 # [FAQs](https://github.com/softwaremagico/KendoTournamentManager/wiki/FAQs)
