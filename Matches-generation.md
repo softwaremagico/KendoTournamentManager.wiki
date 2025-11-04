@@ -14,9 +14,9 @@ Subsequent phases automatically populate with winners from prior rounds as stand
 
 When calculating tournament progressions (indicated by arrows in the display), the system will endeavor to adhere to the following rules:
 
-- Each pool (except the first column) must always have exactly one incoming arrow.
+- Each pool (except the first and second column) must always have exactly one incoming arrow.
 - No pool may have more than two incoming arrows.
-- Two first-place winners’ arrows cannot be assigned to the same pool.
+- Two first-place winners’ arrows cannot be assigned to the same pool if more than one winner is selected. 
 - Whenever possible, first-place winners should remain in the same shiaijo (competition area).
 - A bye may only be assigned to a second-place winner (dashed arrow) if all first-place winners are already on a bye; first-place winners always take precedence
   for a bye.
