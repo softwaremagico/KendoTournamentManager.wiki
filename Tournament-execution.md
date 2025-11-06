@@ -79,20 +79,7 @@ be displayed.
 
 #### Shiaijo Selection
 
-If your tournament offers multiple competition areas (shiaijos) and you have assigned fights to them, you can now filter
-the matches based on the specific shiaijo.
-A new option will appear near the standard filter, indicating the currently selected shiaijo.
-By default, all shiaijos are included, but by clicking on them, you can switch between the available ones, filtering the
-fights by the corresponding one.
-
-<p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ShiaijoSelection.gif" width="300" alt="Shiaijo Selection"> 
-</p>
-
-Moreover, if you have multiple shiaijos and several devices, you can assign each device to a different shiaijo using
-this feature.
-This ensures that each device focuses on the correct matches, with data being exchanged automatically between the
-devices.
+Please, check [this section](https://github.com/softwaremagico/KendoTournamentManager/wiki/Multiples-Shiaijos).
 
 # Draw resolution (Daihyōsen)
 

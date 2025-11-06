@@ -47,6 +47,7 @@
    * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores)
    * [Draw resolution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#draw-resolution)
    * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer)
+   * [Multiples Shiaijos](https://github.com/softwaremagico/KendoTournamentManager/wiki/Multiples-Shiaijos)
 
 * [Statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics)
    * [Participants ranking](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking)
@@ -58,7 +59,7 @@
 
 * [Support PDF Files](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files)
    * [Club list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Club-List)
-   * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)imag
+   * [Team list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Team-List)
    * [Group list](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Group-List)
    * [Matches sheets](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Sheets)
    * [Matches results](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Fights-Results)
