@@ -51,6 +51,7 @@ When two faults are added, a hansoku point will be automatically assigned to the
 > **Tip:** You can input scores from outside to inside or from center to outside; both methods are equally effective.
 > The first method is considered standard and recommended by the European Kendo Federation, while the second method is
 > demonstrated in various examples.
+> Be careful, as if you choose the second method, the system will set automatic hansokus to the outer position if no other score is set yet.
 
 # Advancing on the matches
 
@@ -85,7 +86,7 @@ Please, check [this section](https://github.com/softwaremagico/KendoTournamentMa
 
 In certain tournaments, such as leagues or championships, determining a clear winner is essential.
 When two teams share the same ranking and hold the top position in a league or championship group, an additional match
-must be arranged to determine the ultimate victor. 
+must be arranged to determine the ultimate victor.
 
 Once all scheduled matches have concluded and the rankings are displayed, an option to organize extra matches to break
 any ties that may exist will be provided.
@@ -94,9 +95,9 @@ any ties that may exist will be provided.
 	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Undraw.gif" width="800" alt="Undraw"> 
 </p>
 
-Each participating team selects one representative to compete in a match that determines the winning team, referred to as **daihyōsen**. 
+Each participating team selects one representative to compete in a match that determines the winning team, referred to as **daihyōsen**.
 The daihyōsen is a single-point contest, where the first competitor to score a point is declared the winner, and there is no time limit imposed.
-Sometimes this is also called *Golden Point*. 
+Sometimes this is also called *Golden Point*.
 
 > **Tip:** It is important to note that these daihyōsen matches do not contribute towards a competitor's statistics
 > in the same manner.

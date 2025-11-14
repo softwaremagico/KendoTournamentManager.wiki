@@ -349,12 +349,12 @@ There is a tie between Team1 and Team3 for the 3rd place. If needed, it must be 
 
 **European**
 
-| Classification | Won Matches | Draw Matches | Won Fights | Draw Fights | Hits |
-|----------------|-------------|--------------|------------|-------------|------|
-| Team4          | 2           | 0            | 3          | 3           | 7    |
-| Team1          | 1           | 1            | 2          | 5           | 7    |
-| Team3          | 1           | 1            | 2          | 4           | 7    |
-| Team2          | 1           | 0            | 3          | 4           | 5    |
+| Classification | Won Matches | Draw Matches | Won Fights | Draw Fights | Hits | Hits Lost |
+|----------------|-------------|--------------|------------|-------------|------|-----------|
+| Team4          | 2           | 0            | 3          | 3           | 7    | 6         |
+| Team1          | 1           | 1            | 2          | 5           | 7    | 7         |
+| Team3          | 1           | 1            | 2          | 4           | 7    | 8         |
+| Team2          | 1           | 0            | 3          | 4           | 5    | 5         |
 
 **International**
 
