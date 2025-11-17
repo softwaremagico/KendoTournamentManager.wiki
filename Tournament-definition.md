@@ -198,7 +198,7 @@ pools have already been created will result in those pools being deleted.
 > If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
 > that the total number of pools in the first phase is a power of two.
 
->**Warning:** The system is tested until 16 pools. Avoid to use a number of pools **higher than 16**. 
+> **Warning:** The system is tested until 16 pools. Avoid to use a number of pools **higher than 16**.
 
 #### Changing the number of winners that passes the first level
 
@@ -261,12 +261,13 @@ best suits your specific circumstances.
   If there is a tie, draw matches come into play.
   If another tie occurs, a similar process is followed for fights.
   In the case of equal wins in both matches and fights, hits are then counted.
+  If there is also a tie, the lower number of hits lost wins.
 
 * For International competitions, the winner is determined by the number of matches won.
   In case of a tie in match wins, draw matches are taken into account.
   If there's still a tie, won fights are considered next.
   Should a further tie persist, hits are counted.
-  Please note that, unlike the European format, draw duels are not considered.
+  Please note that, unlike the European format, draw duels are not considered, neither lost hits are counted.
 
 * Victory over tie.
   Victory is determined by the total number of matches won.
@@ -279,7 +280,7 @@ best suits your specific circumstances.
   Still, matches score takes precedence over fights, and fights score over hits.
 
 > **Tip:** If you are uncertain about which scoring method is most suitable for your situation,
-> I recommend utilizing the *International score*, as it is the most widely adopted.
+> I recommend to start with the *International score*, as it is the most widely adopted.
 
 ### Example of scoring rules
 
