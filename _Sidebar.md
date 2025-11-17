@@ -81,7 +81,7 @@
 * [Senbatsu](./Full-Examples#senbatsu)
 
 # [Success Stories](./Success-Stories)
-* [21 Greek Championship](./Success-Stories#21-greek-championship)
+* [21st Greek Championship](./Success-Stories#21-greek-championship)
 
 
 # [FAQs](./FAQs)
