@@ -72,7 +72,7 @@
 # [Extra Features](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features)
 * [Guest Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access)
 * [Competitor Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access)
-* [Referee Support](https://github.com/softwaremagico/KendoTournamentManager/wiki/Referee-Support.md)
+* [Referee Support](https://github.com/softwaremagico/KendoTournamentManager/wiki/Referee-Support)
 
 # [Full Examples](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples)
 * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League)
