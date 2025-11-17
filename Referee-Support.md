@@ -10,6 +10,8 @@ Once configuration is complete, activate the projector mode option:
 **Projector mode** This function conceals all control elements from view.
 <img align="left" width="34" height="24" src="./icons/projectMode.png">
 
+To exit from this mode, please press the `ESC` key.
+
 Additionally, projector mode automatically hides any completed matches to prevent confusion among referees.
 
 > **Tip:** After enabling projector mode, press F11 on your browser to enter full-screen mode and hide the navigation bar.
