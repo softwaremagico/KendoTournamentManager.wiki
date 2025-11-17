@@ -47,7 +47,9 @@
    * [Scores](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores)
    * [Draw resolution](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#draw-resolution)
    * [Timer](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#timer)
-   * [Multiples Shiaijos](https://github.com/softwaremagico/KendoTournamentManager/wiki/Multiples-Shiaijos)
+
+* [Multiples Shiaijos](https://github.com/softwaremagico/KendoTournamentManager/wiki/Multiples-Shiaijos)
+   * [Selecting a Shiaijo](https://github.com/softwaremagico/KendoTournamentManager/wiki/Multiples-Shiaijos#shiaijo-selection)   
 
 * [Statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics)
    * [Participants ranking](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking)
@@ -70,6 +72,7 @@
 # [Extra Features](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features)
 * [Guest Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Guest-Access)
 * [Competitor Access](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-Features#Competitor-Access)
+* [Referee Support](https://github.com/softwaremagico/KendoTournamentManager/wiki/Referee-Support.md)
 
 # [Full Examples](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples)
 * [League](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples#League)

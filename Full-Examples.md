@@ -181,6 +181,11 @@ blank [Match Lists](https://github.com/softwaremagico/KendoTournamentManager/wik
 PDF format for manual tracking using a pen.
 Access to a printer is necessary as winners from previous levels will populate each subsequent championship tier.
 
+### Supporting the Referees
+
+If you have access to appropriate hardware, such as a projector or screen, you may utilize it to display the current status of the match to the referees. 
+For additional information, please refer to the section [Referee Support](./Referee-Support.md).
+
 ### Supporting the audience
 
 While a kendo tournament can be quite captivating, it may present challenges for spectators to follow.
