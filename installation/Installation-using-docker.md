@@ -4,9 +4,7 @@ On the file `docker/.env` you can customize easily some properties
 described [on the configuration](./Installation-using-the-release-binaries#configuration).
 Please take a look at the next sections to understand what can/must be changed:
 
-## Domain
-
-### Using a custom domain
+## Using a custom domain
 
 By default, I am assuming that you are deploying this application as a docker container on a server in the cloud.
 That means that probably you already have a domain that you must set on the application.
@@ -27,7 +25,7 @@ section [Using REVERSE PROXY and Generating SSL](./Installation-using-docker#usi
 The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using
 `https://<your-domain>/`
 
-### Using localhost
+## Using localhost
 
 You can deploy the application in your desktop computer for testing it also with docker.
 It is not recommended for a real environment but is an easy way to check the state of the art on this application and if
@@ -79,7 +77,7 @@ kendo-tournament-backend:
 
 For the subsequent steps, you may opt to either utilize the reverse proxy or remove it in order to execute the tool on localhost.
 
-#### Utilizing localhost with a reverse proxy
+### Utilizing localhost with a reverse proxy
 
 Should you wish to maintain the reverse proxy operational, it is necessary to configure it to avoid using certificates and HTTPS connections.
 Remove all SSL configurations from the reverse proxy by commenting out the relevant line in `/docker/traefik/Dockerfile`.
@@ -108,9 +106,10 @@ entryPoints:
 
 This adjustment will ensure that Traefik disregards any SSL connections.
 
-An example of the final result can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-with-reverse-proxy).
+An example of the final result can be
+found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-with-reverse-proxy).
 
-#### Utilizing localhost without a reverse proxy
+### Utilizing localhost without a reverse proxy
 
 Alternatively, you may choose to bypass the reverse proxy configuration entirely and access the containers directly.
 To do so, expose port `8080` and add the container to the `external` network.
@@ -129,7 +128,8 @@ To do so, expose port `8080` and add the container to the `external` network.
 We would like to express our gratitude to user [dim-geo](https://github.com/softwaremagico/KendoTournamentManager/pull/586) for providing this straightforward
 approach.
 
-An example of this configuration can be found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-without-reverse-proxy).
+An example of this configuration can be
+found [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-without-reverse-proxy).
 
 #### Final steps with or without a reverse proxy
 
@@ -174,7 +174,14 @@ Alternatively, wait for at least 30 seconds to confirm that all services have st
 
 When accessing the tool via `localhost` without SSL and using the HTTP protocol, use the URL `http://localhost/`.
 
-#### Troubleshooting
+### Utilizing Localhost with the Latest Code
+
+You may compile the most recent version of the tool if you prefer not to wait for the next official release.
+Should you wish to operate it within a Docker container, you must directly include the compiled code and integrate it into the container.
+An example is available at the following
+link: [here](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/localhost-without-reverse-proxy).
+
+### Troubleshooting
 
 If you continue to experience issues when accessing `localhost`, please follow these steps:
 
