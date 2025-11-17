@@ -9,7 +9,7 @@ To do so, simply access the `Competitions` option located in the top menu to nav
 Once there, proceed by clicking on the `+` icon to initiate the addition of a new tournament.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueGeneration.gif" width="800" alt="League Generation"> 
+	<img src="./images/LeagueGeneration.gif" width="800" alt="League Generation"> 
 </p>
 
 ## Types of tournament
@@ -27,11 +27,11 @@ The pinnacle of this structure culminates in the final match to determine the ch
 During the initial phase of the championship, when there are only two teams in each pool,
 matches are generated using a *tentori shiai* mode.
 However, if a pool contains more than two teams, *saotori shiai* is used to generate the matches if
-the [default configuration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#championship-options)
+the [default configuration](./Tournament-definition#championship-options)
 is not changed.
 
 To illustrate visually:
-![Tournament Tree](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/TournamentBrackets.svg)
+![Tournament Tree](./Diagrams/TournamentBrackets.svg)
 
 The groups depicted on the left side hosting three teams each represent a league format.
 Further details regarding how these groups are determined will be provided subsequently.
@@ -101,7 +101,7 @@ lower ranks, depending on their performance.
 More experienced competitors will engage in multiple consecutive matches, beginning with the most challenging ones.
 This setup provides an advantage to less experienced competitors, as their opponents are likely to be fatigued.
 
-[Reversing the team's order](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#reverse-order)
+[Reversing the team's order](./Matches-generation#reverse-order)
 allows less skilled participants to take advantage of numerous training opportunities,
 while more skilled competitors mainly concentrate on maintaining their positions.
 
@@ -123,7 +123,7 @@ No specific regulations are imposed here, allowing for flexibility in match arra
 Various options are available to further tailor the tournament based on the chosen format.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentOptions.gif" width="800" alt="Tournament's options"> 
+	<img src="./images/TournamentOptions.gif" width="800" alt="Tournament's options"> 
 </p>
 
 These options become accessible after saving the tournament initially.
@@ -165,7 +165,7 @@ To illustrate, let's consider a tournament with an initial setup of five pools.
 Below is an example showcasing how the tree structure appears when the aforementioned option is not selected.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
+	<img src="./images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
 </p>
 
 In this scenario, only five pools are formed in the second phase.
@@ -175,7 +175,7 @@ Consequently, this team automatically advances to the semifinals and wins a meda
 compared to the alternative.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
+	<img src="./images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
 </p>
 
 Now, in the revised setup, phase two comprises eight pools.
@@ -204,7 +204,7 @@ pools have already been created will result in those pools being deleted.
 
 In certain championships, it is preferable to advance two winners from the first pool.
 This option can be selected when creating
-the [matches from the tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation#changing-the-number-of-winners-that-passes-the-first-level).
+the [matches from the tournament](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level).
 
 ### League options
 
@@ -399,12 +399,12 @@ rules prior to commencement.
 At a tournament, there are four images that can be personalized:
 
 1. Accreditation Background: This image is displayed when you print
-   the [accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations)
+   the [accreditations](./Support-PDF-Files#Accreditations)
    and use them at your tournament event.
 2. Accreditation Photo: This is the default image for an accreditation if a participant does not have
-   a [picture](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants#Pictures) defined.
+   a [picture](./Adding-participants#Pictures) defined.
 3. Diplomas Background: This image appears when printing
-   [diplomas](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Diplomas) for all
+   [diplomas](./Support-PDF-Files#Diplomas) for all
    participants.
 4. Banner: A small space where you can showcase logos from sponsors. This image also appears on each accreditation.
 
@@ -412,7 +412,7 @@ To customize these images, access the tournament settings and click on the `Imag
 Choose the specific option you wish to modify.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentPictures.png" width="800" alt="Tournament pictures"> 
+	<img src="./images/TournamentPictures.png" width="800" alt="Tournament pictures"> 
 </p>
 
 In the top right corner, there are three buttons available: one allows you to upload a file from your device to replace
@@ -429,13 +429,13 @@ Here, you will find a list of all available participants in the system, and you 
 their respective roles.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/RoleAssignation.gif" width="800" alt="Role assignation"> 
+	<img src="./images/RoleAssignation.gif" width="800" alt="Role assignation"> 
 </p>
 
 You can also filter by name, last name, or club to locate a specific participant.
 
 Roles such as Referee, Press, Volunteer, and Organizer are solely used when creating tournament lists and
-[accreditations](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-Sheets#Accreditations);
+[accreditations](./Support-Sheets#Accreditations);
 they do not impact the actual tournament within the application.
 
 ### Fights and Time estimation
@@ -445,7 +445,7 @@ This estimation considers factors like the number of competitors, team size for 
 past fights.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Time Estimation.png" width="250" alt="Time estimation"> 
+	<img src="./images/Time Estimation.png" width="250" alt="Time estimation"> 
 </p>
 
 In this case study where no previous tournaments exist, the estimation shows 0 seconds. However, after multiple
@@ -472,7 +472,7 @@ On the right side, you will see a list of teams.
 Here, you can add extra teams as needed, remove existing ones, or modify team names by clicking on them.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamCreation.gif" width="800" alt="Team generation"> 
+	<img src="./images/TeamCreation.gif" width="800" alt="Team generation"> 
 </p>
 
 You also have two additional options: a `wizard` button that automatically generates teams for you and a `random` button
@@ -489,7 +489,7 @@ Similarly, once a team is assigned to a match, it cannot be altered.
 ### Download Team List
 
 You have the option to download all defined teams as a
-printable [PDF document](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#team-list) for
+printable [PDF document](./Support-PDF-Files#team-list) for
 your convenience.
 
 

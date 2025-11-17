@@ -13,7 +13,7 @@ Access the `Registry` option in the main menu and then choose `Clubs` from the s
 This selection will direct you to the clubs view where you can add, remove, or edit any club as
 needed.
 
-<img align="middle" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CreatingClub.gif" width="800" alt="Creating a club"> 
+<img align="middle" src="./images/CreatingClub.gif" width="800" alt="Creating a club"> 
 
 When setting up a club, input the data as needed.
 The fields are self-explanatory, so specific details are not necessary.

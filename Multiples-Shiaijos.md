@@ -12,7 +12,7 @@ By default, all shiaijos are included, but by clicking on them, you can switch b
 fights by the corresponding one.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ShiaijoSelection.gif" width="300" alt="Shiaijo Selection"> 
+	<img src="./images/ShiaijoSelection.gif" width="300" alt="Shiaijo Selection"> 
 </p>
 
 Moreover, if you have multiple shiaijos and several devices, you can assign each device to a different shiaijo using
@@ -26,7 +26,7 @@ Data across the shiaijos is updated automatically in real-time via WebSockets. A
 score updates.
 This functionality offers several advantages:
 
-- Individuals can use their mobile devices to [access the scoreboard](https://github.com/softwaremagico/KendoTournamentManager/wiki/Extra-features) and monitor
+- Individuals can use their mobile devices to [access the scoreboard](./Extra-features) and monitor
   the results.
 - Each device at every shiaijo maintains the most current scores, enabling them to calculate and schedule subsequent pool matches in the championship based on
   ongoing match outcomes.

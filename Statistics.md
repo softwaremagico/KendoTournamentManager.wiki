@@ -1,15 +1,15 @@
 This software gathers a range
-of [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics) that
+of [statistics](./Statistics#Participants-statistics) that
 can be used to analyze the strengths and weaknesses of each competitor.
 Multiple charts display data on various scores achieved and received, as well as the number of fights won or lost.
 
 Furthermore, it aids in tracking
-the [progression](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking) of a
+the [progression](./Statistics#Participant-ranking) of a
 competitor throughout all tournaments, facilitating an understanding of their development compared to other club
 members.
 
 Additionally, the software features
-an [achievement](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements) section that
+an [achievement](./Statistics#Achievements) section that
 incorporates gamification.
 Achievements consist of multiple secret goals that competitors can uncover while participating in different tournaments.
 
@@ -23,7 +23,7 @@ To access the ranking, click on the `Register` option and choose the `Participan
 At the bottom of the table, an icon will indicate where the ranking can be found.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantRanking.gif" width="800" alt="Participant Ranking"> 
+	<img src="./images/ParticipantRanking.gif" width="800" alt="Participant Ranking"> 
 </p>
 
 You have the flexibility to generate rankings based on a specific time frame, like the past year.
@@ -39,7 +39,7 @@ For club-specific rankings, navigate to the `Register` option and select the `Cl
 A ranking icon will also be present at the bottom of this table.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ClubRanking.gif" width="800" alt="Club Ranking"> 
+	<img src="./images/ClubRanking.gif" width="800" alt="Club Ranking"> 
 </p>
 
 # Tournament statistics
@@ -52,7 +52,7 @@ These visuals may include comparisons of scores achieved, participation rates ac
 allocation during events, among others.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentStatistics.gif" width="800" alt="Tournament Statistics"> 
+	<img src="./images/TournamentStatistics.gif" width="800" alt="Tournament Statistics"> 
 </p>
 
 When the `achievement` feature is activated, you have the ability to view all achievements earned during this
@@ -77,7 +77,7 @@ Performance bars are generated to compare different statistics:
 Additionally, comparison charts are available.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
+	<img src="./images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
 </p>
 
 The values for the sections '**your worst nightmare**' and '**you are the worst nightmare of**' indicate which opponent
@@ -136,7 +136,7 @@ This feature proves beneficial if you wish to concentrate solely on your perform
 tournament individually.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsFights.gif" width="800" alt="Competitors Fights"> 
+	<img src="./images/CompetitorsFights.gif" width="800" alt="Competitors Fights"> 
 </p>
 
 > **Tip:** Utilize the filtering option to easily search for specific matches against particular opponents.

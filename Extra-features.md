@@ -19,7 +19,7 @@ milliseconds), which defaults to 14400000 (four hours).
 Each time someone scans the QR code, different tokens are produced for individual users.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GuestQR.gif" width="800" alt="Guest QR"> 
+	<img src="./images/GuestQR.gif" width="800" alt="Guest QR"> 
 </p>
 
 Please note that this QR code only provides credentials for viewing scores of the chosen tournament.
@@ -37,15 +37,15 @@ If the guest is using incognito mode or a similar feature, these credentials wil
 
 Similarly, this feature is meant for internal use within your club, offering very long but temporary access to your
 members to view their
-own [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics)
-and [fights](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Competitor's-fights) information
+own [statistics](./Statistics#Participants-statistics)
+and [fights](./Statistics#Competitor's-fights) information
 by receiving a token.
 This enables competitors to track their progress without needing to create an account for each member from your club.
 The duration of the session generated for a participant is determined by the `jwt.participant.expiration` property,
 which defaults to 317098000000 milliseconds (equivalent to one year).
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsQR.gif" width="800" alt="Competitors QR"> 
+	<img src="./images/CompetitorsQR.gif" width="800" alt="Competitors QR"> 
 </p>
 
 As previously mentioned, these credentials are stored in the local storage of the guest's browser.

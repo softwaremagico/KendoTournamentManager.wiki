@@ -10,13 +10,13 @@ categories, including juniors championship, women kyu, women dan, men kyu, and m
 November 1st.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/events/21Greek1.jpg" width="800" alt="Match generation"> 
+	<img src="./events/21Greek1.jpg" width="800" alt="Match generation"> 
 </p>
 
 On Sunday, November 2nd, a team championship took place, with each team comprising five members and a total of nine teams participating.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/events/21Greek2.jpg" height="800" alt="Match generation"> 
+	<img src="./events/21Greek2.jpg" height="800" alt="Match generation"> 
 </p>
 
 All events were conducted using the "championship" mode in the software and adhered to the European scoring rules.

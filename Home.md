@@ -33,27 +33,27 @@ In addition to this key benefit, there are several other advantages:
 
 - When setting up a private tournament in your club, you can save significant time by preparing it in less than two
   minutes if all participants are already registered in the database. More information on how to do this can be
-  found [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition).
+  found [here](./Tournament-definition).
 
 - There are
-  various [tournament modes](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#types-of-tournament)
+  various [tournament modes](./Tournament-definition#types-of-tournament)
   available that can meet your needs or inspire new modes you may not have considered.
 
 - During the tournament, you can efficiently update scores with just one click on your tablet. Detailed instructions on
   how to do this can be
-  accessed [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores).
+  accessed [here](./Tournament-execution#scores).
 
 - The system automatically calculates scoring
-  and [rankings](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participant-ranking), which
+  and [rankings](./Statistics#Participant-ranking), which
   can be particularly helpful in medium to large
   tournaments where manual calculations could become cumbersome.
 
 - You have the advantage of tracking the progress of your club members through
-  various [statistics](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Tournament-statistics)
+  various [statistics](./Statistics#Tournament-statistics)
   provided individually
   or by team. These statistics cover not only single tournament data but also global statistics accessible by
   participant. For more details, refer
-  to [this link](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Participants-statistics).
+  to [this link](./Statistics#Participants-statistics).
 
 - By utilizing these digital tools, you have the potential to increase participation from individuals in your events.
 
@@ -61,7 +61,7 @@ In addition to this key benefit, there are several other advantages:
   competitive environment where individuals can compare their performance.
 
 - An idea for gamification has been implemented to boost participation levels. You may access this
-  concept [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Statistics#Achievements).
+  concept [here](./Statistics#Achievements).
 
 In addition to the previously mentioned technical advantages, it is important to note that Kendo Tournament Manager is a
 free tool utilized by numerous clubs.

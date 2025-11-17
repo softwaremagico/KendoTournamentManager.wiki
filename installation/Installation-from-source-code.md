@@ -34,7 +34,7 @@ The backend project is based on Java and Maven. You need to have both tools (Ope
 
 ## Configuration
 
-You can configure the backend before compiling the project. The steps are similar to the described [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-the-release-binaries#Configuration), but you do not need to uncompress the zip file. 
+You can configure the backend before compiling the project. The steps are similar to the described [here](./Installation-using-the-release-binaries#Configuration), but you do not need to uncompress the zip file. 
 
 
 ## Compiling the project

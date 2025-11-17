@@ -32,14 +32,14 @@ Each group essentially functions as a miniature league where the winning team pr
 If you are indifferent to the order, feel free to utilize the `random` button.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentGroups.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentGroups.gif" width="800" alt="Match generation"> 
 </p>
 
 Once groups are populated, you can create matchups by clicking on the `wizard` button.
 Remember that each group will establish a basic league structure.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMatches.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentMatches.gif" width="800" alt="Match generation"> 
 </p>
 
 By default, the feature `saotori shiai` is turned on, generating a round-robin league.
@@ -54,7 +54,7 @@ For example, with 15 competitors participating individually in a tournament, you
 bracket.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentMaximumFights.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentMaximumFights.gif" width="800" alt="Match generation"> 
 </p>
 
 In an instance where there are four teams in the first pool and `maximize` option is enabled, six matches will be
@@ -68,13 +68,13 @@ winners.
 This process is automated but ensures that all fights have been completed before proceeding further:
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/AdvancingOnTheTournament.gif" width="800" alt="Match generation"> 
+	<img src="./images/AdvancingOnTheTournament.gif" width="800" alt="Match generation"> 
 </p>
 
 The updates made are reflected in the tournament bracket.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TournamentTree.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentTree.gif" width="800" alt="Match generation"> 
 </p>
 
 ## Changing the number of winners that passes the first level
@@ -84,15 +84,15 @@ stage.
 You can do this by selecting either of the following options:
 
 **One winner:** Only the top-ranked team will progress to the next round.
-<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/oneWinner.png">
+<img align="left" width="34" height="24" src="./icons/oneWinner.png">
 
 **Two winners:** Both the first and second ranked teams will advance to the next stage.
-<img align="left" width="34" height="24" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/icons/twoWinners.png">
+<img align="left" width="34" height="24" src="./icons/twoWinners.png">
 
 In the illustration below, you can observe a demonstration of switching between one and two winners:
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TwoWinners.gif" width="800" alt="Match generation"> 
+	<img src="./images/TwoWinners.gif" width="800" alt="Match generation"> 
 </p>
 
 As illustrated earlier, the structure of the pools adjusts based on whether one or two winners are chosen.
@@ -110,7 +110,7 @@ You can drag and drop teams from left to right within the window or choose betwe
 and `random`.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/MatchGeneration.gif" width="800" alt="Match generation"> 
+	<img src="./images/MatchGeneration.gif" width="800" alt="Match generation"> 
 </p>
 
 ### Sorted order
@@ -120,7 +120,7 @@ to their name's order.
 This method ensures consistency in team placement regardless of how many times you click on the button.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
+	<img src="./images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
 </p>
 
 ### Random order
@@ -129,7 +129,7 @@ Alternatively, if you prefer a random arrangement of teams, you can choose the `
 Each click on this button generates a new random team order.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueRandom.gif" width="800" alt="League Random"> 
+	<img src="./images/LeagueRandom.gif" width="800" alt="League Random"> 
 </p>
 
 ## Changing the first team that remains in the shiaijo
@@ -156,7 +156,7 @@ Team4 - Team3
 Here is an example execution showcasing how these processes unfold:
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueLIFO.gif" width="800" alt="Match generation"> 
+	<img src="./images/LeagueLIFO.gif" width="800" alt="Match generation"> 
 </p>
 
 ### Reverse order
@@ -181,7 +181,7 @@ Matches will continue indefinitely, repeating the team order if necessary.
 Feel free to pause at any point and review competitors' rankings for current scores.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Kachinuki.gif" width="800" alt="Match generation"> 
+	<img src="./images/Kachinuki.gif" width="800" alt="Match generation"> 
 </p>
 
 ### Draw resolution
@@ -205,7 +205,7 @@ In this example, we present a Senbatsu tournament with rankings arranged from lo
 ```
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuOrder.png" width="800" alt="Senbatsu Order Generation"> 
+	<img src="./images/SenbatsuOrder.png" width="800" alt="Senbatsu Order Generation"> 
 </p>
 
 The subsequent image illustrates the standard process for generating challenges.
@@ -216,7 +216,7 @@ in this case, it is represented by "M. López." He has the option to challenge a
 challenged due to exceeding the permissible challenge distance for this tournament.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/SenbatsuFightGeneration.png" width="800" alt="Senbatsu Match Generation"> 
+	<img src="./images/SenbatsuFightGeneration.png" width="800" alt="Senbatsu Match Generation"> 
 </p>
 
 # Dethrone the King Tournament
@@ -240,7 +240,7 @@ In this case, matchups typically begin with the most experienced competitor and 
 especially if avoiding `repeated matches option` is preferred.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Loop.gif" width="800" alt="Match generation"> 
+	<img src="./images/Loop.gif" width="800" alt="Match generation"> 
 </p>
 
 > **Tip:** To sort teams based on their statistics, use the `wizard` button.
@@ -256,7 +256,7 @@ Consequently, the first team entering the shiaijo will play more consecutive mat
 which won't have any consecutive games.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LoopLimited.gif" width="800" alt="Match generation"> 
+	<img src="./images/LoopLimited.gif" width="800" alt="Match generation"> 
 </p>
 
 With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
@@ -269,7 +269,7 @@ fixtures.
 This feature is beneficial if you wish to create a tournament that isn't predefined in this software.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Custom.gif" width="800" alt="Match generation"> 
+	<img src="./images/Custom.gif" width="800" alt="Match generation"> 
 </p>
 
 No specific settings are associated with this type of tournament.

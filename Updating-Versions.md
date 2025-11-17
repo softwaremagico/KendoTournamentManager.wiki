@@ -49,7 +49,7 @@ The login process for users has been updated, requiring new data.
 To update the system, all users in the `authenticated_users` table need to be removed, along with their associated roles
 in the `authenticated_user_roles` table. 
 Users can then be re-added using the frontend following the instructions provided at this
-link: [First Access Instructions](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access).
+link: [First Access Instructions](./First-access).
 
 
 # From 2.14.X to 2.15.0

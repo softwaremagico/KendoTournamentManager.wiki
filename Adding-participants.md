@@ -8,7 +8,7 @@ Subsequently, you can assign a participant to a specific tournament by allocatin
 Adding a participant is simple; navigate to `Registry` and then `Participants`.
 Here, a table displays all current participants, and you can easily add a new one by clicking the `+` button.
 
-<img align="middle" src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CreatingParticipant.png" width="500" alt="Creating a club"> 
+<img align="middle" src="./images/CreatingParticipant.png" width="500" alt="Creating a club"> 
 
 ## Pictures
 
@@ -27,7 +27,7 @@ follow these steps:
    Remember to click `Update` to save all changes securely.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantPicture.png" width="400" alt="Participant Picture"> 
+	<img src="./images/ParticipantPicture.png" width="400" alt="Participant Picture"> 
 </p>
 
 > **Tip:** To expedite the process, consider using multiple devices such as mobile phones to capture images
@@ -35,13 +35,13 @@ follow these steps:
 #### Where this pictures will be available
 
 As commented before, these pictures will be shown into
-the [accreditation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Support-PDF-Files#Accreditations) and
-in the [score panel](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-execution#scores).
+the [accreditation](./Support-PDF-Files#Accreditations) and
+in the [score panel](./Tournament-execution#scores).
 On the accreditation is easy to imagine the purpose, you have now a picture of the participant that will help you to
 recognize it.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/AccreditationWithPhoto.png" width="400" alt="Accreditation with Photo"> 
+	<img src="./images/AccreditationWithPhoto.png" width="400" alt="Accreditation with Photo"> 
 </p>
 
 In the score panel, participants with a photo on their profile will have it displayed, aiding in their recognition.
@@ -49,7 +49,7 @@ In cases where there is a mix of competitors with and without photos, the system
 those without a photo for identification.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/LeagueWithParticipantPhoto.png" width="600" alt="League with Participant Photo"> 
+	<img src="./images/LeagueWithParticipantPhoto.png" width="600" alt="League with Participant Photo"> 
 </p>
 
 >**Tip:** To enlarge a picture from a competitor in a match, simply double click on it.
@@ -66,6 +66,6 @@ If you wish to delete a picture, edit the participant's details and click on the
 of the photo.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ParticipantWithPhoto.gif" width="800" alt="Participant with Photo"> 
+	<img src="./images/ParticipantWithPhoto.gif" width="800" alt="Participant with Photo"> 
 </p>
 

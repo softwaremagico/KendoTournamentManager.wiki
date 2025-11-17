@@ -22,9 +22,9 @@ jwt.secret=<<a-secret>>
 ```
 
 This example assumes a connection to a MySQL server. If you are using a different setup, please consult the relevant
-section [Using a different database engine](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-a-different-database-engine)
+section [Using a different database engine](./Installation-using-docker#using-a-different-database-engine)
 and
-section [Adding a database from docker](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#adding-a-database-from-docker)
+section [Adding a database from docker](./Installation-using-docker#adding-a-database-from-docker)
 
 Additionally, you may include optional properties such as:
 
@@ -205,4 +205,4 @@ Examples are available at [this repository](https://github.com/softwaremagico/Ke
 
 > **Note:** The previously provided examples assume that you possess a custom domain and that the server will be publicly accessible.
 > If this is not the case, please refer to the section
-> titled "[Using a custom domain.](https://github.com/softwaremagico/KendoTournamentManager/wiki/Installation-using-docker#using-a-custom-domain)"
+> titled "[Using a custom domain.](./Installation-using-docker#using-a-custom-domain)"

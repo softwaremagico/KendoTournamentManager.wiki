@@ -9,7 +9,7 @@ Prior to establishing a tournament, all participants, clubs, teams, and other ne
 database.
 Any missing information will not be available within the program.
 
-![Data Registration](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/Data%20Register.svg)
+![Data Registration](./Diagrams/Data%20Register.svg)
 
 Typically, during a fresh installation, the initial step involves defining your club.
 A club represents an organization that includes a group of participants.
@@ -28,8 +28,8 @@ Subsequently, matches are played out and scores are recorded on a screen during 
 These results determine further match-ups if necessary based on the tournament's requirements.
 Ultimately, you can retrieve rankings, result lists, and additional tournament-related information or statistics.
 
-![Running a Tournament](https://github.com/softwaremagico/KendoTournamentManager/wiki/Diagrams/Running%20a%20Tournament.svg)
+![Running a Tournament](./Diagrams/Running%20a%20Tournament.svg)
 
-If everything is clear, you can [explore further](https://github.com/softwaremagico/KendoTournamentManager/wiki/First-access) 
-how this software functions, or you can directly view some examples [here](https://github.com/softwaremagico/KendoTournamentManager/wiki/Full-Examples).
+If everything is clear, you can [explore further](./First-access) 
+how this software functions, or you can directly view some examples [here](./Full-Examples).
 

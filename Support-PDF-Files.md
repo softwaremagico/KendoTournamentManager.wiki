@@ -14,11 +14,11 @@ Additionally, each person's role is clearly indicated to ensure accuracy.
 
 To obtain the PDF featuring a list of all clubs participating in the tournament, please select the desired event,
 navigate to the option
-for [assigning roles](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#assigning-roles),
+for [assigning roles](./Tournament-definition#assigning-roles),
 and proceed by clicking on the `Download` button.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/ClubList.gif" width="800" alt="Club List"> 
+	<img src="./images/ClubList.gif" width="800" alt="Club List"> 
 </p>
 
 Upon downloading the PDF document, it can be printed out and shared with all relevant parties.
@@ -30,11 +30,11 @@ This list can be printed and displayed in a common area accessible to all compet
 order and composition.
 
 For generating this team list, simply select a tournament, click on
-the [team generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Tournament-definition#team-creation)
+the [team generation](./Tournament-definition#team-creation)
 button, and then press `Download` action.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamList.gif" width="800" alt="Team List"> 
+	<img src="./images/TeamList.gif" width="800" alt="Team List"> 
 </p>
 
 ## Group List
@@ -43,7 +43,7 @@ The list indicating the group assignments for each team can be shared with parti
 This feature is specifically available for championships.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/GroupList.gif" width="800" alt="Group List"> 
+	<img src="./images/GroupList.gif" width="800" alt="Group List"> 
 </p>
 
 In cases where a tournament has multiple playing areas assigned, the specific playing area where each team is assigned
@@ -56,11 +56,11 @@ If generated before the start of the tournament, this sheet will remain blank un
 pen.
 
 To access this feature for generating match lists within tournaments, kindly navigate
-to [matches generation](https://github.com/softwaremagico/KendoTournamentManager/wiki/Matches-generation) under
+to [matches generation](./Matches-generation) under
 `tournaments section` and opt for download from the top menu.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightList.gif" width="800" alt="Fight List"> 
+	<img src="./images/FightList.gif" width="800" alt="Fight List"> 
 </p>
 
 > **Tip:** It is advisable to print the updated list of tournament matches as the tournament progresses.
@@ -72,7 +72,7 @@ to [matches generation](https://github.com/softwaremagico/KendoTournamentManager
 Similarly, when generating the report after the tournament concludes, the PDF will contain all fight results.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/FightResults.gif" width="800" alt="Fight Results"> 
+	<img src="./images/FightResults.gif" width="800" alt="Fight Results"> 
 </p>
 
 ## Ranking
@@ -86,7 +86,7 @@ In cases of a tie between two teams, a lexicographic order is applied.
 To create teams' rankings, navigate to a tournament's fight view and click on the cup icon button.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/TeamRanking.gif" width="800" alt="Team Ranking"> 
+	<img src="./images/TeamRanking.gif" width="800" alt="Team Ranking"> 
 </p>
 
 ### Competitors Ranking
@@ -99,7 +99,7 @@ lower.
 To generate competitors' rankings, access a tournament's fight view and select the button marked with an `Oscar` icon.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CompetitorsRanking.gif" width="800" alt="Competitors Ranking"> 
+	<img src="./images/CompetitorsRanking.gif" width="800" alt="Competitors Ranking"> 
 </p>
 
 ## Accreditations
@@ -111,10 +111,10 @@ This action will produce a PDF document containing four tags per sheet, which ca
 By adding a lanyard to wear around your neck, you can create your own personalized access badge.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Accreditations.gif" width="800" alt="Accreditations"> 
+	<img src="./images/Accreditations.gif" width="800" alt="Accreditations"> 
 </p>
 
-If you add the [participant](https://github.com/softwaremagico/KendoTournamentManager/wiki/Adding-participants#Pictures)
+If you add the [participant](./Adding-participants#Pictures)
 image, this will be displayed on the accreditation, if not a default image will be displayed instead.
 
 ### Customizing the accreditations
@@ -125,7 +125,7 @@ Furthermore, you can select the background design for the accreditation and, if 
 sponsors that will be displayed on all accreditations.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CutomizingImages.gif" width="800" alt="Customizing Images"> 
+	<img src="./images/CutomizingImages.gif" width="800" alt="Customizing Images"> 
 </p>
 
 ### Role selection
@@ -151,7 +151,7 @@ Consequently, this generates a PDF document showcasing only all unprinted accred
 Should there be a need to print diplomas:
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/Diplomas.gif" width="800" alt="Diplomas"> 
+	<img src="./images/Diplomas.gif" width="800" alt="Diplomas"> 
 </p>
 
 As previously mentioned, it is possible to tailor the background of the diploma by incorporating an image.
@@ -162,7 +162,7 @@ Adjust the vertical slider on the image to select where you want the name to be 
 During the generation of the PDF diploma, the participant's name will be placed at the selected position.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/CustomizingDiplomas.gif" width="800" alt="Customizing Diplomas"> 
+	<img src="./images/CustomizingDiplomas.gif" width="800" alt="Customizing Diplomas"> 
 </p>
 
 ### Role selection
@@ -197,7 +197,7 @@ Please insert the code found in the downloaded file, and upon doing so, the page
 outcomes of your tournament.
 
 <p align="center">
-	<img src="https://github.com/softwaremagico/KendoTournamentManager/wiki/images/BloggerCode.gif" width="800" alt="Blogger Code"> 
+	<img src="./images/BloggerCode.gif" width="800" alt="Blogger Code"> 
 </p>
 
 > **Tip:** Should you hover over a score, you will be able to view the precise time at which that score was achieved.
