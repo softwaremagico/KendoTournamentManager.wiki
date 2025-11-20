@@ -153,3 +153,17 @@ position.
 
 By utilizing this timer, additional statistics will be generated for competitors as it tracks various data such as match
 duration and scoring times.
+
+# Correcting Groups in the Championship Tree
+
+In the event that scores have been incorrectly entered into the system, resulting in erroneous team assignments for the subsequent phase of the championship, 
+it is possible to rectify the tree by following these steps:
+
+- Correct any inaccuracies in the scores.
+- Remove any matches generated within the incorrect group.
+- Access the bracket designer and select the option to recalculate the composition of teams within the groups.
+- Complete the most recent match to proceed with the tournament.
+
+<p align="center">
+	<img src="./images/FixingGroupsTeams.gif" width="800" alt="Multiples Undraw"> 
+</p>
