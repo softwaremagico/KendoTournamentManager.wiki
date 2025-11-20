@@ -47,7 +47,7 @@
    * [Scores](./Tournament-execution#scores)
    * [Draw resolution](./Tournament-execution#draw-resolution)
    * [Timer](./Tournament-execution#timer)
-   * [Correcting Groups](./Tournament-execution#timer)
+   * [Correcting Groups](./Tournament-execution#correcting-groups-in-the-championship-tree)
 
 * [Multiples Shiaijos](./Multiples-Shiaijos)
    * [Selecting a Shiaijo](./Multiples-Shiaijos#shiaijo-selection)   
