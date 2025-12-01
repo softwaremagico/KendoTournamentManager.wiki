@@ -52,7 +52,7 @@ those without a photo for identification.
 	<img src="./images/LeagueWithParticipantPhoto.png" width="600" alt="League with Participant Photo"> 
 </p>
 
->**Tip:** To enlarge a picture from a competitor in a match, simply double click on it.
+> **Tip:** To enlarge a picture from a competitor in a match, simply double click on it.
 
 ### Uploading a picture
 
@@ -68,4 +68,34 @@ of the photo.
 <p align="center">
 	<img src="./images/ParticipantWithPhoto.gif" width="800" alt="Participant with Photo"> 
 </p>
+
+## Adding participants via CSV
+
+To include a large number of participants in the system, CSV files may be utilized for this purpose.
+CSV files are plain text documents that store tabular data, where fields (values) within a record are separated by commas,
+and each record is placed on a separate line.
+
+The first line of the file must specify the fields to be inserted along with their order.
+For participant insertion, the header should read:  `Name;Lastname;idCard;Club;ClubCity`.
+This header line is mandatory and must be included in the document.
+
+An example of a CSV file is provided below:
+
+```
+#Name; Lastname; idCard; Club; ClubCity
+Mengano;López;00000001;Técnicos de Investigación Aeroterráquea;Valéncia
+Fulano;Férnandez;00000002;Técnicos de Investigación Aeroterráquea;Valéncia
+Zutano;Rodríguez;00000003;Técnicos de Investigación Aeroterráquea;Valéncia
+```
+Any team member will be assigned the appropriate role if required.
+
+Since version 2.19.0, when adding a new participant, there is a dedicated option available for uploading CSV files.
+
+<img align="middle" src="./images/CSV-Participants.png" width="712" alt="Creating a participant"> 
+
+When selecting this option, the system will search for files with the '.csv' extension;
+therefore, please ensure that the file extension is correctly designated.
+
+> **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
+> These spreadsheets can be shared with any club participating in your tournament.
 

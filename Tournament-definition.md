@@ -493,5 +493,38 @@ You have the option to download all defined teams as a
 printable [PDF document](./Support-PDF-Files#team-list) for
 your convenience.
 
+## Adding Teams via CSV
+
+To efficiently add a large number of teams or to import them from an external system, you may utilize CSV files for this purpose.
+CSV files are plain text documents that store tabular data, where the fields (values) within each record are separated by commas,
+and each record is placed on a separate line.
+
+The first line of the file must specify the fields to be inserted along with their order.
+For team insertion, the header should be: `#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9`.
+This header line is mandatory and must be included in the document.
+
+An example of a CSV file is provided below:
+
+```
+#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9
+team1;CsvTournament;00000001;00000002;00000003;
+team2;CsvTournament;00000011;00000012;00000013;
+team3;CsvTournament;00000021;00000022;00000023;
+```
+
+In this example, participant IDs are used to determine the member order.
+Currently, the CSV importer supports a maximum of nine members per team, thus larger teams cannot be accommodated.
+It is permissible to omit any unnecessary members from the team, as demonstrated in the example above.
+
+Since version 2.19.0, there is a dedicated option available for uploading CSV files when adding new teams.
+
+<img align="middle" src="./images/CSV-Teams.png" width="797" alt="Creating a club"> 
+
+Upon selecting this option, the system will search for files with the '.csv' extension.
+Therefore, please ensure that your file has the correct extension before proceeding.
+
+> **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
+> These spreadsheets can be shared with any club participating in your tournament.
+
 
 

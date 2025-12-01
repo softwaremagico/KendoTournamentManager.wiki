@@ -18,7 +18,40 @@ needed.
 When setting up a club, input the data as needed.
 The fields are self-explanatory, so specific details are not necessary.
 
-### What to do if a competitor switches from one established club to another.
+## Adding Clubs via CSV
+
+To add a substantial number of clubs or to import them from an external system, you may utilize CSV files for this purpose.
+CSV files are plain text files that store tabular data, where the fields (values) within a record are separated by commas,
+and each record occupies a separate line.
+
+The first line of the file specifies the fields to be inserted along with their order.
+For club insertion, the header should be: `Name; Country; City; Address; Phone; Email; Web;`.
+This line is mandatory and must be present on the document. 
+
+An example of a CSV file is as follows:
+
+```
+#Name; Country; City; Address; Phone; Email; Web;
+Técnicos de Investigación Aeroterráquea;Spain;Valéncia;;;;
+Il Clan dei Camorristi;Italy;Castello D'Aversa; via 1; +32555666777;clan@camorristi.it;https://dei-camorristi.it;
+Cobra Kai; USA; Los Angeles; All-Valley 1;;;
+Le Club des Gourmets; France; Cassis;
+Nihon Bunka Kurabu;Japan; Osaka
+Três Grandes; Portugal; Oporto
+Trojans; Greece; Minos;
+Die Greifen; German; Berlin
+```
+
+Since version 2.19.0, when adding a new club, there is a dedicated option for uploading CSV files.
+
+<img align="middle" src="./images/CSV-Clubs.png" width="396" alt="Creating a club"> 
+
+Upon selecting this option, the system will search for files with the '.csv' extension; therefore, please ensure that the file extension is correctly set.
+
+> **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
+> These spreadsheets can be shared with any club participating in your tournament.
+
+# What to do if a competitor switches from one established club to another.
 
 In the event that a competitor transitions from one club to another for any reason,
 it is advisable to register them as a new participant in the second club.
