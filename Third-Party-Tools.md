@@ -1,27 +1,29 @@
-# 3rd party Licenses
-This software was implemented thanks to the next 3rd party library and tools.
+# Third-Party Licenses
+
+This software has been developed with the assistance of the following third-party libraries and tools.
 
 ## Backend
-[Spring Boot](https://spring.io/projects/spring-boot). For creating it as a web tool. (Apache License v2).
 
-[Hibernate](https://hibernate.org). Database persistence. (Apache License v2).
+The backend is implemented in Java and utilizes the following libraries:
 
-[ehcache](https://www.ehcache.org). For improving performance and caching. (Apache License v2).
+* [Spring Boot](https://spring.io/projects/spring-boot): Employed for developing the application as a web-based tool. (Apache License v2).
 
-[Qr Code with logo](https://github.com/SimonScholz/qr-code-with-logo). QR code generator. (Apache License v2).
+* [Hibernate](https://hibernate.org): Used for database persistence. (Apache License v2).
 
-[Apache Batik](https://xmlgraphics.apache.org/batik). Image manipulation. (Apache License v2).
+* [ehcache](https://www.ehcache.org): Utilized to enhance performance through caching. (Apache License v2).
 
-[OpenPDF](https://openpdf.com/). PDF generation. (LGPL-2.1 License).
+* [Qr Code with logo](https://github.com/SimonScholz/qr-code-with-logo): QR code generator. (Apache License v2).
 
+* [Apache Batik](https://xmlgraphics.apache.org/batik): Applied for image manipulation tasks. (Apache License v2).
+
+* [OpenPDF](https://openpdf.com/): Used for PDF generation. (LGPL-2.1 License).
 
 ## Frontend
-The frontend is currently based on Angular 15 and uses the next libraries:
 
-[Wizardry Theme](https://github.com/BiiT-Solutions/WizardryTheme). A frontend theme developed by BiiT (AGPLv3 license).
+The frontend is currently based on Angular 15 and incorporates the following libraries:
 
-[Transloco](https://github.com/jsverse/transloco). For multilingual platforms. (MIT license).
+* [Wizardry Theme](https://github.com/BiiT-Solutions/WizardryTheme): A frontend theme developed by BiiT Solutions. (AGPLv3 license).
 
-[jspdf](https://www.npmjs.com/package/jspdf). For showing PDF from JavaScript. (MIT license).
+* [Transloco](https://github.com/jsverse/transloco): Utilized for supporting multilingual platforms. (MIT license).
 
-
+* [jspdf](https://www.npmjs.com/package/jspdf): Employed to display PDFs using JavaScript. (MIT license).
