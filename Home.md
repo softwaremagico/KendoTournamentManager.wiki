@@ -1,31 +1,31 @@
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager v2" align="middle"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager NG" align="middle"> 
 
-# What is Kendo Tournament Manager v2?
+# What is Kendo Tournament Manager NG?
 
-Kendo Tournament Manager v2 is a versatile tool suitable for tournaments of various sizes, designed to streamline event
+Kendo Tournament Manager NG is a versatile tool suitable for tournaments of various sizes, designed to streamline event
 organization for kendo clubs.
 Drawing on experience gained from diverse competition structures over the past 15 years, this software's previous
 version has been refined to offer enhanced flexibility, prioritizing seamless integration with your club's specific
 needs.
 
-## History of Kendo Tournament Manager v2
+## History of Kendo Tournament Manager NG
 
-The history of Kendo Tournament Manager v2 traces back to its predecessor, the Kendo Tournament
+The history of Kendo Tournament Manager NG traces back to its predecessor, the Kendo Tournament
 Generator [[1]](https://sourceforge.net/projects/kendotournament/files/) [[2]](https://github.com/softwaremagico/KendoTournament).
 This latest version represents a complete reconstruction, leveraging modern technologies to transform it into a web
 application rather than a desktop one.
 This transition offers several advantages, including improved device compatibility and synchronization capabilities
 across different platforms through centralized cloud storage.
 
-## What is Kendo Tournament Manager v2 for?
+## What is Kendo Tournament Manager NG for?
 
-The Kendo Tournament Manager v2 serves as a comprehensive platform for individuals with technical skills who are seeking
+The Kendo Tournament Manager NG serves as a comprehensive platform for individuals with technical skills who are seeking
 to efficiently manage all aspects of their tournaments.
 This tool is ideal for those looking to handle club members' statistics and provide them with valuable feedback such
 as global rankings, achievements, and more. By using KTMv2, you can track all events within your club while
 incorporating elements of gamification.
 
-## Why using Kendo Tournament Manager v2?
+## Why using Kendo Tournament Manager NG?
 
 Primarily, using a digital tablet instead of homemade paper sheets can greatly enhance your ability
 to manage your preferred scoring system conveniently from anywhere and at any time.

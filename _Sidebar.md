@@ -86,4 +86,5 @@
 
 
 # [FAQs](./FAQs)
+* [3r Party Licenses](./Third-Party-Tools)
 * [Error related](./FAQs#questions-related-to-errors)
