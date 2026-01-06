@@ -22,7 +22,7 @@ The backend is implemented in Java and utilizes the following libraries:
 
 The frontend is currently based on Angular 15 and incorporates the following libraries:
 
-* [Wizardry Theme](https://github.com/BiiT-Solutions/WizardryTheme): A frontend theme developed by BiiT Solutions. (AGPLv3 license).
+* [Wizardry Theme](https://github.com/BiiT-Solutions/WizardryTheme): An Angular frontend theme developed by BiiT Solutions. (AGPLv3 license).
 
 * [Transloco](https://github.com/jsverse/transloco): Utilized for supporting multilingual platforms. (MIT license).
 
