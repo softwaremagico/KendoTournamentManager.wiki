@@ -18,9 +18,7 @@ In such a scenario, when you attempt to log in for the first time,
 you'll need to create a user using the provided username and password.
 For example:
 
-<video width="800" controls autoplay loop>
-    <source src="./images/CreatingAdminUser.webm" type="video/webm">
-</video>
+<img align="middle" src="./images/CreatingAdminUser.gif" width="800" alt="Creating the first user"> 
 
 Please ensure to be cautious of any typos during this step, as it is a one-time process.
 Remember that you will only set the password once without any confirmation.
