@@ -84,7 +84,9 @@
 # [Success Stories](./Success-Stories)
 * [21st Greek Championship](./Success-Stories#21-greek-championship)
 
+# [3r Party Licenses](./Third-Party-Tools)
+* [Backend](./Third-Party-Tools#backend)
+* [Frontend](./Third-Party-Tools#frontend)
 
 # [FAQs](./FAQs)
-* [3r Party Licenses](./Third-Party-Tools)
 * [Error related](./FAQs#questions-related-to-errors)

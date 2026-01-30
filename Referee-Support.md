@@ -8,7 +8,7 @@ Filter the shiaijo as needed by consulting [Shiaijo Selection](./Multiples-Shiai
 Once configuration is complete, activate the projector mode option:
 
 **Projector mode** This function conceals all control elements from view.
-<img align="left" width="34" height="24" src="./icons/projectMode.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/projectMode.png">
 
 To exit from this mode, please press the `ESC` key.
 

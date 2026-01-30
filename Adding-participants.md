@@ -8,21 +8,21 @@ Subsequently, you can assign a participant to a specific tournament by allocatin
 Adding a participant is simple; navigate to `Registry` and then `Participants`.
 Here, a table displays all current participants, and you can easily add a new one by clicking the `+` button.
 
-<img align="middle" src="./images/CreatingParticipant.png" width="500" alt="Creating a club"> 
+<img align="middle" src="./images/CreatingParticipant.gif" width="800" alt="Creating a participant"> 
 
 ## Pictures
 
 To capture images of the participants for use in the software on their accreditations and in the score panel,
 follow these steps:
 
-1. Select the participant you want to photograph and click on `Edit`. Look for a new button labeled `Photo` specifically
-   for this purpose.
+1. Select the participant you want to photograph and click on the `Camera` icon. You have an alternative path if you click on `Edit` when selecting a participant. 
+   Look for a new button labeled `Photo` specifically for this purpose.
 
 2. Upon clicking `Photo`, your camera will activate, displaying a red rectangle with a circle inside it.
-   The rectangle marks the area for the accreditation photo, while the circle indicates the portion that will appear in
-   the score panel. Adjust your framing accordingly.
+   The **rectangle** marks the area for the **accreditation photo**, while the **circle** indicates the portion that will appear in
+   the **score panel**. Adjust your framing accordingly.
 
-3. You have the option to take multiple photos. Afterward, choose the best one by using the select button. Once you
+3. You have the option to take multiple photos. Afterward, **choose the best one by using the select button**. Once you
    close the picture panel, you will return to the participant editing window where you can view and select your image.
    Remember to click `Update` to save all changes securely.
 
@@ -52,7 +52,7 @@ those without a photo for identification.
 	<img src="./images/LeagueWithParticipantPhoto.png" width="600" alt="League with Participant Photo"> 
 </p>
 
-> **Tip:** To enlarge a picture from a competitor in a match, simply double click on it.
+> **Tip:** To enlarge a picture from a competitor in a match, simply double-click on it.
 
 ### Uploading a picture
 
@@ -62,14 +62,18 @@ organize all necessary data before the tournament begins, thereby reducing poten
 
 ### Removing the picture
 
-If you wish to delete a picture, edit the participant's details and click on the red cross icon located at the top right
+If you wish to delete a picture, edit the participant's details and click on the `cross` icon located at the top right
 of the photo.
 
 <p align="center">
-	<img src="./images/ParticipantWithPhoto.gif" width="800" alt="Participant with Photo"> 
+	<img src="./images/ParticipantWithPhoto.png" width="800" alt="Participant with Photo"> 
 </p>
 
 ## Adding participants via CSV
+
+Since version 2.19.0, when adding a new participant, there is a dedicated option available for uploading CSV files.
+
+<img align="middle" src="./images/CSV-Participants.png" width="712" alt="Creating a participant"> 
 
 To include a large number of participants in the system, CSV files may be utilized for this purpose.
 CSV files are plain text documents that store tabular data, where fields (values) within a record are separated by commas,
@@ -88,10 +92,6 @@ Fulano;Férnandez;00000002;Técnicos de Investigación Aeroterráquea;Valéncia
 Zutano;Rodríguez;00000003;Técnicos de Investigación Aeroterráquea;Valéncia
 ```
 Any team member will be assigned the appropriate role if required.
-
-Since version 2.19.0, when adding a new participant, there is a dedicated option available for uploading CSV files.
-
-<img align="middle" src="./images/CSV-Participants.png" width="712" alt="Creating a participant"> 
 
 When selecting this option, the system will search for files with the '.csv' extension;
 therefore, please ensure that the file extension is correctly designated.

@@ -125,7 +125,7 @@ Furthermore, you can select the background design for the accreditation and, if 
 sponsors that will be displayed on all accreditations.
 
 <p align="center">
-	<img src="./images/CutomizingImages.gif" width="800" alt="Customizing Images"> 
+	<img src="./images/CustomizingImages.gif" width="800" alt="Customizing Images"> 
 </p>
 
 ### Role selection
@@ -158,7 +158,7 @@ As previously mentioned, it is possible to tailor the background of the diploma 
 The chosen image should contain any text that is intended to appear on the diploma.
 To ensure proper alignment of the participant's name with the background, you can specify the desired position for the
 name.
-Adjust the vertical slider on the image to select where you want the name to be positioned.
+Adjust using the arrows on the left menu to select where you want the name to be positioned.
 During the generation of the PDF diploma, the participant's name will be placed at the selected position.
 
 <p align="center">

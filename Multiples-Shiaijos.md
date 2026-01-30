@@ -12,7 +12,7 @@ By default, all shiaijos are included, but by clicking on them, you can switch b
 fights by the corresponding one.
 
 <p align="center">
-	<img src="./images/ShiaijoSelection.gif" width="300" alt="Shiaijo Selection"> 
+	<img src="./images/ShiaijoSelection.gif" width="800" alt="Shiaijo Selection"> 
 </p>
 
 Moreover, if you have multiple shiaijos and several devices, you can assign each device to a different shiaijo using

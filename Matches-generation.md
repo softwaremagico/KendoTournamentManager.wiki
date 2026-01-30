@@ -48,13 +48,12 @@ For instance, if there are three teams in the first pool, each team plays two ma
 while in the second pool with only two teams, one match suffices.
 
 To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, modify this setting in the
-tournament edition
-window.
+tournament edition window.
 For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
 bracket.
 
 <p align="center">
-	<img src="./images/TournamentMaximumFights.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentMaximumFights.png" width="800" alt="Match generation"> 
 </p>
 
 In an instance where there are four teams in the first pool and `maximize` option is enabled, six matches will be

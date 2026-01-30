@@ -50,11 +50,8 @@ For instance, you can design a league where teams with the highest scores compet
 the ultimate tournament winner.
 
 To implement this idea in your championship, but do not create a tournament as a league, but as a championship. Select
-the
-option for generating
-the [maximum number of matches](./Tournament-definition#championship-options)
-to simulate a league structure. Now select [two
-winners](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level)
+the option for generating the [maximum number of matches](./Tournament-definition#championship-options)
+to simulate a league structure. Now select [two winners](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level)
 for the tournament, and the result must be something like the next picture:
 
 <p align="center">
@@ -183,7 +180,7 @@ Access to a printer is necessary as winners from previous levels will populate e
 
 ### Supporting the Referees
 
-If you have access to appropriate hardware, such as a projector or screen, you may utilize it to display the current status of the match to the referees. 
+If you have access to appropriate hardware, such as a projector or screen, you may utilize it to display the current status of the match to the referees.
 For additional information, please refer to the section [Referee Support](./Referee-Support.md).
 
 ### Supporting the audience

@@ -20,12 +20,22 @@ The fields are self-explanatory, so specific details are not necessary.
 
 ## Adding Clubs via CSV
 
+Since version 2.19.0, when adding a new club, there is a dedicated option for uploading CSV files.
+
+<img align="middle" src="./images/CSV-Clubs.png" width="396" alt="Creating a club"> 
+
+Upon selecting this option, the system will search for files with the '.csv' extension; therefore, please ensure that the file extension is correctly set.
+
 To add a substantial number of clubs or to import them from an external system, you may utilize CSV files for this purpose.
 CSV files are plain text files that store tabular data, where the fields (values) within a record are separated by commas,
 and each record occupies a separate line.
 
 The first line of the file specifies the fields to be inserted along with their order.
-For club insertion, the header should be: `Name; Country; City; Address; Phone; Email; Web;`.
+For club insertion, the header should be:
+```
+Name; Country; City; Address; Phone; Email; Web;
+``` 
+
 This line is mandatory and must be present on the document. 
 
 An example of a CSV file is as follows:
@@ -41,12 +51,6 @@ Três Grandes; Portugal; Oporto
 Trojans; Greece; Minos;
 Die Greifen; German; Berlin
 ```
-
-Since version 2.19.0, when adding a new club, there is a dedicated option for uploading CSV files.
-
-<img align="middle" src="./images/CSV-Clubs.png" width="396" alt="Creating a club"> 
-
-Upon selecting this option, the system will search for files with the '.csv' extension; therefore, please ensure that the file extension is correctly set.
 
 > **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
 > These spreadsheets can be shared with any club participating in your tournament.

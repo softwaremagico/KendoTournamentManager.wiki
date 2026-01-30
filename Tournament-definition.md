@@ -162,7 +162,7 @@ However, this adjustment may result in more pools being formed with just one tea
 possibility of a match taking place and increasing the number of byes.
 
 To illustrate, let's consider a tournament with an initial setup of five pools.
-Below is an example showcasing how the tree structure appears when the aforementioned option is not selected.
+Below is an example showcasing how the tree structure appears when the aforementioned option is **not** selected.
 
 <p align="center">
 	<img src="./images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
@@ -178,7 +178,7 @@ compared to the alternative.
 	<img src="./images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
 </p>
 
-Now, in the revised setup, phase two comprises eight pools.
+Now, if the option is selected, phase two comprises eight pools.
 Among these, only pools four and five have two teams each and thus will participate in matches.
 The remaining teams in the other pools are byes and will progress automatically to phase 3.
 Despite this structure, there are two notable benefits:
@@ -409,7 +409,7 @@ At a tournament, there are four images that can be personalized:
    participants.
 4. Banner: A small space where you can showcase logos from sponsors. This image also appears on each accreditation.
 
-To customize these images, access the tournament settings and click on the `Images` button.
+To customize these images, access the tournament settings and click on the `Images` button that is inside the edition window from a tournament.
 Choose the specific option you wish to modify.
 
 <p align="center">
