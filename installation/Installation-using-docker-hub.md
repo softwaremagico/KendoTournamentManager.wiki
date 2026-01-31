@@ -205,4 +205,4 @@ Examples are available at [this repository](https://github.com/softwaremagico/Ke
 
 > **Note:** The previously provided examples assume that you possess a custom domain and that the server will be publicly accessible.
 > If this is not the case, please refer to the section
-> titled "[Using a custom domain.](./Installation-using-docker#using-a-custom-domain)"
+> titled "[Using localhost](./Installation-using-docker#using-localhost)"
