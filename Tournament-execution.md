@@ -52,7 +52,7 @@ For example, consider a tournament where the `match size` is three and the `team
 </p>
 
 In the image above, notice that the last two members of each team have a different background color and do not have scoring options. 
-These reserve members are initially hidden but become visible when you press the button to change the order of team members, 
+These substitutes are initially hidden but become visible when you press the button to change the order of team members, 
 allowing them to be swapped into active positions.
 
 # Scores
