@@ -48,7 +48,7 @@ By using the option to change the order of team members, you can also select a m
 For example, consider a tournament where the `match size` is three and the `team size` is five:
 
 <p align="center">
-	<img src="./images/Reserves.png" width="800" alt="Reserves"> 
+	<img src="./images/Reserves.gif" width="800" alt="Reserves"> 
 </p>
 
 In the image above, notice that the last two members of each team have a different background color and do not have scoring options. 
