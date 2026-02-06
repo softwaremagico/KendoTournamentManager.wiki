@@ -38,6 +38,23 @@ matches.
 	<img src="./images/SwappingMembers.gif" width="800" alt="Swapping Members"> 
 </p>
 
+#### Reserves
+
+When you choose a team size larger than the match size specified in the [tournament generation](./Tournament-definition#how-to-define-a-tournament), 
+some team members will not participate in the matches. 
+These members are referred to as reserves. 
+By using the option to change the order of team members, you can also select a member from the reserves.
+
+For example, consider a tournament where the `match size` is three and the `team size` is five:
+
+<p align="center">
+	<img src="./images/Reserves.png" width="800" alt="Reserves"> 
+</p>
+
+In the image above, notice that the last two members of each team have a different background color and do not have scoring options. 
+These reserve members are initially hidden but become visible when you press the button to change the order of team members, 
+allowing them to be swapped into active positions.
+
 # Scores
 
 Once all matches are set up and the tournament commences, it's essential to keep track of all scores.
@@ -164,10 +181,10 @@ duration and scoring times.
 
 # Correcting Groups in the Championship Tree
 
-**Restore Groups** This option recalculate teams position on pools. 
+**Restore Groups** This option recalculate teams position on pools.
 <img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/restore.png">
 
-In the event that scores have been incorrectly entered into the system, resulting in erroneous team assignments for the subsequent phase of the championship, 
+In the event that scores have been incorrectly entered into the system, resulting in erroneous team assignments for the subsequent phase of the championship,
 it is possible to rectify the tree by following these steps:
 
 - Correct any inaccuracies in the scores.

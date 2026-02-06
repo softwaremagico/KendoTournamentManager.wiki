@@ -83,7 +83,7 @@ The ranking displays teams from top to bottom with the winning team at the top a
 bottom.
 In cases of a tie between two teams, a lexicographic order is applied.
 
-To create teams' rankings, navigate to a tournament's fight view and click on the cup icon button.
+To create teams' rankings, navigate to a tournament's match view and click on the cup icon button.
 
 <p align="center">
 	<img src="./images/TeamRanking.gif" width="800" alt="Team Ranking"> 
@@ -96,7 +96,7 @@ tournament can be displayed.
 Once again, competitors with more wins will be positioned higher on the list while those with fewer wins will be placed
 lower.
 
-To generate competitors' rankings, access a tournament's fight view and select the button marked with an `Oscar` icon.
+To generate competitors' rankings, access a tournament's match view and select the button marked with an `Oscar` icon.
 
 <p align="center">
 	<img src="./images/CompetitorsRanking.gif" width="800" alt="Competitors Ranking"> 

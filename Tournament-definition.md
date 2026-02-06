@@ -12,6 +12,25 @@ Once there, proceed by clicking on the `+` icon to initiate the addition of a ne
 	<img src="./images/LeagueGeneration.gif" width="800" alt="League Generation"> 
 </p>
 
+The options include:
+
+**Tournament Name:** Specify a name to identify this tournament.
+
+**Tournament Type:** Determine the format in which the tournament will be conducted. Refer to the [next section](./Tournament-definition#types-of-tournament) for more details.
+
+**Number of Shiaijos:** If multiple shiaijos are available, indicate the total number here.
+
+**Match Size:** Specifies the total number of participants per team competing in each match.
+
+**Team Size:** Defines the maximum number of members allowed on a team.
+
+**Score Rules:** Describes how the winner will be determined.
+
+**Duels Duration:** Sets the maximum time allowed for a fight if no winner is decided within that period.
+
+Please note, if the team size exceeds the match size, additional team members will serve as [reserves](./Tournament-execution#reserves) and will not participate in fights unless their order is changed to allow them to compete.
+
+
 ## Types of tournament
 
 A diverse array of tournament types is available for selection based on specific requirements.

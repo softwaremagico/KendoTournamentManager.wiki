@@ -129,7 +129,7 @@ Generally, achieving higher grades requires more significant challenges.
 
 ## Competitor's fights
 
-To access a specific competitor's fight history, navigate to the 'Competitor's Statistics' section and click on
+To access a specific competitor's match history, navigate to the 'Competitor's Statistics' section and click on
 the `matches` icon.
 Here you can review all your fights along with scores and duration.
 This feature proves beneficial if you wish to concentrate solely on your performance without having to sift through each
