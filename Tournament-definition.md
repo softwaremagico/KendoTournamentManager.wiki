@@ -28,7 +28,7 @@ The options include:
 
 **Duels Duration:** Sets the maximum time allowed for a fight if no winner is decided within that period.
 
-Please note, if the team size exceeds the match size, additional team members will serve as [reserves](./Tournament-execution#reserves) and will not participate in fights unless their order is changed to allow them to compete.
+Please note, if the team size exceeds the match size, additional team members will serve as [substitutes](./Tournament-execution#substitutes) and will not participate in fights unless their order is changed to allow them to compete.
 
 
 ## Types of tournament
@@ -505,6 +505,19 @@ that creates completely random teams.
 
 Once a competitor is assigned to a team, their role cannot be changed.
 Similarly, once a team is assigned to a match, it cannot be altered.
+
+### Substitutes
+
+When the size of your team exceeds the match size defined in the [tournament generation](./Tournament-definition#how-to-define-a-tournament), 
+some team members will not take part in the matches. 
+These non-participating members are indicated by a different color on the team selector for easy identification. 
+For example, consider a tournament where the `match size` is three and the `team size` is five:
+
+<p align="center">
+	<img src="./images/Substitutes.png" width="600" alt="Substitutes"> 
+</p>
+
+Note that these members will only compete if you later modify the [member's order](./Tournament-execution#change-team-members-order).
 
 ### Download Team List
 
