@@ -16,7 +16,8 @@ The options include:
 
 **Tournament Name:** Specify a name to identify this tournament.
 
-**Tournament Type:** Determine the format in which the tournament will be conducted. Refer to the [next section](./Tournament-definition#types-of-tournament) for more details.
+**Tournament Type:** Determine the format in which the tournament will be conducted. Refer to the [next section](./Tournament-definition#types-of-tournament)
+for more details.
 
 **Number of Shiaijos:** If multiple shiaijos are available, indicate the total number here.
 
@@ -28,8 +29,8 @@ The options include:
 
 **Duels Duration:** Sets the maximum time allowed for a fight if no winner is decided within that period.
 
-Please note, if the team size exceeds the match size, additional team members will serve as [substitutes](./Tournament-execution#substitutes) and will not participate in fights unless their order is changed to allow them to compete.
-
+Please note, if the team size exceeds the match size, additional team members will serve as [substitutes](./Tournament-execution#substitutes) and will not
+participate in fights unless their order is changed to allow them to compete.
 
 ## Types of tournament
 
@@ -46,14 +47,13 @@ The pinnacle of this structure culminates in the final match to determine the ch
 During the initial phase of the championship, when there are only two teams in each pool,
 matches are generated using a *tentori shiai* mode.
 However, if a pool contains more than two teams, *saotori shiai* is used to generate the matches if
-the [default configuration](./Tournament-definition#championship-options)
-is not changed.
+the [default configuration](./Tournament-definition#championship-options) is not changed.
 
 To illustrate visually:
 ![Tournament Tree](./Diagrams/TournamentBrackets.svg)
 
 The groups depicted on the left side hosting three teams each represent a league format.
-Further details regarding how these groups are determined will be provided subsequently.
+Further details regarding how these groups are determined will be [provided subsequently](./Tournament-definition#championship-options).
 
 ### League (Saotori shiai)
 
@@ -137,7 +137,7 @@ with the top performer designated as the "king," followed by others in descendin
 
 No specific regulations are imposed here, allowing for flexibility in match arrangements according to preferences.
 
-## Tournament options
+# Tournament options
 
 Various options are available to further tailor the tournament based on the chosen format.
 
@@ -148,7 +148,7 @@ Various options are available to further tailor the tournament based on the chos
 These options become accessible after saving the tournament initially.
 Therefore, one must create and subsequently edit the tournament to apply these changes.
 
-### Championship options
+## Championship options
 
 One such option is to `Generate the maximum number of matches`.
 When selected, it will produce a comprehensive league where every team competes against each other.
@@ -217,15 +217,59 @@ pools have already been created will result in those pools being deleted.
 > If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
 > that the total number of pools in the first phase is a power of two.
 
-> **Warning:** The system is tested until 16 pools. Avoid to use a number of pools **higher than 16**.
+> **Warning:** The system is tested until 16 pools. Avoid using a number of pools **higher than 16**.
 
-#### Changing the number of winners that passes the first level
+### Changing the number of winners that passes the first level
 
 In certain championships, it is preferable to advance two winners from the first pool.
 This option can be selected when creating
 the [matches from the tournament](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level).
 
-### League options
+### Customizing the bracket lines
+
+If you prefer not to use the default groups, version `3.2.0` offers an option to customize your preferred groups and bracket lines (arrows) distribution.
+To do this, you need to provide a CSV file containing your desired configuration.
+For example:
+
+```
+#source; winner; destination;
+0;0;0;
+0;1;0;
+1;0;0;
+1;1;1;
+2;0;1;
+2;1;1;
+```
+
+The first column should indicate the source pool of the bracket line,
+the second column specifies the winner order (either 1st or 2nd participant in the ranking), and the third column defines the destination pool.
+Note that bracket lines can only be defined at the first level; those for subsequent levels will be calculated automatically.
+
+>**Tip:** The number of total pools will be determined based on your input. In the previous example, three pools will be available on the first phase and two
+pools will be available on the second phase.
+
+Using this setup, the next championship will be structured accordingly:
+
+<p align="center">
+	<img src="./images/Custom%20Group%20Links%20Empty.png" width="800" alt="Tournament pictures"> 
+</p>
+
+When matches are generated and completed, the system will update the pools based on results, concluding the championship as usual.
+
+<p align="center">
+	<img src="./images/Custom%20Group%20Links%20Resolved.png" width="800" alt="Tournament pictures"> 
+</p>
+
+In this example, only one match per pool occurs in the first phase, due to the limited number of teams assigned to each pool.
+However, according to the defined matchups, each pool will have three matches in the second phase because three teams are present.
+
+<p align="center">
+	<img src="./images/Custom%20Group%20Links%20Fights.png" width="800" alt="Tournament pictures"> 
+</p>
+
+This simple example demonstrates how flexible this feature is. We encourage you to experiment with it and create any combination that meets your requirements.
+
+## League options
 
 The initial team to be selected for the match will be the first one out.
 In a league consisting of three teams, if this option is not chosen, the matches will proceed in the following sequence:
@@ -233,25 +277,25 @@ team1 vs. team2, team3 vs. team2, and team3 vs. team1, with team2 remaining afte
 Opting for this selection will result in team1 remaining on the shiaijo, leading to matches as follows: team1 vs. team2,
 team1 vs. team3, and then finally, team2 vs. team3.
 
-### Kachinuki options
+## Kachinuki options
 
 In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
 resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
 shiaijo or if the last team takes their place.
 
-### Senbatsu options
+## Senbatsu options
 
 The sole customizable feature available in this tournament is the "Challenge distance."
 This refers to the maximum distance from which a challenger can select an opponent.
 In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking
 ladder.
 
-### Dethrone the King Tournament options
+## Dethrone the King Tournament options
 
 When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
 However, unlike the Kachinuki option, there must always be a declared winner.
 
-### Loop options
+## Loop options
 
 To expedite the tournament proceedings and prevent duplicated matches between teams that have already competed against
 each other, there is an option available where competitors engage in consecutive fights without breaks based on their
@@ -262,11 +306,11 @@ Subsequently, the second competitor would engage in six fights sequentially (hav
 competitor), while the third competitor would partake in five
 successive matches (having contested against both the first and second competitors), and so forth.
 
-### Custom options
+## Custom options
 
 Please note that no alternative options are provided for this particular tournament format.
 
-## Scoring Rules
+# Scoring Rules
 
 Various methods exist for determining how to classify teams within your tournament structure.
 Based on my experience, these methods may slightly differ across different clubs; therefore, I suggest choosing what
@@ -458,7 +502,7 @@ Roles such as Referee, Press, Volunteer, and Organizer are solely used when crea
 [accreditations](./Support-Sheets#Accreditations);
 they do not impact the actual tournament within the application.
 
-### Fights and Time estimation
+## Fights and Time estimation
 
 Upon assigning roles, an approximate time estimation for the league will appear at the top.
 This estimation considers factors like the number of competitors, team size for the tournament, and average duration of
@@ -471,7 +515,7 @@ past fights.
 In this case study where no previous tournaments exist, the estimation shows 0 seconds. However, after multiple
 tournaments have been completed, more accurate estimations will be provided.
 
-### Download Role List
+## Download Role List
 
 You can download all assigned roles in a PDF format suitable for printing purposes.
 
@@ -506,11 +550,11 @@ that creates completely random teams.
 Once a competitor is assigned to a team, their role cannot be changed.
 Similarly, once a team is assigned to a match, it cannot be altered.
 
-### Substitutes
+## Substitutes
 
-When the size of your team exceeds the match size defined in the [tournament generation](./Tournament-definition#how-to-define-a-tournament), 
-some team members will not take part in the matches. 
-These non-participating members are indicated by a different color on the team selector for easy identification. 
+When the size of your team exceeds the match size defined in the [tournament generation](./Tournament-definition#how-to-define-a-tournament),
+some team members will not take part in the matches.
+These non-participating members are indicated by a different color on the team selector for easy identification.
 For example, consider a tournament where the `match size` is three and the `team size` is five:
 
 <p align="center">
@@ -519,7 +563,7 @@ For example, consider a tournament where the `match size` is three and the `team
 
 Note that these members will only compete if you later modify the [member's order](./Tournament-execution#change-team-members-order).
 
-### Download Team List
+## Download Team List
 
 You have the option to download all defined teams as a
 printable [PDF document](./Support-PDF-Files#team-list) for

@@ -31,6 +31,7 @@
 * [Tournament definition](./Tournament-definition)
    * [Tournament generation](./Tournament-definition#how-to-define-a-tournament)
      * [Types of tournaments](./Tournament-definition#types-of-tournament)
+     * [Customization](Tournament-definition#tournament-options)
      * [Rules](./Tournament-definition#Scoring-Rules)
    * [Assigning roles to people](./Tournament-definition#assigning-roles)
    * [Team creation](./Tournament-definition#team-creation)
