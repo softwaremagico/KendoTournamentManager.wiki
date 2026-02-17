@@ -35,6 +35,7 @@
      * [Rules](./Tournament-definition#Scoring-Rules)
    * [Assigning roles to people](./Tournament-definition#assigning-roles)
    * [Team creation](./Tournament-definition#team-creation)
+     * [Substitutes](./Tournament-definition#substitutes)
 
 * [Matches generation](./Matches-generation)
    * [Championship](./Matches-generation#championship)
