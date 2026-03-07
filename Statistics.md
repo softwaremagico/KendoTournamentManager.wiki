@@ -103,10 +103,12 @@ Generally, achieving higher grades requires more significant challenges.
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/dethrone_the_king.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/entrenched.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/first_blood.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/flexible_as_bamboo.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/i_love_the_flags.svg" width="60" alt="Achievement"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/flexible_as_bamboo.svg" width="60" alt="Achievement">
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/head_shot.svg" width="60" alt="Achievement">
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/i_love_the_flags.svg" width="60" alt="Achievement">
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/juggernaut.svg" width="60" alt="Achievement">
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/lethal_weapon.svg" width="60" alt="Achievement"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/long_path.svg" width="60" alt="Achievement">
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/looks_good_from_far_away_but.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/love_sharing.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/master_the_loop.svg" width="60" alt="Achievement">
@@ -123,7 +125,8 @@ Generally, achieving higher grades requires more significant challenges.
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_winner_team.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/tis_but_a_scratch.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/v_for_vendetta.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/woodcutter.svg" width="60" alt="Achievement"> 
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/woodcutter.svg" width="60" alt="Achievement">
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/you_are_under_arrest.svg" width="60" alt="Achievement">
 
 > **Tip:** you can disable the achievements during the installation of the software.
 
