@@ -579,6 +579,9 @@ The first line of the file must specify the fields to be inserted along with the
 For team insertion, the header should be: `#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9`.
 This header line is mandatory and must be included in the document.
 
+> **Note:** Teams that are not properly formed will be disregarded. 
+> A team may have fewer members than the maximum allowed by the tournament, but it cannot exceed the maximum number of members.
+
 An example of a CSV file is provided below:
 
 ```

@@ -32,11 +32,14 @@ and each record occupies a separate line.
 
 The first line of the file specifies the fields to be inserted along with their order.
 For club insertion, the header should be:
+
 ```
 Name; Country; City; Address; Phone; Email; Web;
 ``` 
 
-This line is mandatory and must be present on the document. 
+This line is mandatory and must be present on the document.
+
+> **Note:** Clubs are verified based on their name and city. If a club with the same name and city already exists in the database, it will not be added again.
 
 An example of a CSV file is as follows:
 

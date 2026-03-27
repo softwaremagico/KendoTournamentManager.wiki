@@ -83,6 +83,8 @@ The first line of the file must specify the fields to be inserted along with the
 For participant insertion, the header should read:  `Name;Lastname;idCard;Club;ClubCity`.
 This header line is mandatory and must be included in the document.
 
+> **Note:** Participants are identified by their ID. If a participant with an existing ID is found in the database, they will be excluded from addition.
+
 An example of a CSV file is provided below:
 
 ```
