@@ -16,7 +16,8 @@ The options include:
 
 **Tournament Name:** Specify a name to identify this tournament.
 
-**Tournament Type:** Determine the format in which the tournament will be conducted. Refer to the [next section](./Tournament-definition#types-of-tournament)
+**Tournament Type:** Determine the format in which the tournament will be conducted. Refer to
+the [next section](./Tournament-definition#types-of-tournament)
 for more details.
 
 **Number of Shiaijos:** If multiple shiaijos are available, indicate the total number here.
@@ -29,7 +30,8 @@ for more details.
 
 **Duels Duration:** Sets the maximum time allowed for a fight if no winner is decided within that period.
 
-Please note, if the team size exceeds the match size, additional team members will serve as [substitutes](./Tournament-execution#substitutes) and will not
+Please note, if the team size exceeds the match size, additional team members will serve
+as [substitutes](./Tournament-execution#substitutes) and will not
 participate in fights unless their order is changed to allow them to compete.
 
 ## Types of tournament
@@ -53,7 +55,8 @@ To illustrate visually:
 ![Tournament Tree](./Diagrams/TournamentBrackets.svg)
 
 The groups depicted on the left side hosting three teams each represent a league format.
-Further details regarding how these groups are determined will be [provided subsequently](./Tournament-definition#championship-options).
+Further details regarding how these groups are determined will
+be [provided subsequently](./Tournament-definition#championship-options).
 
 ### League (Saotori shiai)
 
@@ -227,7 +230,8 @@ the [matches from the tournament](./Matches-generation#changing-the-number-of-wi
 
 ### Customizing the bracket lines
 
-If you prefer not to use the default groups, version `3.2.0` offers an option to customize your preferred groups and bracket lines (arrows) distribution.
+If you prefer not to use the default groups, version `3.2.0` offers an option to customize your preferred groups and
+bracket lines (arrows) distribution.
 To do this, you need to provide a CSV file containing your desired configuration.
 For example:
 
@@ -242,11 +246,14 @@ For example:
 ```
 
 The first column should indicate the source pool of the bracket line,
-the second column specifies the winner order (either 1st or 2nd participant in the ranking), and the third column defines the destination pool.
-Note that bracket lines can only be defined at the first level; those for subsequent levels will be calculated automatically.
+the second column specifies the winner order (either 1st or 2nd participant in the ranking), and the third column
+defines the destination pool.
+Note that bracket lines can only be defined at the first level; those for subsequent levels will be calculated
+automatically.
 
->**Tip:** The number of total pools will be determined based on your input. In the previous example, three pools will be available on the first phase and two
-pools will be available on the second phase.
+> **Tip:** The number of total pools will be determined based on your input. In the previous example, three pools will
+> be available on the first phase and two
+> pools will be available on the second phase.
 
 Using this setup, the next championship will be structured accordingly:
 
@@ -254,20 +261,24 @@ Using this setup, the next championship will be structured accordingly:
 	<img src="./images/Custom%20Group%20Links%20Empty.png" width="800" alt="Tournament pictures"> 
 </p>
 
-When matches are generated and completed, the system will update the pools based on results, concluding the championship as usual.
+When matches are generated and completed, the system will update the pools based on results, concluding the championship
+as usual.
 
 <p align="center">
 	<img src="./images/Custom%20Group%20Links%20Resolved.png" width="800" alt="Tournament pictures"> 
 </p>
 
-In this example, only one match per pool occurs in the first phase, due to the limited number of teams assigned to each pool.
-However, according to the defined matchups, each pool will have three matches in the second phase because three teams are present.
+In this example, only one match per pool occurs in the first phase, due to the limited number of teams assigned to each
+pool.
+However, according to the defined matchups, each pool will have three matches in the second phase because three teams
+are present.
 
 <p align="center">
 	<img src="./images/Custom%20Group%20Links%20Fights.png" width="800" alt="Tournament pictures"> 
 </p>
 
-This simple example demonstrates how flexible this feature is. We encourage you to experiment with it and create any combination that meets your requirements.
+This simple example demonstrates how flexible this feature is. We encourage you to experiment with it and create any
+combination that meets your requirements.
 
 ## League options
 
@@ -349,7 +360,8 @@ best suits your specific circumstances.
 
 Selecting the appropriate scoring rules is essential for the successful management of your tournament,
 as different scoring systems can significantly influence its outcome.
-To illustrate how the score can affect your tournament, let us examine the final team standings under various scoring systems for the same tournament.
+To illustrate how the score can affect your tournament, let us examine the final team standings under various scoring
+systems for the same tournament.
 Please refer to the following example:
 
 Imagine a pool from a tournament with four teams. And the final values are:
@@ -428,7 +440,8 @@ There is a tie between Team1 and Team3 for the 3rd place. If needed, it must be 
 | Team1 - Team3  | 1           | 1            | 2          | 7    |
 | Team2          | 1           | 0            | 3          | 5    |
 
-There is a tie between Team1 and Team3. If needed, it must be resolved. Compared with the *Classic* classification, now they have a tie for the 2nd place.
+There is a tie between Team1 and Team3. If needed, it must be resolved. Compared with the *Classic* classification, now
+they have a tie for the 2nd place.
 
 **Victory over tie**
 
@@ -441,7 +454,8 @@ There is a tie between Team1 and Team3. If needed, it must be resolved. Compared
 
 **Custom**
 
-If we set a score of 1 point by won match, and one point by draw fight (These values do not make so much sense in a real tournament,
+If we set a score of 1 point by won match, and one point by draw fight (These values do not make so much sense in a real
+tournament,
 and are only set for the purpose of this example).
 
 | Classification | Score by Matches | Score by Fights | Hits |
@@ -454,8 +468,10 @@ There is a tie between Team3 and Team4 for the 2nd place.
 
 #### Conclusion
 
-As demonstrated in the previous example, selecting different scoring systems can significantly influence the results of your tournament.
-It is essential to select the system that best aligns with your tournament's requirements and to ensure that all participants are fully informed of the scoring
+As demonstrated in the previous example, selecting different scoring systems can significantly influence the results of
+your tournament.
+It is essential to select the system that best aligns with your tournament's requirements and to ensure that all
+participants are fully informed of the scoring
 rules prior to commencement.
 
 ## Tournament pictures
@@ -472,7 +488,8 @@ At a tournament, there are four images that can be personalized:
    participants.
 4. Banner: A small space where you can showcase logos from sponsors. This image also appears on each accreditation.
 
-To customize these images, access the tournament settings and click on the `Images` button that is inside the edition window from a tournament.
+To customize these images, access the tournament settings and click on the `Images` button that is inside the edition
+window from a tournament.
 Choose the specific option you wish to modify.
 
 <p align="center">
@@ -552,7 +569,8 @@ Similarly, once a team is assigned to a match, it cannot be altered.
 
 ## Substitutes
 
-When the size of your team exceeds the match size defined in the [tournament generation](./Tournament-definition#how-to-define-a-tournament),
+When the size of your team exceeds the match size defined in
+the [tournament generation](./Tournament-definition#how-to-define-a-tournament),
 some team members will not take part in the matches.
 These non-participating members are indicated by a different color on the team selector for easy identification.
 For example, consider a tournament where the `match size` is three and the `team size` is five:
@@ -561,7 +579,8 @@ For example, consider a tournament where the `match size` is three and the `team
 	<img src="./images/Substitutes.png" width="600" alt="Substitutes"> 
 </p>
 
-Note that these members will only compete if you later modify the [member's order](./Tournament-execution#change-team-members-order).
+Note that these members will only compete if you later modify
+the [member's order](./Tournament-execution#change-team-members-order).
 
 ## Download Team List
 
@@ -571,16 +590,20 @@ your convenience.
 
 ## Adding Teams via CSV
 
-To efficiently add a large number of teams or to import them from an external system, you may utilize CSV files for this purpose.
-CSV files are plain text documents that store tabular data, where the fields (values) within each record are separated by commas,
+To efficiently add a large number of teams or to import them from an external system, you may utilize CSV files for this
+purpose.
+CSV files are plain text documents that store tabular data, where the fields (values) within each record are separated
+by commas,
 and each record is placed on a separate line.
 
 The first line of the file must specify the fields to be inserted along with their order.
-For team insertion, the header should be: `#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9`.
+For team insertion, the header should be:
+`#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9`.
 This header line is mandatory and must be included in the document.
 
-> **Note:** Teams that are not properly formed will be disregarded. 
-> A team may have fewer members than the maximum allowed by the tournament, but it cannot exceed the maximum number of members.
+> **Note:** Teams that are not properly formed will be disregarded.
+> A team may have fewer members than the maximum allowed by the tournament, but it cannot exceed the maximum number of
+> members.
 
 An example of a CSV file is provided below:
 
@@ -589,6 +612,15 @@ An example of a CSV file is provided below:
 team1;CsvTournament;00000001;00000002;00000003;
 team2;CsvTournament;00000011;00000012;00000013;
 team3;CsvTournament;00000021;00000022;00000023;
+```
+
+And, if on the UX the tournament is already selected, you can use directly:
+
+```
+#name;member1;member2;member3;member4;member5;member6;member7;member8;member9
+team1;00000001;00000002;00000003;
+team2;00000011;00000012;00000013;
+team3;00000021;00000022;00000023;
 ```
 
 In this example, participant IDs are used to determine the member order.
@@ -602,7 +634,8 @@ Since version 2.19.0, there is a dedicated option available for uploading CSV fi
 Upon selecting this option, the system will search for files with the '.csv' extension.
 Therefore, please ensure that your file has the correct extension before proceeding.
 
-> **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
+> **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate
+> identity.
 > These spreadsheets can be shared with any club participating in your tournament.
 
 
