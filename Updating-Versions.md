@@ -1,3 +1,22 @@
+# Updating Versions
+
+## Overview
+
+The backend uses Hibernate with `ddl-auto=update`, which automatically applies non-destructive schema changes (new
+columns, new tables) on startup. **You do not need to run manual migration scripts for most upgrades.**
+
+Manual intervention is only required when a release introduces **breaking changes** to the database structure — such as
+column type changes, renamed columns, or constraint modifications. Those cases are documented below.
+
+> **Tip:** Always back up your database before updating to a new version.
+
+> **Tip:** For Docker deployments, updating is as simple as pulling the new image and restarting the stack:
+> ```bash
+> docker-compose pull && docker-compose up -d
+> ```
+
+---
+
 # From 2.14.1 to 2.14.2
 
 Guidance for upgrading from version 2.14.1 to 2.14.2:

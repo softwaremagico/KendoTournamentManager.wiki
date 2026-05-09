@@ -9,9 +9,9 @@
 
 # [Updating version](./Updating-Versions)
 
-* [From 2.14.1 to 2.14.2](./Updating-Versions#2.14.2)
+* [From 2.14.1 to 2.14.2](./Updating-Versions#from-2141-to-2142)
 * [From 2.14.X to 2.15.0](./Updating-Versions#from-214x-to-2150)
-* [From 2.15.0 to 2.16.0](./Updating-Versions#from-version-215x-to-2160)
+* [From 2.15.X to 2.16.0](./Updating-Versions#from-version-215x-to-2160)
 * [From 2.16.0 to 2.17.0](./Updating-Versions#from-version-2160-to-2170)
 
 # [Quick guide](./Quick-Guide)
@@ -21,6 +21,7 @@
 
 # [Extensive guide](./First-access)
 * [First access](./First-access)
+* [User management](./First-access#user-management)
 
 * [Controls](./Controls)
 
@@ -52,7 +53,7 @@
    * [Correcting Groups](./Tournament-execution#correcting-groups-in-the-championship-tree)
 
 * [Multiples Shiaijos](./Multiples-Shiaijos)
-   * [Selecting a Shiaijo](./Multiples-Shiaijos#shiaijo-selection)   
+   * [Selecting a Shiaijo](./Multiples-Shiaijos#shiaijo-selection)
 
 * [Statistics](./Statistics)
    * [Participants ranking](./Statistics#Participant-ranking)
@@ -76,6 +77,8 @@
 * [Guest Access](./Extra-Features#Guest-Access)
 * [Competitor Access](./Extra-Features#Competitor-Access)
 * [Referee Support](./Referee-Support)
+
+# [FAQs](./FAQs)
 
 # [Full Examples](./Full-Examples)
 * [League](./Full-Examples#League)

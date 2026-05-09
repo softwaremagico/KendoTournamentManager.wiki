@@ -1,9 +1,132 @@
-# Questions related to errors
+# Frequently Asked Questions
 
-### After reinstalling the docker containers, I get this error when accessing to the tool:
+## Installation and setup
+
+### After reinstalling the Docker containers I get this error when accessing the tool:
 
 ```
 Error connecting to the backend service. gets all failed: can't access property "code", Ie.error is null
 ```
 
-If you encounter this error, please access your browser's local storage and delete the `jwt` key. This action will prompt the system to require you to log in again.
+Open your browser's developer tools, navigate to **Application → Local Storage**, and delete the `jwt` key.
+This forces the system to require you to log in again with a fresh token.
+
+### What are the default login credentials?
+
+If you deployed with `database_populate_default_data=always` (the default), the initial administrator account is:
+
+- **Email:** `admin@test.com`
+- **Password:** `asd123`
+
+**Change these credentials immediately** after your first login.
+
+### I forgot the admin password. How do I reset it?
+
+Passwords are stored in BCrypt format in the `authenticated_users` table of the database.
+Generate a new BCrypt hash using an online tool such as [bcrypt-generator.com](https://bcrypt-generator.com/) and
+update the `password` column directly in the database.
+
+### Can I run the application without Docker?
+
+Yes. You can run the backend as a standalone JAR (`java -jar kendo-tournament-backend.jar`) and serve the frontend
+from any static web server (Apache, Nginx, etc.). See the
+[installation from release binaries](./Installation-using-the-release-binaries) page for details.
+
+### Which database engines are supported?
+
+The default setup uses **PostgreSQL 14**. **MySQL 8** is also fully supported and its JDBC driver is bundled in the
+Docker images. Other Hibernate-compatible engines (Oracle, H2, HSQLDB) can be used by adding the appropriate JDBC
+driver JAR to the backend.
+
+---
+
+## Tournament management
+
+### Can I have multiple tournaments running at the same time?
+
+Yes. The system supports as many tournaments as you need. Each tournament is independent, and you can switch between
+them freely from the tournament list view.
+
+### Can I edit or correct a score after it has been submitted?
+
+Yes. Scores can be modified at any time before the tournament is locked. Simply navigate to the fight view, click
+on the score you want to change, and select the correct value.
+
+### What happens when two teams are tied?
+
+The system detects ties automatically after all scheduled matches in a group are completed and offers the option to
+create a **daihyōsen** (golden point) tie-breaking match. Multiple rounds of tie-breaking matches are supported if
+more than two teams are tied.
+
+### Can I use the same participant in multiple tournaments?
+
+Yes. Participants are registered once in the system and can be assigned to any number of tournaments with different
+roles (competitor, referee, volunteer, etc.).
+
+### How do I import a large number of clubs or participants?
+
+Use the **CSV import** feature available in the Clubs and Participants list views (since version 2.19.0).
+See [Adding clubs](./Adding-clubs#adding-clubs-via-csv) and
+[Adding participants](./Adding-participants#adding-participants-via-csv) for the file format.
+
+---
+
+## Features
+
+### Can spectators follow the scores without an account?
+
+Yes, if the **guest user** feature is enabled (`enable.guest.user=true`). Generate a QR code for the tournament and
+display it on a screen or print it. Spectators scan the QR code and get read-only access to the live scores for that
+tournament. See [Extra features — Guest Access](./Extra-features#Guest-Access) for details.
+
+### Can I use multiple screens/tablets for different shiaijos?
+
+Yes. Connect multiple devices to the same application instance and use the **Shiaijo Selection** filter to assign each
+device to a specific shiaijo. Scores are synchronised in real time via WebSockets.
+See [Multiple Shiaijos](./Multiples-Shiaijos) for details.
+
+### Can I display the scores on a projector?
+
+Yes. Open the score view in a browser, filter for the desired shiaijo, and activate **Projector mode** (the dedicated
+button hides all controls). Press F11 to enter full-screen mode and hide the browser navigation bar.
+See [Referee Support](./Referee-Support) for details.
+
+### How do I disable the achievements system?
+
+Set the `achievements_enabled` variable to `false` in the `.env` file (Docker deployment) or set
+`achievements.enabled=false` in `application.properties` (standalone deployment). When disabled, no achievement
+calculations run and the achievement wall is hidden in the frontend.
+
+### Is there an API I can use to integrate with other systems?
+
+Yes. The backend exposes a fully documented REST API (OpenAPI 3). Access the interactive Swagger UI at:
+
+```
+https://<your-domain>/kendo-tournament-backend/swagger-ui/index.html
+```
+
+All endpoints are secured with JWT Bearer authentication.
+
+---
+
+## Troubleshooting
+
+### The backend container keeps restarting
+
+Check the logs with `docker-compose logs kendo-tournament-backend`. Common causes:
+
+- Incorrect database credentials in `.env`.
+- The database container was not yet ready when the backend started — usually resolves itself after a few retries.
+- Insufficient memory on the host machine.
+
+### My Let's Encrypt certificate is not being issued
+
+- Ensure your domain's DNS A record points to the server's public IP address.
+- Ensure that ports **80** and **443** are open and not blocked by a firewall.
+- Check Traefik logs: `docker-compose logs kendo-tournament-rproxy`.
+- Note that Let's Encrypt enforces rate limits — if you have hit them, wait before retrying.
+
+### The frontend shows "502 Bad Gateway"
+
+The backend service is likely not yet healthy. Wait a few seconds and refresh the page.
+If the issue persists, check backend logs: `docker-compose logs kendo-tournament-backend`.

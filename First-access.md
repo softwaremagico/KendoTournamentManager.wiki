@@ -22,3 +22,26 @@ For example:
 
 Please ensure to be cautious of any typos during this step, as it is a one-time process.
 Remember that you will only set the password once without any confirmation.
+
+## User management
+
+As an administrator, you can create additional users and assign them roles from the **Registry → Users** section.
+This is useful if multiple people need to manage tournaments or if you want to create a restricted operator account that
+can only observe scores.
+
+### Changing your password
+
+Any logged-in user can change their own password by navigating to their profile (user icon in the top right corner)
+and selecting **Change Password**. Passwords must contain at least one uppercase letter, one lowercase letter, one
+digit, and be at least seven characters long.
+
+### Roles
+
+| Role | Description |
+|------|-------------|
+| `ADMIN` | Full access: manage users, clubs, participants, tournaments, scores, configuration, and locking |
+| `EDITOR` | Like ADMIN but cannot manage users, cannot edit locked tournaments, and cannot link QR codes to participants |
+| `VIEWER` | Read-only access to tournaments and scores; can use the timer, download PDFs, and view statistics |
+
+Guest users (QR code access) and participant users (QR code access) are handled separately and do not require
+a user account. See [Extra features](./Extra-features) for details.

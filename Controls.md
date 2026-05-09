@@ -34,10 +34,10 @@ You must perform an action to unlock it before you can update this item.
 
 # Tables
 
-### Shorting rows
+### Sorting rows
 
 To arrange the rows of a table, simply click on the header of the column.
-This action will organize the rows in either ascending order (on the first click),
+This action will organise the rows in either ascending order (on the first click),
 descending order (on the second click), or it will revert to the original unsorted state (after the third click).
 
 <p align="center">

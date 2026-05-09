@@ -5,7 +5,7 @@ To achieve this, multiple devices must be connected to the same instance of this
 
 ## Shiaijo Selection
 
-If you have a device that is assigned to one physiucal shiaijo, you can now filter
+If you have a device that is assigned to one physical shiaijo, you can now filter
 the matches based on the tool for this specific shiaijo.
 A new option will appear near the standard filter, indicating the currently selected shiaijo.
 By default, all shiaijos are included, but by clicking on them, you can switch between the available ones, filtering the

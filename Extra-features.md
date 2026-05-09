@@ -26,7 +26,7 @@ Please note that this QR code only provides credentials for viewing scores of th
 Any attempt to access other parts of the application will direct guests back to the login screen.
 
 > **Tip:** It is possible to revoke guest access by locking the tournament.
-> hen a tournament is locked, guest users are no longer able to access it.
+> When a tournament is locked, guest users are no longer able to access it.
 
 Please be aware that guest credentials are saved in the local storage of the guest's browser.
 If the guest is using incognito mode or a similar feature, these credentials will be lost upon closing the browser.

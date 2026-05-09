@@ -4,14 +4,35 @@ There are three methods available for installing this application, each catering
 
 1. [Installing from source code](./Installation-from-source-code)
 2. [Installing from release binaries](./Installation-using-the-release-binaries)
-3. [Installing using docker containers](./Installation-using-docker)
+3. [Installing using custom Docker images (built from source)](./Installation-using-docker)
+4. [Installing using the official Docker Hub images](./Installation-using-docker-hub)
 
-If you are familiar with Docker, opting for this method is the most straightforward.
-For those new to Docker but eager to learn, I recommend exploring the [official Docker page](https://www.docker.com/) as
-it can be a valuable learning experience that may benefit your installation process.
+## Choosing the right installation method
 
-To test the application's suitability for your requirements:
+| Method | Best for | Stability |
+|--------|----------|-----------|
+| Source code | Developers, contributors, testing the latest features | May be unstable — not recommended for live tournaments |
+| Release binaries | Users who prefer not to use Docker | Stable |
+| Custom Docker images | Users familiar with Docker who want to customise the images | Stable |
+| Official Docker Hub images | Fastest deployment, no build step required | Stable |
 
-- Installing from release binaries or using source code are suitable options.
-- Source code offers the latest features but may be less stable and is not ideal for production use (such as in a real
-  tournament setting).
+If you are familiar with Docker, opting for the **official Docker Hub images** method is the most straightforward.
+For those new to Docker but eager to learn, explore the [official Docker page](https://www.docker.com/) —
+it is a valuable skill that will simplify many deployment tasks.
+
+To quickly test whether the application suits your requirements:
+
+- **Release binaries** or **source code** are good options for a local trial.
+- The **official Docker Hub images** method is ideal for a quick production-like setup.
+- Source code offers the latest features but may be less stable and is not suitable for production use (e.g., in a real tournament setting).
+
+## Minimum system requirements
+
+| Component | Minimum |
+|-----------|---------|
+| CPU | 1 core (Raspberry Pi 3 or equivalent) |
+| RAM | 1 GB |
+| Disk | 2 GB (plus database growth) |
+| Java (standalone) | JRE 17 or higher |
+| Docker | 20.10 or higher |
+| Database | MySQL 8 or PostgreSQL 14 |
