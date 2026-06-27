@@ -41,6 +41,7 @@
 * [Matches generation](./Matches-generation)
    * [Championship](./Matches-generation#championship)
    * [League](./Matches-generation#league)
+   * [Swiss System](./Matches-generation#swiss-system)
    * [Kachinuki](./Matches-generation#kachinuki)
    * [Senbatsu](./Matches-generation#senbatsu)
    * [Dethrone the King](./Matches-generation#dethrone-the-king-tournament)

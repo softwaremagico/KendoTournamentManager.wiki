@@ -165,6 +165,26 @@ For instance, if the ranking button organizes the teams from those with higher s
 using this button will rearrange them to display from the team with lower abilities to the one with higher abilities.
 This button will only be effective if teams have already been selected.
 
+# Swiss System
+
+Swiss generation follows a round-based flow:
+
+1. Create the first round pairings from the currently registered teams.
+2. Complete all matches in that round.
+3. Generate the next round, where teams are paired by accumulated match points.
+4. Repeat until the configured number of rounds is reached.
+
+In each round, teams with similar scores are paired first.
+If the number of teams is odd, one team receives a bye.
+Byes are assigned to avoid repeating the same recipient when possible.
+
+By default, repeated pairings are prevented.
+If this rule is enabled and no valid full pairing can be produced, the system automatically allows repeated pairings
+for that round to ensure progress.
+
+The final ranking is based on Swiss points (win = 3, draw = 1), and ties are resolved using the selected tie-break
+rule from tournament options.
+
 # Kachinuki
 
 In kachinuki mode, you have the flexibility to choose the sequence in which teams will compete.
