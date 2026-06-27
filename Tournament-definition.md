@@ -49,14 +49,16 @@ The pinnacle of this structure culminates in the final match to determine the ch
 During the initial phase of the championship, when there are only two teams in each pool,
 matches are generated using a *tentori shiai* mode.
 However, if a pool contains more than two teams, *saotori shiai* is used to generate the matches if
-the [default configuration](./Tournament-definition#championship-options) is not changed.
+the [default configuration](./Tournament-Championship#options) is not changed.
 
 To illustrate visually:
 ![Tournament Tree](./Diagrams/TournamentBrackets.svg)
 
 The groups depicted on the left side hosting three teams each represent a league format.
 Further details regarding how these groups are determined will
-be [provided subsequently](./Tournament-definition#championship-options).
+be [provided subsequently](./Tournament-Championship#options).
+
+See [Championship details and options](./Tournament-Championship).
 
 ### League (Saotori shiai)
 
@@ -69,6 +71,8 @@ If each team comprises three participants, this equates to 30 matches.
 Assuming an average duration of 2 minutes per match implies approximately 1 hour for completion, accounting for
 additional time for protocols and preparations.
 Scaling up to six teams would extend this duration accordingly to 1 hour and a half.
+
+See [League details and options](./Tournament-League).
 
 ### Swiss System
 
@@ -90,11 +94,15 @@ By default, the number of rounds is calculated automatically from the number of 
 (using the smallest number of rounds that can cover all participants),
 but this can be overridden from the tournament options.
 
+See [Swiss details and options](./Tournament-Swiss).
+
 ### Kachinuki
 
 Kachinuki is a competition in which a participant, while prevailing in bouts, remains on the shiaijo to face the next
 challenger.
 Referred also as the "king of the mountain" or "king of the hill".
+
+See [Kachinuki details and options](./Tournament-Kachinuki).
 
 ### Loop (Saotori shiai without rest)
 
@@ -102,6 +110,8 @@ In a loop tournament, a kendoka competes against all other kendokas regardless o
 For instance, in an eight-competitor tournament, the first competitor engages in seven consecutive matches without
 breaks.
 Subsequently, the second contender participates in another seven successive bouts, and so forth.
+
+See [Loop details and options](./Tournament-Loop).
 
 ### Senbatsu
 
@@ -124,6 +134,8 @@ In this context, where `t` represents the number of teams, the total number of m
 formula `$(t-1)`.
 This format allows for a quick progression through rounds and is well-suited for accommodating a large number of
 competitors.
+
+See [Senbatsu details and options](./Tournament-Senbatsu).
 
 ### Dethrone the King tournament
 
@@ -156,403 +168,26 @@ skill levels.
 After the conclusion of the matches, all competitors will be ranked based on their performance,
 with the top performer designated as the "king," followed by others in descending order of their performance.
 
+See [Dethrone the King details and options](./Tournament-Dethrone-the-King).
+
 ### Custom
 
 No specific regulations are imposed here, allowing for flexibility in match arrangements according to preferences.
 
-# Tournament options
-
-Various options are available to further tailor the tournament based on the chosen format.
-
-<p align="center">
-	<img src="./images/TournamentOptions.gif" width="800" alt="Tournament's options"> 
-</p>
-
-These options become accessible after saving the tournament initially.
-Therefore, one must create and subsequently edit the tournament to apply these changes.
-
-## Championship options
-
-One such option is to `Generate the maximum number of matches`.
-When selected, it will produce a comprehensive league where every team competes against each other.
-Conversely, if not chosen, each team will only face its immediate predecessor and successor (resulting in two matches
-per team).
-
-Another customization choice called `Fist team will be the first out when generating the next match`
-involves determining which team initiates the match sequence.
-In a three-team league scenario, if this option is disregarded, matches will follow this pattern: Team 1 vs. Team 2,
-Team 3 vs. Team 2, Team 3 vs. Team 1—leaving Team 2 on standby after the first bout.
-However, when selected, Team 1 will persist on the shiaijo and matchups will unfold as follows: Team 1 vs. Team 2, Team
-1 vs. Team 3, Team 2 vs. Team 3.
-
-Starting from version `2.15`, a new feature has been introduced named `Resolve team byes as soon as possible`.
-This option alters the algorithm responsible for creating the tournament's tree structure,
-particularly in how it defines pools of matches.
-
-Prior to this update, if the user-defined initial number of pools was not a power of two, some pools with only one
-team would be included in the tree. In sports, this is called *byes*. Bye refers to a team
-automatically advancing to the next round of tournament play without competing.
-These lone teams could potentially end up in advanced stages of the tournament, even reaching the semifinals
-unexpectedly.
-This scenario might not always be desirable as it could lead to a team securing a medal without having to play a
-crucial match.
-
-By enabling this option, all pools without matches (*byes*) are guaranteed to be placed in the second phase of the
-tournament,
-away from its final stages.
-However, this adjustment may result in more pools being formed with just one team each, subsequently eliminating any
-possibility of a match taking place and increasing the number of byes.
-
-To illustrate, let's consider a tournament with an initial setup of five pools.
-Below is an example showcasing how the tree structure appears when the aforementioned option is **not** selected.
-
-<p align="center">
-	<img src="./images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
-</p>
-
-In this scenario, only five pools are formed in the second phase.
-However, in the third phase, `Pool 3` consists of just one team, making it impossible to hold a match, and the team that
-reaches this pool will become a *bye*.
-Consequently, this team automatically advances to the semifinals and wins a medal, which may not be an ideal outcome
-compared to the alternative.
-
-<p align="center">
-	<img src="./images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
-</p>
-
-Now, if the option is selected, phase two comprises eight pools.
-Among these, only pools four and five have two teams each and thus will participate in matches.
-The remaining teams in the other pools are byes and will progress automatically to phase 3.
-Despite this structure, there are two notable benefits:
-
-1. No team advances directly to the later stages of the tournament, preventing a team from potentially winning a medal
-   without facing crucial matches.
-2. Groups 4 and 5 are the exclusive ones with matches scheduled; however, they are assigned - whenever possible - teams
-   that did not secure first place in their previous pool.
-   This method only imposes penalties on teams that did not come out as the primary victors at the beginning.
-
-It is essential to note that changing the setting to `Resolve team byes as soon as possible` after some
-pools have already been created will result in those pools being deleted.
-
-> **Tip:** If you decide to create a specific number of pools in the initial phase that is not a power of two, it's
-> crucial to understand that there won't be an ideal solution available.
-> The decision to choose any of the generation options mentioned earlier is up to you.
-> If none of these options meet your needs, you might want to consider forming fewer pools with more teams and ensuring
-> that the total number of pools in the first phase is a power of two.
-
-> **Warning:** The system is tested until 16 pools. Avoid using a number of pools **higher than 16**.
-
-### Changing the number of winners that passes the first level
-
-In certain championships, it is preferable to advance two winners from the first pool.
-This option can be selected when creating
-the [matches from the tournament](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level).
-
-### Customizing the bracket lines
-
-If you prefer not to use the default groups, version `3.2.0` offers an option to customize your preferred groups and
-bracket lines (arrows) distribution.
-To do this, you need to provide a CSV file containing your desired configuration.
-For example:
-
-```
-#source; winner; destination;
-0;0;0;
-0;1;0;
-1;0;0;
-1;1;1;
-2;0;1;
-2;1;1;
-```
-
-The first column should indicate the source pool of the bracket line,
-the second column specifies the winner order (either 1st or 2nd participant in the ranking), and the third column
-defines the destination pool.
-Note that bracket lines can only be defined at the first level; those for subsequent levels will be calculated
-automatically.
-
-> **Tip:** The number of total pools will be determined based on your input. In the previous example, three pools will
-> be available on the first phase and two
-> pools will be available on the second phase.
-
-Using this setup, the next championship will be structured accordingly:
-
-<p align="center">
-	<img src="./images/Custom%20Group%20Links%20Empty.png" width="800" alt="Tournament pictures"> 
-</p>
-
-When matches are generated and completed, the system will update the pools based on results, concluding the championship
-as usual.
-
-<p align="center">
-	<img src="./images/Custom%20Group%20Links%20Resolved.png" width="800" alt="Tournament pictures"> 
-</p>
-
-In this example, only one match per pool occurs in the first phase, due to the limited number of teams assigned to each
-pool.
-However, according to the defined matchups, each pool will have three matches in the second phase because three teams
-are present.
-
-<p align="center">
-	<img src="./images/Custom%20Group%20Links%20Fights.png" width="800" alt="Tournament pictures"> 
-</p>
-
-This simple example demonstrates how flexible this feature is. We encourage you to experiment with it and create any
-combination that meets your requirements.
-
-## League options
-
-The initial team to be selected for the match will be the first one out.
-In a league consisting of three teams, if this option is not chosen, the matches will proceed in the following sequence:
-team1 vs. team2, team3 vs. team2, and team3 vs. team1, with team2 remaining after the initial match.
-Opting for this selection will result in team1 remaining on the shiaijo, leading to matches as follows: team1 vs. team2,
-team1 vs. team3, and then finally, team2 vs. team3.
-
-## Kachinuki options
-
-In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
-resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
-shiaijo or if the last team takes their place.
-
-## Senbatsu options
-
-The sole customizable feature available in this tournament is the "Challenge distance."
-This refers to the maximum distance from which a challenger can select an opponent.
-In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking
-ladder.
-
-## Dethrone the King Tournament options
-
-When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
-However, unlike the Kachinuki option, there must always be a declared winner.
-
-## Loop options
-
-To expedite the tournament proceedings and prevent duplicated matches between teams that have already competed against
-each other, there is an option available where competitors engage in consecutive fights without breaks based on their
-previous matchups.
-For instance, in a tournament with eight competitors present, the first competitor would participate
-in seven consecutive fights initially without rest.
-Subsequently, the second competitor would engage in six fights sequentially (having already faced off against the first
-competitor), while the third competitor would partake in five
-successive matches (having contested against both the first and second competitors), and so forth.
-
-## Swiss options
-
-The Swiss format includes three configurable options:
-
-1. **Number of rounds**
-  You can explicitly define the number of rounds to be played.
-  If left empty, the application calculates it automatically based on the number of teams.
-2. **Tie-break rule**
-  When two or more teams end with the same match points, ranking order can be resolved using one of the supported
-  Swiss tie-break systems:
-  `Buchholz`, `Median Buchholz`, `Sonneborn-Berger`, `Direct Encounter`, or `Point Differential`.
-
-  The available systems are interpreted as follows:
-
-  * **Buchholz**: Sum of the match points achieved by all opponents faced by a team.
-    A higher value indicates a stronger strength of schedule.
-  * **Median Buchholz**: Same as Buchholz, but removing the lowest and highest opponent scores when possible.
-    This reduces the impact of extreme results.
-  * **Sonneborn-Berger**: Sum of defeated opponents' points, plus half of drawn opponents' points.
-    It rewards wins against high-performing opponents.
-  * **Direct Encounter**: Compares only the results among tied teams that faced each other.
-    It prioritizes head-to-head performance inside the tie group.
-  * **Point Differential**: Difference between points scored and points conceded across played fights.
-    It rewards teams with stronger overall scoring margins.
-3. **Avoid repeated pairings**
-  When enabled (default), the pairing algorithm prevents teams from facing each other more than once whenever
-  possible.
-  If no valid pairing can be produced under that constraint, the system relaxes it to allow round generation.
-
-### Swiss scoring examples (single-person teams)
-
-The following examples use teams composed of one competitor each.
-
-| Team | Competitor |
-|------|------------|
-| Team 1 | Bernard, Paul |
-| Team 2 | Colombo, Sempronio |
-| Team 3 | Dupont, Pierre |
-| Team 4 | Durand, Jacques |
-| Team 5 | Evans, Harry |
-| Team 6 | Fabbro, Caio |
-| Team 7 | Férnandez, Fulano |
-| Team 8 | Lopes Marques, Pedro |
-
-#### Example 1: 3-round Swiss points progression
-
-Swiss points used in this example:
-
-* Win: 3 points
-* Draw: 1 point
-* Loss: 0 points
-
-Round results:
-
-| Round | Group | Pairing | Result | Points granted |
-|-------|-------|---------|--------|----------------|
-| 1 | A | Team 1 vs Team 2 | Team 1 wins | Team 1 +3 |
-| 1 | A | Team 3 vs Team 4 | Team 4 wins | Team 4 +3 |
-| 1 | A | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
-| 1 | A | Team 7 vs Team 8 | Team 8 wins | Team 8 +3 |
-| | | | | |
-| 2 | A | Team 4 vs Team 1 | Team 4 wins | Team 4 +3 |
-| 2 | A | Team 5 vs Team 8 | Draw | Team 5 +1, Team 8 +1 |
-| | | | | |
-| 2 | B | Team 2 vs Team 3 | Team 2 wins | Team 2 +3 |
-| 2 | B | Team 7 vs Team 6 | Team 7 wins | Team 7 +3 |
-| | | | | |
-| 3 | A | Team 4 vs Team 8 | Draw | Team 4 +1, Team 8 +1 |
-| | | | | |
-| 3 | B | Team 5 vs Team 1 | Team 5 wins | Team 5 +3 |
-| 3 | B | Team 2 vs Team 7 | Team 2 wins | Team 2 +3 |
-| | | | | |
-| 3 | C | Team 3 vs Team 6 | Team 3 wins | Team 3 +3 |
-
-Final Swiss points after round 3:
-
-| Team | Competitor | Swiss points |
-|------|------------|--------------|
-| Team 4 | Durand, Jacques | 7 |
-| Team 5 | Evans, Harry | 7 |
-| Team 2 | Colombo, Sempronio | 6 |
-| Team 8 | Lopes Marques, Pedro | 5 |
-| Team 1 | Bernard, Paul | 3 |
-| Team 3 | Dupont, Pierre | 3 |
-| Team 7 | Férnandez, Fulano | 3 |
-| Team 6 | Fabbro, Caio | 0 |
-
-#### Example 2: 11-team Swiss with byes
-
-This example illustrates how byes are resolved when the tournament has an odd number of teams.
-In this case, there are 11 single-person teams.
-
-| Team | Competitor |
-|------|------------|
-| Team 1 | Bernard, Paul |
-| Team 2 | Colombo, Sempronio |
-| Team 3 | Dupont, Pierre |
-| Team 4 | Durand, Jacques |
-| Team 5 | Evans, Harry |
-| Team 6 | Fabbro, Caio |
-| Team 7 | Férnandez, Fulano |
-| Team 8 | Lopes Marques, Pedro |
-| Team 9 | Martin, Tizio |
-| Team 10 | Navarro, Mengano |
-| Team 11 | Ortega, Zutano |
-
-In this Swiss tournament setup:
-
-* A bye is assigned each round when the number of teams is odd.
-* The system assigns the bye to the lowest-ranked team that has not received a bye yet.
-* If all eligible low-ranked teams already received one, the lowest-ranked team receives it again.
-* A bye is scored as a win: +3 Swiss points.
-* For ranking purposes, the bye is also counted as one won fight and one fight done.
-
-Bye distribution example across three rounds:
-
-| Round | Bye team | Reason (as implemented) | Bye score effect |
-|-------|----------|-------------------------|------------------|
-| 1 | Team 11 | Lowest-ranked team at round start, no previous bye | +3 points |
-| 2 | Team 10 | Lowest-ranked team in current ordering without previous bye | +3 points |
-| 3 | Team 9 | Lowest-ranked team in current ordering without previous bye | +3 points |
-
-A practical consequence is that byes are spread across different teams whenever possible, instead of repeatedly
-benefiting the same participant.
-
-Complete 3-round flow example (including byes):
-
-| Round | Group | Pairing | Result | Points granted |
-|-------|-------|---------|--------|----------------|
-| 1 | A | Team 1 vs Team 2 | Team 1 wins | Team 1 +3 |
-| 1 | A | Team 3 vs Team 4 | Team 4 wins | Team 4 +3 |
-| 1 | A | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
-| 1 | A | Team 7 vs Team 8 | Team 8 wins | Team 8 +3 |
-| 1 | A | Team 9 vs Team 10 | Team 10 wins | Team 10 +3 |
-| 1 | A | Team 11 | Bye | Team 11 +3 |
-| | | | | |
-| 2 | A | Team 11 vs Team 8 | Draw | Team 11 +1, Team 8 +1 |
-| 2 | A | Team 5 vs Team 4 | Team 4 wins | Team 4 +3 |
-| 2 | A | Team 10 | Bye | Team 10 +3 |
-| | | | | |
-| 2 | B | Team 1 vs Team 2 | Team 2 wins | Team 2 +3 |
-| 2 | B | Team 3 vs Team 6 | Team 3 wins | Team 3 +3 |
-| 2 | B | Team 7 vs Team 9 | Team 7 wins | Team 7 +3 |
-| | | | | |
-| 3 | A | Team 10 vs Team 4 | Draw | Team 10 +1, Team 4 +1 |
-| 3 | A | Team 11 vs Team 8 | Team 11 wins | Team 11 +3 |
-| | | | | |
-| 3 | B | Team 2 vs Team 3 | Draw | Team 2 +1, Team 3 +1 |
-| 3 | B | Team 1 vs Team 7 | Team 7 wins | Team 7 +3 |
-| | | | | |
-| 3 | C | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
-| 3 | C | Team 9 | Bye | Team 9 +3 |
-
-Swiss points after round 3:
-
-| Team | Competitor | Swiss points |
-|------|------------|--------------|
-| Team 4 | Durand, Jacques | 7 |
-| Team 10 | Navarro, Mengano | 7 |
-| Team 11 | Ortega, Zutano | 7 |
-| Team 5 | Evans, Harry | 6 |
-| Team 7 | Férnandez, Fulano | 6 |
-| Team 2 | Colombo, Sempronio | 4 |
-| Team 3 | Dupont, Pierre | 4 |
-| Team 8 | Lopes Marques, Pedro | 4 |
-| Team 1 | Bernard, Paul | 3 |
-| Team 9 | Martin, Tizio | 3 |
-| Team 6 | Fabbro, Caio | 0 |
-
-This sequence shows how byes are integrated in both pairing and scoring logic while maintaining Swiss progression
-across rounds.
-
-#### Example 3: tie-break impact on teams with equal Swiss points
-
-In this scenario, Team 4 and Team 5 are tied with 7 Swiss points.
-Depending on the selected tie-break system, their final order may change.
-
-| Team | Competitor | Swiss points | Buchholz | Median Buchholz | Sonneborn-Berger | Direct Encounter | Point Differential |
-|------|------------|--------------|----------|------------------|------------------|------------------|-------------------|
-| Team 4 | Durand, Jacques | 7 | 11 | 8 | 8.5 | 0 | +4 |
-| Team 5 | Evans, Harry | 7 | 8 | 7 | 7.0 | 0 | +6 |
-
-Resulting order in this example:
-
-* With `Buchholz`, `Median Buchholz`, or `Sonneborn-Berger`: Team 4 ranks above Team 5.
-* With `Direct Encounter`: no change in this case, because there is no decisive head-to-head result.
-* With `Point Differential`: Team 5 ranks above Team 4.
-
-#### Example 4: different outcomes between Buchholz, Median Buchholz, and Sonneborn-Berger
-
-The following case shows three teams tied on Swiss points, where each tie-break system produces a different order.
-
-| Team | Competitor | Swiss points | Buchholz | Median Buchholz | Sonneborn-Berger |
-|------|------------|--------------|----------|------------------|------------------|
-| Team 1 | Bernard, Paul | 6 | 18 | 11 | 8.0 |
-| Team 2 | Colombo, Sempronio | 6 | 17 | 12 | 9.5 |
-| Team 8 | Lopes Marques, Pedro | 6 | 16 | 10 | 10.0 |
-
-Resulting order for this scenario:
-
-* With Buchholz: Team 1, Team 2, Team 8.
-* With Median Buchholz: Team 2, Team 1, Team 8.
-* With Sonneborn-Berger: Team 8, Team 2, Team 1.
-
-Interpretation:
-
-* Buchholz rewards the strongest overall opponent set.
-* Median Buchholz reduces the effect of extreme opponent scores.
-* Sonneborn-Berger gives more weight to wins against stronger opponents and can therefore invert the order.
-
-This is why selecting the tie-break rule should be considered part of the tournament definition and communicated to
-participants before the first round starts.
-
-## Custom options
-
-Please note that no alternative options are provided for this particular tournament format.
+See [Custom tournament details and options](./Tournament-Custom).
+
+## Tournament Options
+
+Each tournament type has its own options page:
+
+* [Championship details and options](./Tournament-Championship)
+* [League details and options](./Tournament-League)
+* [Swiss details and options](./Tournament-Swiss)
+* [Kachinuki details and options](./Tournament-Kachinuki)
+* [Loop details and options](./Tournament-Loop)
+* [Senbatsu details and options](./Tournament-Senbatsu)
+* [Dethrone the King details and options](./Tournament-Dethrone-the-King)
+* [Custom tournament details and options](./Tournament-Custom)
 
 # Scoring Rules
 

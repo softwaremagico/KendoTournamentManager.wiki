@@ -50,7 +50,7 @@ For instance, you can design a league where teams with the highest scores compet
 the ultimate tournament winner.
 
 To implement this idea in your championship, but do not create a tournament as a league, but as a championship. Select
-the option for generating the [maximum number of matches](./Tournament-definition#championship-options)
+the option for generating the [maximum number of matches](./Tournament-Championship)
 to simulate a league structure. Now select [two winners](./Matches-generation#changing-the-number-of-winners-that-passes-the-first-level)
 for the tournament, and the result must be something like the next picture:
 
@@ -229,4 +229,3 @@ Examine this tournament format and evaluate various scenarios based on match out
 It’s important to note that in the final rankings,
 the winning team may not necessarily be the one with the highest number of matches won;
 rather, victory is determined by which team remains at the top of the ladder.
-
