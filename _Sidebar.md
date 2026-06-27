@@ -79,8 +79,6 @@
 * [Competitor Access](./Extra-Features#Competitor-Access)
 * [Referee Support](./Referee-Support)
 
-# [FAQs](./FAQs)
-
 # [Full Examples](./Full-Examples)
 * [League](./Full-Examples#League)
 * [League with a final match](./Full-Examples#League-with-a-final-match)
@@ -95,4 +93,6 @@
 * [Frontend](./Third-Party-Tools#frontend)
 
 # [FAQs](./FAQs)
-* [Error related](./FAQs#questions-related-to-errors)
+* [Installation](./FAQs#installation-and-setup)
+* [Tournaments](./FAQs#tournament-management)
+* [Troubleshooting](./FAQs#troubleshooting)
