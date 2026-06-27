@@ -391,20 +391,25 @@ Swiss points used in this example:
 
 Round results:
 
-| Round | Pairing | Result | Points granted |
-|-------|---------|--------|----------------|
-| 1 | Team 1 vs Team 2 | Team 1 wins | Team 1 +3 |
-| 1 | Team 3 vs Team 4 | Team 4 wins | Team 4 +3 |
-| 1 | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
-| 1 | Team 7 vs Team 8 | Team 8 wins | Team 8 +3 |
-| 2 | Team 4 vs Team 1 | Team 4 wins | Team 4 +3 |
-| 2 | Team 5 vs Team 8 | Draw | Team 5 +1, Team 8 +1 |
-| 2 | Team 2 vs Team 3 | Team 2 wins | Team 2 +3 |
-| 2 | Team 7 vs Team 6 | Team 7 wins | Team 7 +3 |
-| 3 | Team 4 vs Team 8 | Draw | Team 4 +1, Team 8 +1 |
-| 3 | Team 5 vs Team 1 | Team 5 wins | Team 5 +3 |
-| 3 | Team 2 vs Team 7 | Team 2 wins | Team 2 +3 |
-| 3 | Team 3 vs Team 6 | Team 3 wins | Team 3 +3 |
+| Round | Group | Pairing | Result | Points granted |
+|-------|-------|---------|--------|----------------|
+| 1 | A | Team 1 vs Team 2 | Team 1 wins | Team 1 +3 |
+| 1 | A | Team 3 vs Team 4 | Team 4 wins | Team 4 +3 |
+| 1 | A | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
+| 1 | A | Team 7 vs Team 8 | Team 8 wins | Team 8 +3 |
+| | | | | |
+| 2 | A | Team 4 vs Team 1 | Team 4 wins | Team 4 +3 |
+| 2 | A | Team 5 vs Team 8 | Draw | Team 5 +1, Team 8 +1 |
+| | | | | |
+| 2 | B | Team 2 vs Team 3 | Team 2 wins | Team 2 +3 |
+| 2 | B | Team 7 vs Team 6 | Team 7 wins | Team 7 +3 |
+| | | | | |
+| 3 | A | Team 4 vs Team 8 | Draw | Team 4 +1, Team 8 +1 |
+| | | | | |
+| 3 | B | Team 5 vs Team 1 | Team 5 wins | Team 5 +3 |
+| 3 | B | Team 2 vs Team 7 | Team 2 wins | Team 2 +3 |
+| | | | | |
+| 3 | C | Team 3 vs Team 6 | Team 3 wins | Team 3 +3 |
 
 Final Swiss points after round 3:
 
@@ -419,7 +424,92 @@ Final Swiss points after round 3:
 | Team 7 | Férnandez, Fulano | 3 |
 | Team 6 | Fabbro, Caio | 0 |
 
-#### Example 2: tie-break impact on teams with equal Swiss points
+#### Example 2: 11-team Swiss with byes
+
+This example illustrates how byes are resolved when the tournament has an odd number of teams.
+In this case, there are 11 single-person teams.
+
+| Team | Competitor |
+|------|------------|
+| Team 1 | Bernard, Paul |
+| Team 2 | Colombo, Sempronio |
+| Team 3 | Dupont, Pierre |
+| Team 4 | Durand, Jacques |
+| Team 5 | Evans, Harry |
+| Team 6 | Fabbro, Caio |
+| Team 7 | Férnandez, Fulano |
+| Team 8 | Lopes Marques, Pedro |
+| Team 9 | Martin, Tizio |
+| Team 10 | Navarro, Mengano |
+| Team 11 | Ortega, Zutano |
+
+In this Swiss tournament setup:
+
+* A bye is assigned each round when the number of teams is odd.
+* The system assigns the bye to the lowest-ranked team that has not received a bye yet.
+* If all eligible low-ranked teams already received one, the lowest-ranked team receives it again.
+* A bye is scored as a win: +3 Swiss points.
+* For ranking purposes, the bye is also counted as one won fight and one fight done.
+
+Bye distribution example across three rounds:
+
+| Round | Bye team | Reason (as implemented) | Bye score effect |
+|-------|----------|-------------------------|------------------|
+| 1 | Team 11 | Lowest-ranked team at round start, no previous bye | +3 points |
+| 2 | Team 10 | Lowest-ranked team in current ordering without previous bye | +3 points |
+| 3 | Team 9 | Lowest-ranked team in current ordering without previous bye | +3 points |
+
+A practical consequence is that byes are spread across different teams whenever possible, instead of repeatedly
+benefiting the same participant.
+
+Complete 3-round flow example (including byes):
+
+| Round | Group | Pairing | Result | Points granted |
+|-------|-------|---------|--------|----------------|
+| 1 | A | Team 1 vs Team 2 | Team 1 wins | Team 1 +3 |
+| 1 | A | Team 3 vs Team 4 | Team 4 wins | Team 4 +3 |
+| 1 | A | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
+| 1 | A | Team 7 vs Team 8 | Team 8 wins | Team 8 +3 |
+| 1 | A | Team 9 vs Team 10 | Team 10 wins | Team 10 +3 |
+| 1 | A | Team 11 | Bye | Team 11 +3 |
+| | | | | |
+| 2 | A | Team 11 vs Team 8 | Draw | Team 11 +1, Team 8 +1 |
+| 2 | A | Team 5 vs Team 4 | Team 4 wins | Team 4 +3 |
+| 2 | A | Team 10 | Bye | Team 10 +3 |
+| | | | | |
+| 2 | B | Team 1 vs Team 2 | Team 2 wins | Team 2 +3 |
+| 2 | B | Team 3 vs Team 6 | Team 3 wins | Team 3 +3 |
+| 2 | B | Team 7 vs Team 9 | Team 7 wins | Team 7 +3 |
+| | | | | |
+| 3 | A | Team 10 vs Team 4 | Draw | Team 10 +1, Team 4 +1 |
+| 3 | A | Team 11 vs Team 8 | Team 11 wins | Team 11 +3 |
+| | | | | |
+| 3 | B | Team 2 vs Team 3 | Draw | Team 2 +1, Team 3 +1 |
+| 3 | B | Team 1 vs Team 7 | Team 7 wins | Team 7 +3 |
+| | | | | |
+| 3 | C | Team 5 vs Team 6 | Team 5 wins | Team 5 +3 |
+| 3 | C | Team 9 | Bye | Team 9 +3 |
+
+Swiss points after round 3:
+
+| Team | Competitor | Swiss points |
+|------|------------|--------------|
+| Team 4 | Durand, Jacques | 7 |
+| Team 10 | Navarro, Mengano | 7 |
+| Team 11 | Ortega, Zutano | 7 |
+| Team 5 | Evans, Harry | 6 |
+| Team 7 | Férnandez, Fulano | 6 |
+| Team 2 | Colombo, Sempronio | 4 |
+| Team 3 | Dupont, Pierre | 4 |
+| Team 8 | Lopes Marques, Pedro | 4 |
+| Team 1 | Bernard, Paul | 3 |
+| Team 9 | Martin, Tizio | 3 |
+| Team 6 | Fabbro, Caio | 0 |
+
+This sequence shows how byes are integrated in both pairing and scoring logic while maintaining Swiss progression
+across rounds.
+
+#### Example 3: tie-break impact on teams with equal Swiss points
 
 In this scenario, Team 4 and Team 5 are tied with 7 Swiss points.
 Depending on the selected tie-break system, their final order may change.
@@ -435,7 +525,7 @@ Resulting order in this example:
 * With `Direct Encounter`: no change in this case, because there is no decisive head-to-head result.
 * With `Point Differential`: Team 5 ranks above Team 4.
 
-#### Example 3: different outcomes between Buchholz, Median Buchholz, and Sonneborn-Berger
+#### Example 4: different outcomes between Buchholz, Median Buchholz, and Sonneborn-Berger
 
 The following case shows three teams tied on Swiss points, where each tie-break system produces a different order.
 
