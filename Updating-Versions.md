@@ -66,10 +66,9 @@ found [here](https://raw.githubusercontent.com/softwaremagico/KendoTournamentMan
 
 The login process for users has been updated, requiring new data.
 To update the system, all users in the `authenticated_users` table need to be removed, along with their associated roles
-in the `authenticated_user_roles` table. 
+in the `authenticated_user_roles` table.
 Users can then be re-added using the frontend following the instructions provided at this
 link: [First Access Instructions](./First-access).
-
 
 # From 2.14.X to 2.15.0
 
@@ -122,5 +121,29 @@ alter table public.tournament_extra_properties
     add constraint tournament_extra_properties_property_key_check
         check ((property_key)::text = ANY
                (ARRAY [('MAXIMIZE_FIGHTS'::character varying)::text, ('AVOID_DUPLICATES'::character varying)::text, ('KING_INDEX'::character varying)::text, ('KING_DRAW_RESOLUTION'::character varying)::text, ('DIPLOMA_NAME_HEIGHT'::character varying)::text, ('NUMBER_OF_WINNERS'::character varying)::text, ('LEAGUE_FIGHTS_ORDER_GENERATION'::character varying)::text, ('ODD_FIGHTS_RESOLVED_ASAP'::character varying)::text, ('SENBATSU_CHALLENGE_DISTANCE'::character varying)::text]));
+
+```
+
+# From version 3.4.0 to 3.5.0
+
+Add the constraints needed for the new tournament Swiss tournament:
+
+```
+alter table public.tournaments
+    drop constraint tournaments_tournament_type_check;
+
+alter table public.tournaments
+    add constraint tournaments_tournament_type_check
+        check ((tournament_type)::text = ANY
+               (ARRAY [('CHAMPIONSHIP'::character varying)::text, ('TREE'::character varying)::text, ('LEAGUE'::character varying)::text, ('LOOP'::character varying)::text, ('CUSTOM_CHAMPIONSHIP'::character varying)::text, ('KING_OF_THE_MOUNTAIN'::character varying)::text, ('CUSTOMIZED'::character varying)::text, ('SENBATSU'::character varying)::text, ('BUBBLE_SORT'::character varying)::text, ('SWISS'::character varying)::text]));
+               
+
+alter table public.tournament_extra_properties
+    drop constraint tournament_extra_properties_property_key_check;
+
+alter table public.tournament_extra_properties
+    add constraint tournament_extra_properties_property_key_check
+        check ((property_key)::text = ANY
+               (ARRAY [('MAXIMIZE_FIGHTS'::character varying)::text, ('AVOID_DUPLICATES'::character varying)::text, ('KING_INDEX'::character varying)::text, ('KING_DRAW_RESOLUTION'::character varying)::text, ('DIPLOMA_NAME_HEIGHT'::character varying)::text, ('NUMBER_OF_WINNERS'::character varying)::text, ('LEAGUE_FIGHTS_ORDER_GENERATION'::character varying)::text, ('ODD_FIGHTS_RESOLVED_ASAP'::character varying)::text, ('SENBATSU_CHALLENGE_DISTANCE'::character varying)::text, ('SWISS_ROUNDS'::character varying)::text, ('SWISS_TIE_BREAK_RULE'::character varying)::text, ('SWISS_AVOID_REPEATED_PAIRINGS'::character varying)::text]));
 
 ```
