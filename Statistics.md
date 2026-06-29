@@ -127,6 +127,8 @@ Generally, achieving higher grades requires more significant challenges.
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/v_for_vendetta.svg" width="60" alt="Achievement"> 
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/woodcutter.svg" width="60" alt="Achievement">
 <img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/you_are_under_arrest.svg" width="60" alt="Achievement">
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/swiss_winner.svg" width="60" alt="Achievement">
+<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/buchholz_whisperer.svg" width="60" alt="Achievement">
 
 > **Tip:** you can disable the achievements during the installation of the software.
 
