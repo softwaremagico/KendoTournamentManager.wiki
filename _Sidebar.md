@@ -13,6 +13,7 @@
 * [From 2.14.X to 2.15.0](./Updating-Versions#from-214x-to-2150)
 * [From 2.15.X to 2.16.0](./Updating-Versions#from-version-215x-to-2160)
 * [From 2.16.0 to 2.17.0](./Updating-Versions#from-version-2160-to-2170)
+* [From 3.4.0 to 3.5.0](./Updating-Versions#from-version-340-to-350)
 
 # [Quick guide](./Quick-Guide)
 
