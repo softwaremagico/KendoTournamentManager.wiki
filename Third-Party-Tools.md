@@ -62,8 +62,3 @@ The project includes a Docker-based deployment stack with the following third-pa
 
 * [PostgreSQL](https://www.postgresql.org) (`14`, Docker image `postgres:14`): Default relational database for deployed environments. (PostgreSQL License).
 
-## Notes
-
-* Versions are taken from the current project manifests (`backend/pom.xml`, backend module `pom.xml` files, `frontend/package.json`, and `docker/docker-compose.yml`).
-
-* Some dependencies are managed by BOMs (Spring Boot / Maven) or declared as `latest` in npm manifests; in those cases, this document reflects the currently declared versioning strategy.
