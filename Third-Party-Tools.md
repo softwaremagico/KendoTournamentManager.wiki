@@ -4,7 +4,7 @@ This software has been developed with the assistance of the following third-part
 
 ## Backend
 
-The backend is implemented in Java (17+) with Spring Boot 3 and uses the following libraries:
+The backend is implemented in Java (25+) with Spring Boot 3 and uses the following libraries:
 
 * [Spring Boot](https://spring.io/projects/spring-boot): Framework for developing the application as a web-based tool. (Apache License v2).
 
@@ -24,7 +24,7 @@ The backend is implemented in Java (17+) with Spring Boot 3 and uses the followi
 
 ## Frontend
 
-The frontend is built with **Angular 15 LTS** and incorporates the following libraries:
+The frontend is built with **Angular 21** and incorporates the following libraries:
 
 * [Wizardry Theme](https://github.com/BiiT-Solutions/WizardryTheme): Angular frontend theme developed by BiiT Solutions, providing the base UI components and layout. (AGPLv3 License).
 
