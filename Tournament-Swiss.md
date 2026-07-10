@@ -44,6 +44,25 @@ The Swiss format includes three configurable options:
     It prioritizes head-to-head performance inside the tie group.
   * **Point Differential**: Difference between points scored and points conceded across played fights.
     It rewards teams with stronger overall scoring margins.
+
+### Swiss tie-break resolution order
+
+The application does not stop at the selected tie-break rule. It applies a fixed fallback chain until the tie is
+resolved, and only then falls back to the next scoring criteria.
+
+| Principal rule | If still tied... | If tied again... | Then... | Finally... |
+|----------------|------------------|------------------|---------|------------|
+| Buchholz | Median Buchholz | Sonneborn-Berger | Direct Encounter | Point Differential |
+| Median Buchholz | Buchholz | Sonneborn-Berger | Direct Encounter | Point Differential |
+| Sonneborn-Berger | Buchholz | Median Buchholz | Direct Encounter | Point Differential |
+| Direct Encounter | Buchholz | Median Buchholz | Sonneborn-Berger | Point Differential |
+| Point Differential | Buchholz | Median Buchholz | Sonneborn-Berger | Direct Encounter |
+
+In other words, the last two tie-break options reuse the remaining Swiss criteria in this order:
+`Buchholz` -> `Median Buchholz` -> `Sonneborn-Berger` -> the other one of the last two rules.
+
+If a critical position is still tied after applying the full chain, the tie is resolved with an _daihyōsen_ combat.
+
 3. **Avoid repeated pairings**
   When enabled (default), the pairing algorithm prevents teams from facing each other more than once whenever
   possible.
