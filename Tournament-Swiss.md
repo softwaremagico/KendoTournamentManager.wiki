@@ -83,7 +83,7 @@ The following examples use teams composed of one competitor each.
 | Team 7 | Férnandez, Fulano |
 | Team 8 | Lopes Marques, Pedro |
 
-### Example 1: 3-round Swiss points progression
+### Example 1: 3-round Swiss points progression (8 teams)
 
 Swiss points used in this example:
 
@@ -164,7 +164,7 @@ Bye distribution example across three rounds:
 A practical consequence is that byes are spread across different teams whenever possible, instead of repeatedly
 benefiting the same participant.
 
-Complete 3-round flow example (including byes):
+Complete 3-round flow example (including byes, 11 teams):
 
 | Round | Group | Pairing | Result | Points granted |
 |-------|-------|---------|--------|----------------|
