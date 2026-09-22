@@ -85,61 +85,6 @@ alter table public.tournament_extra_properties
 
 ```
 
-# From version 3.5.0 to 3.6.0
-
-Version 3.6.0 introduces [tenant isolation](./Tenancy). Every club,
-participant, tournament, user and related tournament record belongs to one
-organization. Upgrading an existing installation is a breaking database change
-and requires a manual migration before starting version 3.6.0.
-
-## Upgrade procedure
-
-1. Create and verify a full database backup.
-2. Stop every backend instance so that no data changes during the migration.
-3. Run **one** of the scripts below against the application's database.
-4. Start version 3.6.0 only after the script completes successfully.
-
-| Database | Required version | Migration script |
-| --- | --- | --- |
-| PostgreSQL | 14+ | [`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql) |
-| MySQL | 8.0.29+ | [`3.6.0-tenancy-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-mysql.sql) |
-
-The migration creates the `Legacy organization` tenant with ID `1` and assigns
-all existing business records to it. It also replaces the affected global
-uniqueness constraints with tenant-local constraints, allowing different
-organizations to reuse club, participant, tournament and user names.
-
-> **Important:** The scripts are for a single upgrade only. Do not run either
-> script against a database that has already been migrated to 3.6.0.
-
-> **MySQL:** MySQL commits DDL statements implicitly. If the migration fails,
-> restore the verified backup instead of attempting to rerun a partially
-> completed script. Before proceeding, the script displays the ID assigned to
-> `Legacy organization`; stop if it is not `1`.
-
-## First platform administrator
-
-After the migration and first 3.6.0 startup, create the initial platform
-administrator by supplying both settings once in the deployment environment:
-
-```properties
-bootstrap.super-admin.username=platform-admin@example.com
-bootstrap.super-admin.password=<strong-unique-password>
-```
-
-Remove both settings after the account has been created. The bootstrap is
-skipped when either setting is missing or a `SUPER_ADMIN` already exists.
-
-## New installations
-
-No manual migration is necessary for a brand new, empty installation. The
-application creates `Legacy organization` automatically. If an existing
-database contains users, clubs or tournaments but does not contain tenants,
-startup is blocked until the manual migration has been applied.
-
-See [Tenancy](./Tenancy) for organization administration, role behavior and
-tenant isolation details.
-
 # From version 2.15.X to 2.16.0
 
 Add the constraints needed for the new tournament types:
