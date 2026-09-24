@@ -165,16 +165,35 @@ undone; use it only after a full backup.
 
 ## REST API reference
 
-Tenant endpoints used by integrations and by the web frontend:
+The tenant endpoints used by integrations and by the web frontend are
+documented in the [REST API Reference](./REST-API-Reference#authentication-and-users),
+section *Authentication and users → Tenants (organizations)*.
 
-| Method | Path | Auth | Description |
-|--------|------|------|-------------|
-| `POST` | `/auth/public/login` | none | Logs in; body `{username, password, tenant}`. The `tenant` is the organization name from the login screen. |
-| `GET` | `/auth/public/tenants` | none | Returns the organization name only when the platform has exactly one active tenant. |
-| `GET` | `/auth/tenants` | `SUPER_ADMIN` | Lists all tenants with id, name and active state. |
-| `POST` | `/auth/tenants` | `SUPER_ADMIN` | Creates a tenant and its first administrator. Body: `{tenant, username, password, name, lastname}`. |
-| `PATCH` | `/auth/tenants/{tenantId}` | `SUPER_ADMIN` | Renames or activates/deactivates a tenant. Body: `{name, active}`. |
-| `DELETE` | `/auth/tenants/{tenantId}/data` | `SUPER_ADMIN` | Deletes all data of a tenant but keeps the registration (see above). |
+## Disabling tenancy
+
+A single-organization installation can disable tenancy entirely with:
+
+```properties
+enable.tenancy=false
+```
+
+In the Docker `.env` file this is the `enable_tenancy` variable:
+
+```properties
+enable_tenancy=false
+```
+
+When tenancy is disabled:
+
+- every login is accepted against the **Legacy organization** whatever tenant name
+  is requested, so the login-screen selector never appears,
+- `/auth/public/tenants` always reports `["Legacy organization"]`,
+- the **Administration → Tenants** menu is hidden in the web interface,
+- all `SUPER_ADMIN` tenant endpoints (`GET/POST /auth/tenants`,
+  `PATCH /auth/tenants/{id}`, `DELETE /auth/tenants/{id}/data`) return `404`.
+
+The front-end learns about this mode through `GET /info/app-config`
+(`{"tenancyEnabled": false}`).
 
 ## Guest access and QR codes
 

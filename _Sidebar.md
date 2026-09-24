@@ -99,7 +99,9 @@
 # [Success Stories](./Success-Stories)
 * [21st Greek Championship](./Success-Stories#21-greek-championship)
 
-# [3r Party Licenses](./Third-Party-Tools)
+# [REST API Reference](./REST-API-Reference)
+
+# [Third-Party Licenses](./Third-Party-Tools)
 * [Backend](./Third-Party-Tools#backend)
 * [Frontend](./Third-Party-Tools#frontend)
 
