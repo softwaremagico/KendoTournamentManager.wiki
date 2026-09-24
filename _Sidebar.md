@@ -7,6 +7,8 @@
 * [Creating custom Docker images](./Installation-using-docker)
 * [Downloading existing Docker images](./Installation-using-docker-hub)
 
+# [Versions](./Versions)
+
 # [Updating version](./Updating-Versions)
 
 * [From 2.14.1 to 2.14.2](./Updating-Versions#from-2141-to-2142)
