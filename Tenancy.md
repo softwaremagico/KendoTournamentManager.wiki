@@ -26,28 +26,32 @@ organization`, but it manages the platform, not that organization's data.
 
 ## Creating your first organization (step by step)
 
-### Step 1 — Provision the platform administrator
+### Step 1 — Get a platform administrator
 
-Tenants can only be created by a `SUPER_ADMIN`. In a fresh installation the
-default users (`admin@test.com`, `viewer@test.com`, `editor@test.com`) are
-regular tenant administrators of the `Legacy organization` and cannot create
-tenants, so the platform administrator must be provisioned first.
+Tenants can only be created by a `SUPER_ADMIN`. There are two ways to obtain one:
 
-Set both settings in the deployment environment before the first startup and
-start the application once:
+- **With default data** (`database_populate_default_data=always`): the default
+  administrator (`admin@test.com` / `asd123`) is created with the
+  `SUPER_ADMIN` role inside the `Legacy organization`. Log in with those
+  credentials — they are the platform administrator. **Change them
+  immediately** after the first login.
+- **Without default data** (`database_populate_default_data=never`): set both
+  settings in the deployment environment before the first startup and start
+  the application once:
 
-```properties
-bootstrap.super-admin.username=platform-admin@example.com
-bootstrap.super-admin.password=<strong-unique-password>
-```
+  ```properties
+  bootstrap.super-admin.username=platform-admin@example.com
+  bootstrap.super-admin.password=<strong-unique-password>
+  ```
 
-The application then creates the `SUPER_ADMIN` account inside the `Legacy
-organization`. The bootstrap is skipped when either setting is missing or a
-`SUPER_ADMIN` already exists, so the settings must be removed after the
-account has been created.
+  The application then creates the `SUPER_ADMIN` account inside the `Legacy
+  organization`. The bootstrap is skipped when either setting is missing or a
+  `SUPER_ADMIN` already exists, so the settings must be removed after the
+  account has been created.
 
-For an existing installation upgraded to 3.6.0, use the same settings once
-after the manual migration. See
+For an existing installation upgraded to 3.6.0, use the bootstrap settings
+above once after the manual migration (no default data is created in that
+case). See
 [Updating Versions: 3.5.0 to 3.6.0](./Updating-Versions#from-version-350-to-360).
 
 ### Step 2 — Log in with the platform administrator
