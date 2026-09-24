@@ -3,18 +3,15 @@
 Version 3.6.0 supports multiple independent organizations in one Kendo
 Tournament Manager installation. An organization is called a **tenant**.
 
-## Data isolation
+## What a tenant is
 
 Each tenant has its own users, clubs, participants, tournaments, teams,
-fights, results, statistics and uploaded images. Data is isolated by the
-backend: a user cannot read or modify records belonging to another tenant.
+fights, results, statistics and uploaded images. Everything the application
+creates belongs to exactly one tenant, and no tenant can read or modify
+another tenant's records.
 
 The same club name, participant ID card, tournament name or username can be
 used by different tenants when their tenant-local uniqueness rules allow it.
-
-The tenant is selected from the signed authentication token. Do not try to
-switch organization by editing browser storage, a URL parameter or a WebSocket
-topic; the backend rejects cross-tenant access.
 
 ## Roles
 
@@ -22,25 +19,158 @@ topic; the backend rejects cross-tenant access.
 They cannot view or administer other organizations.
 
 `SUPER_ADMIN` is the platform role. Only a `SUPER_ADMIN` can create, rename,
-activate or deactivate tenants from **Administration / Tenants**. Tenant
-administrators cannot assign the `SUPER_ADMIN` role.
+activate or deactivate tenants, and can delete a tenant's data. Tenant
+administrators cannot assign the `SUPER_ADMIN` role and never see other
+organizations. The `SUPER_ADMIN` account itself belongs to the `Legacy
+organization`, but it manages the platform, not that organization's data.
 
-## Tenant lifecycle
+## Creating your first organization (step by step)
 
-New tenants are created from **Administration / Tenants** by a
-`SUPER_ADMIN`. Create at least one tenant administrator in the new tenant
-before handing it over to the organization.
+### Step 1 — Provision the platform administrator
 
-Deactivating a tenant prevents new logins, rejects requests made with existing
-tokens and prevents new WebSocket subscriptions for that tenant. Existing data
-is retained so the tenant can be reactivated later.
+Tenants can only be created by a `SUPER_ADMIN`. In a fresh installation the
+default users (`admin@test.com`, `viewer@test.com`, `editor@test.com`) are
+regular tenant administrators of the `Legacy organization` and cannot create
+tenants, so the platform administrator must be provisioned first.
 
-## Login behavior
+Set both settings in the deployment environment before the first startup and
+start the application once:
 
-If the platform has one active tenant, its organization is selected
-automatically during login. If it has multiple active tenants, users choose
-their organization as part of the login process. The public login endpoint
-does not list all tenants.
+```properties
+bootstrap.super-admin.username=platform-admin@example.com
+bootstrap.super-admin.password=<strong-unique-password>
+```
+
+The application then creates the `SUPER_ADMIN` account inside the `Legacy
+organization`. The bootstrap is skipped when either setting is missing or a
+`SUPER_ADMIN` already exists, so the settings must be removed after the
+account has been created.
+
+For an existing installation upgraded to 3.6.0, use the same settings once
+after the manual migration. See
+[Updating Versions: 3.5.0 to 3.6.0](./Updating-Versions#from-version-350-to-360).
+
+### Step 2 — Log in with the platform administrator
+
+Use the credentials from Step 1 at the login screen. Because only one active
+tenant exists at this point (`Legacy organization`), it is selected
+automatically and no organization selector is shown.
+
+### Step 3 — Open Administration → Tenants
+
+In the main menu go to **Administration → Tenants** (URL
+`/administration/tenants`). This section is only visible to `SUPER_ADMIN`
+users; tenant administrators see a "no permission" message instead.
+
+### Step 4 — Fill in the creation form
+
+The screen has a **Create tenant** form with the following fields:
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| Tenant | Yes | Name of the new organization. It is shown in the login screen and must be unique among active tenants. |
+| Administrator username | Yes | Email of the first administrator of the new tenant. |
+| Password | Yes | Password of that administrator. It must contain at least one uppercase letter, one lowercase letter, one digit and be at least seven characters long. |
+| Name | No | First name of the administrator. |
+| Last name | No | Surname of the administrator. |
+
+Press **Create tenant**. If a tenant with the same name is already active, the
+creation is rejected.
+
+### Step 5 — What happens on creation
+
+Creating a tenant does two things at once:
+
+1. It creates the new organization.
+2. It creates the organization's **first `ADMIN` user** with the credentials
+   typed in the form.
+
+The backend performs both operations inside the new tenant, so the new
+administrator can log in immediately.
+
+### Step 6 — Hand the organization over
+
+Give the credentials from Step 4 to the new organization. Its administrator
+logs in normally, selects the newer organization and starts registering its
+own users (from **Registry → Users**), clubs, participants and tournaments.
+Everything created from that moment on belongs to their tenant only.
+
+Repeat Steps 3 to 5 for every additional organization you want to onboard.
+
+## Logging in
+
+### Single active tenant (auto-selection)
+
+If the platform has exactly one active tenant, the login screen contains no
+organization selector: the tenant is chosen automatically and the user only
+enters username and password.
+
+### Multiple active tenants (manual selection)
+
+If there is more than one active tenant, a tenant selector appears on the
+login screen. The selected organization is remembered by the browser and
+pre-selected on the next login, but it can be changed at any time.
+
+The selection is only relevant for the login request. All subsequent requests
+are authenticated with the tenant embedded in the token, so there is nothing
+to switch afterwards. Do not try to switch organization by editing browser
+storage, a URL parameter or a WebSocket topic; the backend rejects
+cross-tenant access.
+
+### No active tenant
+
+If no tenant is active, logging in is impossible until a `SUPER_ADMIN`
+activates an existing tenant or creates a new one.
+
+## Managing organizations
+
+From **Administration → Tenants**, `SUPER_ADMIN` users see a table with all
+tenants. Each row has an editable **Tenant** name, an **Active** checkbox and
+a **Save** button.
+
+### Renaming a tenant
+
+Edit the tenant name in the row and press **Save**. The active-tenant names
+shown in the login screen are updated immediately.
+
+### Deactivating a tenant
+
+Uncheck the **Active** box and press **Save**. Deactivation:
+
+- prevents new logins for that tenant,
+- rejects requests made with existing tokens,
+- prevents new WebSocket subscriptions for that tenant.
+
+Existing data is retained, so the tenant can be reactivated later by checking
+the box again and saving.
+
+### Deleting a tenant's data
+
+There is no mass-deletion button in the user interface. A `SUPER_ADMIN` can
+remove all data of an organization through the REST API:
+
+```
+DELETE /auth/tenants/{tenantId}/data
+```
+
+This removes every user, club, participant, tournament, team, fight, result,
+statistics and uploaded image of that tenant (including join tables), while
+**keeping the tenant registration** so the organization can be reused or
+reactivated. It never touches data of other tenants. This operation cannot be
+undone; use it only after a full backup.
+
+## REST API reference
+
+Tenant endpoints used by integrations and by the web frontend:
+
+| Method | Path | Auth | Description |
+|--------|------|------|-------------|
+| `POST` | `/auth/public/login` | none | Logs in; body `{username, password, tenant}`. The `tenant` is the organization name from the login screen. |
+| `GET` | `/auth/public/tenants` | none | Returns the organization name only when the platform has exactly one active tenant. |
+| `GET` | `/auth/tenants` | `SUPER_ADMIN` | Lists all tenants with id, name and active state. |
+| `POST` | `/auth/tenants` | `SUPER_ADMIN` | Creates a tenant and its first administrator. Body: `{tenant, username, password, name, lastname}`. |
+| `PATCH` | `/auth/tenants/{tenantId}` | `SUPER_ADMIN` | Renames or activates/deactivates a tenant. Body: `{name, active}`. |
+| `DELETE` | `/auth/tenants/{tenantId}/data` | `SUPER_ADMIN` | Deletes all data of a tenant but keeps the registration (see above). |
 
 ## Guest access and QR codes
 
