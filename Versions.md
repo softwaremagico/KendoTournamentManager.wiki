@@ -6,6 +6,7 @@ the [Updating Versions](./Updating-Versions) page.
 
 | Version | Description |
 | --- | --- |
+| v3.6.0 | Tenancy. |
 | v3.5.0 | New **Swiss** tournament mode; improved test coverage and SonarCloud metrics. |
 | v3.4.0 | Upgraded to Angular 21 and Java 25; improved test coverage. |
 | v3.3.0 | Disabled rows in locked tournaments; improved CSV team import; 'over' state handling. |
