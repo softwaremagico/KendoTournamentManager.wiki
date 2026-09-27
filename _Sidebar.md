@@ -26,7 +26,6 @@
 # [Extensive guide](./First-access)
 * [First access](./First-access)
 * [User management](./First-access#user-management)
-* [Tenancy and organizations](./Tenancy)
 
 * [Controls](./Controls)
 
