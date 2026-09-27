@@ -24,7 +24,7 @@ The selector is not shown when the user only has one available organization.
 
 An `ADMIN` or `SUPER_ADMIN` creates users for the organization currently selected in their session. New users are therefore initially associated with that organization and start there when they first log in.
 
-The same username may be assigned to accounts in several organizations. This makes that organization available from the profile menu after the user has authenticated.
+An account is global and can be assigned to several organizations. Its password, profile data and roles are stored once; only the account-to-organization memberships vary. Each assigned organization becomes available from the profile menu after the user has authenticated.
 
 ## Organization administration
 
@@ -36,7 +36,7 @@ Only `SUPER_ADMIN` users can manage organizations. Open **Administration -> Tena
 
 Deactivating a tenant prevents new logins and rejects requests made with existing tokens, but retains its data so it can be reactivated later.
 
-Deleting an organization permanently removes its users, tournaments, clubs, participants, fights, teams, statistics, images and every other organization-scoped record, then removes the tenant registration itself. This action cannot be undone; make a verified database backup first.
+Deleting an organization permanently removes its tournaments, clubs, participants, fights, teams, statistics, images and every other organization-scoped record, then removes the tenant registration itself. User memberships in that organization are removed. A global account that belongs to another organization is preserved; an account that belonged only to the deleted organization is removed. This action cannot be undone; make a verified database backup first.
 
 The reserved `Default` organization cannot be deleted.
 

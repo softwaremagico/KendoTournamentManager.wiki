@@ -20,14 +20,16 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 # From 3.5.x to 3.6.0
 
 Version 3.6.0 introduces tenancy. Existing data must be assigned to the initial `Default` organization before starting
-the new version. The migration also stores the last organization used by each account.
+the new version. User accounts become global: a user is stored once and its organization access is stored separately in
+the `user_tenants` relationship table. The migration also stores the last organization used by each account.
 
 > **Warning:** Stop the backend before running this migration and create a verified database backup. The MySQL script
 > changes keys and constraints and MySQL commits DDL statements implicitly.
 
 ## MySQL 8.0.29 or newer
 
-1. Obtain the script from the same Kendo Tournament Manager version that you will deploy:
+1. Obtain the script from the **same 3.6.0 release** that you will deploy. Do not use a script from a later branch or
+release:
 
 ```bash
 curl -LO https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-mysql.sql
@@ -44,8 +46,28 @@ backend if it does not.
 
 4. Start version 3.6.0 of the backend.
 
-The script creates the `Default` organization with ID `1`, assigns existing data to it, creates tenant-local uniqueness
-constraints and initializes `authenticated_users.last_tenant_id` from each user's organization.
+The script performs the following irreversible changes:
+
+- Creates or renames the reserved `Default` organization and verifies that its ID is `1`.
+- Adds `tenant_id` and tenant-local constraints to tournament data: clubs, participants, tournaments, teams, groups,
+  fights, scores, images, roles and related records.
+- Creates `user_tenants(authenticated_user_id, tenant_id)`. It assigns every existing user account to `Default`.
+- Keeps `authenticated_users` as a global account table. It does **not** add `tenant_id` to this table.
+- Adds `authenticated_users.last_tenant_id` and initializes it to `Default`.
+- Requires usernames to be globally unique, because one account can belong to several organizations.
+
+Before running the migration, check for duplicate usernames. If the query returns any row, resolve those duplicates
+before continuing:
+
+```sql
+SELECT username_hash, COUNT(*)
+FROM authenticated_users
+GROUP BY username_hash
+HAVING COUNT(*) > 1;
+```
+
+After the migration, a user can be assigned to additional organizations from **Administration -> Tenants** without
+duplicating its password, profile or roles.
 
 For PostgreSQL 14 or newer, use the equivalent
 [`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql)

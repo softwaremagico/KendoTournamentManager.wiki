@@ -3,7 +3,7 @@
 When you first log in, if you run Docker with the `database_populate_default_data` property set to `always`,
 a default admin user will be created.
 This user's email will be `admin@test.com`, and the password will be `asd123`.
-The admin user is the platform administrator (`SUPER_ADMIN`) of the `Legacy organization`. It has full administrative
+The admin user is the platform administrator (`SUPER_ADMIN`) of the `Default` organization. It has full administrative
 privileges: it can create new users and tenants (from **Administration → Tenants**).
 Remember to change these default credentials promptly for security reasons.
 
