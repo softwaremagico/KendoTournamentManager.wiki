@@ -14,6 +14,7 @@
 * [From 2.15.X to 2.16.0](./Updating-Versions#from-version-215x-to-2160)
 * [From 2.16.0 to 2.17.0](./Updating-Versions#from-version-2160-to-2170)
 * [From 3.4.0 to 3.5.0](./Updating-Versions#from-version-340-to-350)
+* [From 3.5.x to 3.6.0](./Updating-Versions#from-35x-to-360)
 
 # [Quick guide](./Quick-Guide)
 
@@ -23,6 +24,7 @@
 # [Extensive guide](./First-access)
 * [First access](./First-access)
 * [User management](./First-access#user-management)
+* [Tenancy and organizations](./Tenancy)
 
 * [Controls](./Controls)
 

@@ -14,8 +14,9 @@ However, if you prefer to have an encrypted database, you can set `database_popu
 configure the `database.encryption.key` with your desired value.
 By doing this, no pre-made initial data will be included during installation.
 Consequently, no default users or data will be generated automatically.
-In such a scenario, when you attempt to log in for the first time,
-you'll need to create a user using the provided username and password.
+In such a scenario, when you attempt to log in for the first time, enter the username and password you want to use.
+The application creates the first account as `SUPER_ADMIN` and creates the `Default` organization if no organization
+exists yet.
 For example:
 
 <img align="middle" src="./images/CreatingAdminUser.gif" width="800" alt="Creating the first user"> 
@@ -29,6 +30,9 @@ As an administrator, you can create additional users and assign them roles from 
 This is useful if multiple people need to manage tournaments or if you want to create a restricted operator account that
 can only observe scores.
 
+When tenancy is enabled, a new user is created in the organization currently selected by the administrator. See
+[Tenancy and organizations](./Tenancy) for switching organizations and organization administration.
+
 ### Changing your password
 
 Any logged-in user can change their own password by navigating to their profile (user icon in the top right corner)
@@ -40,6 +44,7 @@ digit, and be at least seven characters long.
 | Role | Description |
 |------|-------------|
 | `ADMIN` | Full access: manage users, clubs, participants, tournaments, scores, configuration, and locking |
+| `SUPER_ADMIN` | All `ADMIN` permissions, plus create, update and delete organizations from **Administration -> Tenants** |
 | `EDITOR` | Like ADMIN but cannot manage users, cannot edit locked tournaments, and cannot link QR codes to participants |
 | `VIEWER` | Read-only access to tournaments and scores; can use the timer, download PDFs, and view statistics |
 

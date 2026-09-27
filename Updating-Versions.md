@@ -17,6 +17,42 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 
 ---
 
+# From 3.5.x to 3.6.0
+
+Version 3.6.0 introduces tenancy. Existing data must be assigned to the initial `Default` organization before starting
+the new version. The migration also stores the last organization used by each account.
+
+> **Warning:** Stop the backend before running this migration and create a verified database backup. The MySQL script
+> changes keys and constraints and MySQL commits DDL statements implicitly.
+
+## MySQL 8.0.29 or newer
+
+1. Obtain the script from the same Kendo Tournament Manager version that you will deploy:
+
+```bash
+curl -LO https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-mysql.sql
+```
+
+2. Run it against the application database. Replace the values in angle brackets:
+
+```bash
+mysql --host=<host> --port=<port> --user=<user> --password <database> < 3.6.0-tenancy-mysql.sql
+```
+
+3. Confirm that the query printed by the script, `legacy_tenant_id_must_be_1`, returns `1`. Do not start the upgraded
+backend if it does not.
+
+4. Start version 3.6.0 of the backend.
+
+The script creates the `Default` organization with ID `1`, assigns existing data to it, creates tenant-local uniqueness
+constraints and initializes `authenticated_users.last_tenant_id` from each user's organization.
+
+For PostgreSQL 14 or newer, use the equivalent
+[`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql)
+script.
+
+See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow.
+
 # From 2.14.1 to 2.14.2
 
 Guidance for upgrading from version 2.14.1 to 2.14.2:
