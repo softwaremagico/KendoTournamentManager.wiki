@@ -7,6 +7,8 @@
 * [Creating custom Docker images](./Installation-using-docker)
 * [Downloading existing Docker images](./Installation-using-docker-hub)
 
+# [Versions](./Versions)
+
 # [Updating version](./Updating-Versions)
 
 * [From 2.14.1 to 2.14.2](./Updating-Versions#from-2141-to-2142)
@@ -89,6 +91,7 @@
 * [Guest Access](./Extra-Features#Guest-Access)
 * [Competitor Access](./Extra-Features#Competitor-Access)
 * [Referee Support](./Referee-Support)
+* [Tenancy](./Tenancy)
 
 # [Full Examples](./Full-Examples)
 * [League](./Full-Examples#League)
@@ -99,7 +102,9 @@
 # [Success Stories](./Success-Stories)
 * [21st Greek Championship](./Success-Stories#21-greek-championship)
 
-# [3r Party Licenses](./Third-Party-Tools)
+# [REST API Reference](./REST-API-Reference)
+
+# [Third-Party Licenses](./Third-Party-Tools)
 * [Backend](./Third-Party-Tools#backend)
 * [Frontend](./Third-Party-Tools#frontend)
 
