@@ -97,6 +97,7 @@
 * [League with a final match](./Full-Examples#League-with-a-final-match)
 * [Big tournament event](./Full-Examples#Big-tournament-event)
 * [Senbatsu](./Full-Examples#senbatsu)
+* [Swiss tournament](./Full-Examples#swiss-tournament-a-complete-three-round-event)
 
 # [Success Stories](./Success-Stories)
 * [21st Greek Championship](./Success-Stories#21-greek-championship)
