@@ -26,6 +26,8 @@ the `user_tenants` relationship table. The migration also stores the last organi
 > **Warning:** Stop the backend before running this migration and create a verified database backup. The MySQL script
 > changes keys and constraints and MySQL commits DDL statements implicitly.
 
+See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow.
+
 ## MySQL 8.0.29 or newer
 
 1. Obtain the script from the **same 3.6.0 release** that you will deploy. Do not use a script from a later branch or
@@ -69,11 +71,11 @@ HAVING COUNT(*) > 1;
 After the migration, a user can be assigned to additional organizations from **Administration -> Tenants** without
 duplicating its password, profile or roles.
 
+## PostgreSQL
+
 For PostgreSQL 14 or newer, use the equivalent
 [`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql)
 script.
-
-See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow.
 
 # From 2.14.1 to 2.14.2
 
