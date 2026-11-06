@@ -29,13 +29,8 @@ The following example shows a two-phase championship flow.
 ## Options
 
 Various options are available to further tailor the championship tournament.
-
-<p align="center">
-	<img src="./images/TournamentOptions.gif" width="800" alt="Tournament's options"> 
-</p>
-
-These options become accessible after saving the tournament initially.
-Therefore, one must create and subsequently edit the tournament to apply these changes.
+Select **Championship** in the main tournament form to display these options. Configure them before saving, or edit
+them later in the same form; no separate options dialog is needed.
 
 One such option is to `Generate the maximum number of matches`.
 When selected, it will produce a comprehensive league where every team competes against each other.

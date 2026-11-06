@@ -18,11 +18,12 @@ and it is scored as a win for pairing and ranking purposes.
 
 By default, the number of rounds is calculated automatically from the number of teams
 (using the smallest number of rounds that can cover all participants),
-but this can be overridden from the tournament options.
+but this can be overridden in the main tournament form.
 
 ## Options
 
-The Swiss format includes three configurable options:
+Select **Swiss System** in the main tournament form to show its three configurable options. Set them before saving the
+tournament, or update them later by editing it in the same form.
 
 1. **Number of rounds**
   You can explicitly define the number of rounds to be played.

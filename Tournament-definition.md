@@ -34,6 +34,10 @@ Please note, if the team size exceeds the match size, additional team members wi
 as [substitutes](./Tournament-execution#substitutes) and will not
 participate in fights unless their order is changed to allow them to compete.
 
+Tournament-specific options appear in this same form when you select a tournament type.
+Configure them before saving; the tournament is saved first, followed by its options.
+When editing a tournament, you can change its options in the same form without opening a separate dialog.
+
 ## Types of tournament
 
 A diverse array of tournament types is available for selection based on specific requirements.
@@ -176,9 +180,9 @@ No specific regulations are imposed here, allowing for flexibility in match arra
 
 See [Custom tournament details and options](./Tournament-Custom).
 
-## Tournament Options
+## Tournament-specific options
 
-Each tournament type has its own options page:
+Each tournament type has its own options, shown only when that type is selected:
 
 * [Championship details and options](./Tournament-Championship)
 * [League details and options](./Tournament-League)
