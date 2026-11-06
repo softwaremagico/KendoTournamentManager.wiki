@@ -36,7 +36,7 @@
 * [Tournament definition](./Tournament-definition)
    * [Tournament generation](./Tournament-definition#how-to-define-a-tournament)
      * [Types of tournaments](./Tournament-definition#types-of-tournament)
-       * [Tournament options](./Tournament-definition#tournament-options)
+       * [Tournament-specific options](./Tournament-definition#tournament-specific-options)
           * [Championship tournament](./Tournament-Championship)
           * [League tournament](./Tournament-League)
           * [Swiss tournament](./Tournament-Swiss)
@@ -51,7 +51,7 @@
      * [Substitutes](./Tournament-definition#substitutes)
 
 * [Matches generation](./Matches-generation)
-   * [Championship](./Matches-generation#championship)
+   * [Championship](./Matches-generation#championship-senshuken)
    * [League](./Matches-generation#league)
    * [Swiss System](./Matches-generation#swiss-system)
    * [Kachinuki](./Matches-generation#kachinuki)
@@ -80,15 +80,15 @@
    * [Club list](./Support-PDF-Files#Club-List)
    * [Team list](./Support-PDF-Files#Team-List)
    * [Group list](./Support-PDF-Files#Group-List)
-   * [Matches sheets](./Support-PDF-Files#Fights-Sheets)
-   * [Matches results](./Support-PDF-Files#Fights-Results)
+   * [Matches sheets](./Support-PDF-Files#matches-sheets)
+   * [Matches results](./Support-PDF-Files#matches-results)
    * [Rankings](./Support-PDF-Files#Ranking)
    * [Accreditation generation](./Support-PDF-Files#Accreditations)
    * [Publishing on a webpage](./Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage)
 
-# [Extra Features](./Extra-Features)
-* [Guest Access](./Extra-Features#Guest-Access)
-* [Competitor Access](./Extra-Features#Competitor-Access)
+# [Extra Features](./Extra-features)
+* [Guest Access](./Extra-features#Guest-Access)
+* [Competitor Access](./Extra-features#Competitor-Access)
 * [Referee Support](./Referee-Support)
 * [Tenancy](./Tenancy)
 
@@ -100,7 +100,7 @@
 * [Swiss tournament](./Full-Examples#swiss-tournament-a-complete-three-round-event)
 
 # [Success Stories](./Success-Stories)
-* [21st Greek Championship](./Success-Stories#21-greek-championship)
+* [21st Greek Championship](./Success-Stories#21st-greek-championship)
 
 # [REST API Reference](./REST-API-Reference)
 

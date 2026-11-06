@@ -63,7 +63,7 @@ The project is based on Hibernate for handling the connections to the database, 
 between different database providers.
 Currently, for development purposes, it is configured to use MySQL database (v5.7),
 and the configuration can be found on the
-file [application.properties](kendo-tournament-rest/src/main/resources/application.properties) file:
+file [application.properties](https://github.com/softwaremagico/KendoTournamentManager/blob/main/backend/kendo-tournament-rest/src/main/resources/application.properties):
 
 ```
 spring.kendo.datasource.driver-class-name=com.mysql.cj.jdbc.Driver

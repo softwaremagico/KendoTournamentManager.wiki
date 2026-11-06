@@ -81,24 +81,8 @@ See [League details and options](./Tournament-League).
 ### Swiss System
 
 In a Swiss-system tournament, teams are paired round by round according to their accumulated performance.
-Unlike elimination-based formats, no team is removed from the tournament after a loss.
-All teams continue playing until the configured number of rounds is completed.
-
-The system uses match points to group teams for the next round:
-
-* Win: 3 points
-* Draw: 1 point
-* Loss: 0 points
-
-When the number of teams is odd, one team receives a bye for that round.
-The bye is assigned, when possible, to the lowest-ranked team that has not yet received one,
-and it is scored as a win for pairing and ranking purposes.
-
-By default, the number of rounds is calculated automatically from the number of teams
-(using the smallest number of rounds that can cover all participants),
-but this can be overridden from the tournament options.
-
-See [Swiss details and options](./Tournament-Swiss).
+No team is eliminated after a loss; the tournament continues for the configured number of rounds.
+See [Swiss details, scoring, byes, and options](./Tournament-Swiss) for the full rules and examples.
 
 ### Kachinuki
 
@@ -178,11 +162,12 @@ See [Dethrone the King details and options](./Tournament-Dethrone-the-King).
 
 No specific regulations are imposed here, allowing for flexibility in match arrangements according to preferences.
 
-See [Custom tournament details and options](./Tournament-Custom).
+See [Custom tournament details](./Tournament-Custom).
 
 ## Tournament-specific options
 
-Each tournament type has its own options, shown only when that type is selected:
+Where a tournament type has configurable properties, its fields appear in the main tournament form when that type is
+selected. Configure them before saving or edit them later in the same form. For details, see:
 
 * [Championship details and options](./Tournament-Championship)
 * [League details and options](./Tournament-League)
@@ -191,7 +176,7 @@ Each tournament type has its own options, shown only when that type is selected:
 * [Loop details and options](./Tournament-Loop)
 * [Senbatsu details and options](./Tournament-Senbatsu)
 * [Dethrone the King details and options](./Tournament-Dethrone-the-King)
-* [Custom tournament details and options](./Tournament-Custom)
+* [Custom tournament details](./Tournament-Custom)
 
 # Scoring Rules
 
@@ -388,7 +373,7 @@ their respective roles.
 You can also filter by name, last name, or club to locate a specific participant.
 
 Roles such as Referee, Press, Volunteer, and Organizer are solely used when creating tournament lists and
-[accreditations](./Support-Sheets#Accreditations);
+[accreditations](./Support-PDF-Files#Accreditations);
 they do not impact the actual tournament within the application.
 
 ## Fights and Time estimation

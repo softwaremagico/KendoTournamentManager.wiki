@@ -77,5 +77,8 @@ later phases while remaining teams continue to be sorted.
 
 ## Options
 
+Select **Dethrone the King** in the main tournament form to show its tournament-specific properties. Configure them
+before saving, or change them later by editing the tournament in the same form.
+
 When a draw occurs, you have the option to disqualify either the last team that entered the shiaijo or the first one.
 However, unlike the Kachinuki option, there must always be a declared winner.

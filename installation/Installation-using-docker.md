@@ -20,7 +20,7 @@ websocket_protocol=https
 
 Use a `https` protocol as the system will automatically generate a certificate for you.
 For additional details, please visit [Let's Encrypt](https://letsencrypt.org) and
-section [Using REVERSE PROXY and Generating SSL](./Installation-using-docker#using-reverse-proxy-and-generating-ssl-certificates-for-the-first-time).
+section [Using reverse proxy and SSL certificates](./Installation-using-docker#using-reverse-proxy-and-ssl-certificates).
 
 The reverse proxy uses the SSL port, which is the default port for the HTTPS protocol. Therefore, you can access the tool through your domain using
 `https://<your-domain>/`

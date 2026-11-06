@@ -32,7 +32,7 @@ offers more detailed statistics for each participant.
 After all matches have concluded,
 the [rankings](./Support-PDF-Files#Ranking) will be
 revealed, showcasing the winner or
-how [tie](./Tournament-execution#draw-resolution) can be
+how [ties](./Tournament-execution#draw-resolution) can be
 settled following standard Kendo procedures.
 
 Consider posting the tournament outcomes on
@@ -40,7 +40,7 @@ your [website](./Support-PDF-Files#Publishing-your-tournament's-results-on-a-Web
 Over time, your webpage will become a repository of all previous tournaments organized by your club.
 
 Please be reminded that it is possible to furnish each participant with
-a [QR code](./Extra-Features#Competitor-Access) for the
+a [QR code](./Extra-features#Competitor-Access) for the
 purpose of monitoring their respective statistics.
 
 # League with a final match
@@ -109,7 +109,7 @@ any [new participant](./Adding-participants).
 Since the minimum participant data was requested in the email, you should possess all necessary information to create a
 new participant profile within the system.
 It is essential to verify that the participant is not already present in the system by utilizing
-the [filter](./Controls#Filter) function for search
+the [filter](./Controls#filtering) function for search
 purposes.
 
 The team composition provided by the clubs indicates the participants who will be competing.
@@ -174,7 +174,7 @@ scheduled.
 
 It is advisable to have a manual timer as a backup along with any additional tools used during tournaments.
 You can create
-blank [Match Lists](./Support-PDF-Files#Fights-Sheets) in
+blank [Match Lists](./Support-PDF-Files#matches-sheets) in
 PDF format for manual tracking using a pen.
 Access to a printer is necessary as winners from previous levels will populate each subsequent championship tier.
 
@@ -187,12 +187,12 @@ For additional information, please refer to the section [Referee Support](./Refe
 
 While a kendo tournament can be quite captivating, it may present challenges for spectators to follow.
 To facilitate the audience in keeping abreast of the scores, you have the option to share
-a [QR Code](./Extra-Features#Guest-Access) which grants
+a [QR Code](./Extra-features#Guest-Access) which grants
 access to the scoring system.
 Kindly download it as a PDF file and make it available in close proximity to the terrace area.
 
 Following the conclusion of the tournament, you have the option to release
-the [Match Lists](./Support-PDF-Files#Fights-Sheets)
+the [Match Lists](./Support-PDF-Files#matches-sheets)
 containing all scores for reference purposes.
 This allows interested parties, such as the audience, to access and track the final result of the event if desired.
 
@@ -212,7 +212,9 @@ Each team contains one competitor, so a team fight consists of one duel.
 
 Register any missing clubs and participants, create a tournament with **Swiss
 System**, team size **1**, the desired duel duration and available shiaijos, then
-assign these participants the **Competitor** role and create their teams:
+configure the Swiss properties in the same form. Set the round count, tie-break
+rule, and repeated-pairing preference there; assign these participants the
+**Competitor** role and create their teams:
 
 | Team | Competitor (surname, given name) |
 |------|----------------------------------|
@@ -228,7 +230,7 @@ assign these participants the **Competitor** role and create their teams:
 Keep these team names when following the example. Automatic individual-team naming
 may use the competitor's name; rename those teams if necessary.
 
-Select **3 rounds**, **Buchholz** as the principal tie-break, and **Avoid repeated
+Use **3 rounds**, **Buchholz** as the principal tie-break, and **Avoid repeated
 pairings**. Swiss match points are **3 for a win, 1 for a draw, and 0 for a loss**;
 they determine pairing and ranking, separately from the recorded ippon statistics.
 Swiss uses the Custom scoring configuration: review its values before starting.

@@ -47,14 +47,11 @@ If turned off, it means that each team participates in a maximum of two matches:
 For instance, if there are three teams in the first pool, each team plays two matches;
 while in the second pool with only two teams, one match suffices.
 
-To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, modify this setting in the
-tournament edition window.
+To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, select **Championship** in
+the main tournament form and change the `Generate the maximum number of matches` option. The field appears with the
+tournament's other properties when that type is selected; it can also be changed by editing the tournament.
 For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
 bracket.
-
-<p align="center">
-	<img src="./images/TournamentMaximumFights.png" width="800" alt="Match generation"> 
-</p>
 
 In an instance where there are four teams in the first pool and `maximize` option is enabled, six matches will be
 generated.
@@ -182,8 +179,8 @@ By default, repeated pairings are prevented.
 If this rule is enabled and no valid full pairing can be produced, the system automatically allows repeated pairings
 for that round to ensure progress.
 
-The final ranking is based on Swiss points (win = 3, draw = 1), and ties are resolved using the selected tie-break
-rule from tournament options.
+The final ranking is based on Swiss points (win = 3, draw = 1), and ties are resolved using the tie-break rule selected
+in the Swiss properties of the main tournament form.
 
 # Kachinuki
 

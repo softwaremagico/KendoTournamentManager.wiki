@@ -7,4 +7,5 @@ It is intended for formats not covered by predefined tournament types.
 
 ## Options
 
-Please note that no alternative options are provided for this particular tournament format.
+This format has no tournament-specific properties, so selecting **Custom** does not show additional fields in the
+main tournament form.

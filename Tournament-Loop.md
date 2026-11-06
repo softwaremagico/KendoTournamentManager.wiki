@@ -29,11 +29,8 @@ allowed in loop mode.
 
 ## Options
 
-To expedite the tournament proceedings and prevent duplicated matches between teams that have already competed against
-each other, there is an option available where competitors engage in consecutive fights without breaks based on their
-previous matchups.
-For instance, in a tournament with eight competitors present, the first competitor would participate
-in seven consecutive fights initially without rest.
-Subsequently, the second competitor would engage in six fights sequentially (having already faced off against the first
-competitor), while the third competitor would partake in five
-successive matches (having contested against both the first and second competitors), and so forth.
+Select **Loop** in the main tournament form to show its tournament-specific properties. Configure them before saving,
+or change them later by editing the tournament in the same form.
+
+The **Avoid duplicated matches** option controls whether each pair of teams fights once or can meet again in the
+reverse order. When enabled, each pair is scheduled once; when disabled, both ordered matchups may be generated.

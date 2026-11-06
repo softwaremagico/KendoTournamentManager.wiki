@@ -22,6 +22,9 @@ This sequence contains the 6 required matches for 4 teams.
 
 ## Options
 
+Select **League** in the main tournament form to show its tournament-specific properties. Configure them before saving,
+or change them later by editing the tournament in the same form.
+
 The initial team to be selected for the match will be the first one out.
 In a league consisting of three teams, if this option is not chosen, the matches will proceed in the following sequence:
 team1 vs. team2, team3 vs. team2, and team3 vs. team1, with team2 remaining after the initial match.

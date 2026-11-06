@@ -30,6 +30,9 @@ Final winner: **Team 5**.
 
 ## Options
 
+Select **Senbatsu** in the main tournament form to show its tournament-specific properties. Configure them before
+saving, or change them later by editing the tournament in the same form.
+
 The sole customizable feature available in this tournament is the "Challenge distance."
 This refers to the maximum distance from which a challenger can select an opponent.
 In other words, a challenger may only challenge a competitor who is within this specified distance on the ranking

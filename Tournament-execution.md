@@ -107,9 +107,10 @@ be displayed.
 
 Please, check [this section](./Multiples-Shiaijos).
 
-# Tie resolution (Daihyōsen)
+# Draw resolution
 
-In certain tournaments, such as leagues or championships, determining a clear winner is essential.
+In certain tournaments, such as leagues or championships, determining a clear winner is essential. This additional fight
+is called **daihyōsen**.
 When two teams share the same ranking and hold the top position in a league or championship pool, an additional match
 must be arranged to determine the ultimate victor.
 
@@ -120,7 +121,7 @@ any ties that may exist will be provided.
 	<img src="./images/Undraw.gif" width="800" alt="Undraw"> 
 </p>
 
-Each participating team selects one representative to compete in a match that determines the winning team, referred to as **daihyōsen**.
+Each participating team selects one representative to compete in the deciding match.
 The daihyōsen is a single-point contest, where the first competitor to score a point is declared the winner, and there is no time limit imposed.
 Sometimes this is also called *Golden Point*.
 

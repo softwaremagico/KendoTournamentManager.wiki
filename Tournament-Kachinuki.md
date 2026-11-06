@@ -21,6 +21,9 @@ resolved using the configured draw policy.
 
 ## Options
 
+Select **Kachinuki** in the main tournament form to show its tournament-specific properties. Configure them before
+saving, or change them later by editing the tournament in the same form.
+
 In case of a draw during a match, the resolution can be determined by selecting an option specifying how it should be
 resolved. By default, both teams are disqualified; however, you have the choice to decide whether the king stays on the
 shiaijo or if the last team takes their place.

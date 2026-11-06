@@ -24,7 +24,7 @@ jwt.secret=<<a-secret>>
 This example assumes a connection to a MySQL server. If you are using a different setup, please consult the relevant
 section [Using a different database engine](./Installation-using-docker#using-a-different-database-engine)
 and
-section [Adding a database from docker](./Installation-using-docker#adding-a-database-from-docker)
+section [Adding a database using Docker](./Installation-using-docker-hub#adding-a-database-using-docker)
 
 Additionally, you may include optional properties such as:
 
