@@ -37,9 +37,8 @@ to a new major version is a different operation.
 
 ## Automated migration (Docker deployments)
 
-The repository includes [`docker/scripts/migrate-database.sh`](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/scripts/migrate-database.sh)
-(in [PR #744](https://github.com/softwaremagico/KendoTournamentManager/pull/744)). Update the Compose files to the new
-image tags first, then run:
+The repository includes [`docker/scripts/migrate-database.sh`](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/scripts/migrate-database.sh).
+Update the Compose files to the new image tags first, then run:
 
 ```bash
 cd KendoTournamentManager
