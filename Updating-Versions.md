@@ -17,135 +17,6 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 
 ---
 
-# Database engine major-version upgrade
-
-The current images are **PostgreSQL 19.0** (the default in the Compose stack) and **MySQL 9.7.4 LTS**. Upgrading the
-*application* version is covered by `docker-compose pull && docker-compose up -d` above. Upgrading the *database engine*
-to a new major version is a different operation.
-
-> **Warning:** Changing the image tag alone does **not** convert the data files. PostgreSQL changes its on-disk format
-> between major versions, and MySQL cannot jump from 8.0 directly to 9.7 LTS. Use a logical dump/restore into a fresh
-> volume and keep the old volume until the upgraded application has been verified.
-
-## Before you start
-
-- Take a verified backup of the database **and** of the Docker volume.
-- Stop the backend (and the frontend/reverse proxy) so no writes happen during the copy.
-- Make sure there is enough free disk space for the dump plus a copy of the volume.
-- Note the values of `database_name`, `database_user` and `database_password` from `.env`.
-- Read the rollback steps below. Do not delete the old volume or the backups until everything works.
-
-## Automated migration (Docker deployments)
-
-The repository includes [`docker/scripts/migrate-database.sh`](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/scripts/migrate-database.sh).
-Update the Compose files to the new image tags first, then run:
-
-```bash
-cd KendoTournamentManager
-./docker/scripts/migrate-database.sh \
-  --compose-file docker/docker-compose.yml \
-  --env-file docker/.env
-```
-
-The script stops the application, dumps the old database, saves a `*.volume.tar.gz` physical backup, recreates the volume
-with the new image, restores the dump, checks the table count and leaves the application stopped. Backups are written to
-`.db-backups/` by default.
-
-Useful options: `--backup-dir DIR`, `--source-image IMAGE` (for example `postgres:16` or `mysql:8.0.46`),
-`--source-volume NAME` and `--yes` to skip the confirmation prompt.
-
-When it finishes, start the stack again:
-
-```bash
-docker compose --env-file docker/.env -f docker/docker-compose.yml up -d
-```
-
-## Manual migration: PostgreSQL 14 → 19
-
-1. Stop the application and the old database container.
-2. Dump every database, role and tablespace with the tools of the new version (replace the placeholders with your
-   network and credentials):
-
-```bash
-docker run --rm --network <compose-network> -e PGPASSWORD=<database-password> postgres:19.0 \
-  pg_dumpall -h kendo-tournament-database -U <database-user> > db-backup.sql
-```
-
-3. Back up the old volume physically:
-
-```bash
-docker run --rm -v <old-volume>:/volume:ro -v "$PWD":/backup alpine:3.22 \
-  tar czf /backup/postgres-volume.tar.gz -C /volume .
-```
-
-4. Remove the old container and volume, then start `postgres:19.0`. **PostgreSQL 18+ changed the data directory**, so the
-   volume must be mounted at `/var/lib/postgresql` (not `/var/lib/postgresql/data`). The Compose files in this repository
-   already use the new path.
-
-```bash
-docker volume rm <old-volume>
-docker compose --env-file docker/.env -f docker/docker-compose.yml up -d kendo-tournament-database
-```
-
-5. Restore the dump and refresh the planner statistics:
-
-```bash
-docker exec -i -e PGPASSWORD=<database-password> kendo-tournament-database \
-  psql -U <database-user> -d postgres -f - < db-backup.sql
-docker exec -e PGPASSWORD=<database-password> kendo-tournament-database \
-  vacuumdb -U <database-user> -d <database-name> --analyze
-```
-
-   Errors such as `database already exists` for objects created by the image initialization are harmless; `psql`
-   continues unless `ON_ERROR_STOP` is set.
-
-6. Compare the number of tables in `<database-name>` with the old database before starting the backend.
-
-## Manual migration: MySQL 8.4 → 9.7 LTS (and 8.0 → 9.7)
-
-1. Stop the application, then dump the application database:
-
-```bash
-docker exec -e MYSQL_PWD=<database-password> kendo-tournament-database \
-  mysqldump -u <database-user> --databases <database-name> --single-transaction \
-  --set-gtid-purged=OFF --no-tablespaces > db-backup.sql
-```
-
-2. If the source is **MySQL 8.0**, restore this dump into a temporary `mysql:8.4.13` instance first, dump it again, and
-   use that second dump for the final restore. MySQL 8.0 → 9.7 LTS is not a supported upgrade path.
-
-3. Back up the old volume, remove the old container and volume, then start `mysql:9.7.4` with a fresh volume mounted at
-   `/var/lib/mysql`.
-
-4. Restore the dump and verify:
-
-```bash
-docker exec -i -e MYSQL_PWD=<database-password> kendo-tournament-database \
-  mysql -u root < db-backup.sql
-docker exec -e MYSQL_PWD=<database-password> kendo-tournament-database \
-  mysql -u root -N -B -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='<database-name>';"
-```
-
-> **Note:** `mysql_native_password` was removed in MySQL 9.x. Make sure application accounts use
-> `caching_sha2_password` before upgrading.
-
-## Rollback
-
-If the upgrade fails, keep the backups and:
-
-1. Restore the previous Compose file.
-2. Remove the recreated volume, create it again, and extract the `*.volume.tar.gz` backup into it:
-
-```bash
-docker volume rm <volume>
-docker volume create <volume>
-docker run --rm -v <volume>:/volume -v "$PWD":/backup alpine:3.22 \
-  tar xzf /backup/postgres-volume.tar.gz -C /volume
-```
-
-3. Start the stack with the old image tag and verify the application before deleting any backup.
-
----
 
 # From 3.5.x to 3.6.0
 
@@ -206,6 +77,141 @@ duplicating its password, profile or roles.
 For PostgreSQL 14 or newer, use the equivalent
 [`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql)
 script.
+
+# From 3.6.0 to 3.7.0
+
+Version 3.7.0 updates the Docker database images to **PostgreSQL 19.0** (default) and **MySQL 9.7.4 LTS**. The
+application schema is still applied automatically by Hibernate `ddl-auto=update`; upgrading the database engine
+itself is a separate manual step described below.
+
+## Database engine major-version upgrade
+
+Changing the image tag alone does **not** migrate an existing database. Hibernate only updates the application schema;
+the database engine itself must be migrated explicitly as described below.
+
+> **Warning:** Changing the image tag alone does **not** convert the data files. PostgreSQL changes its on-disk format
+> between major versions, and MySQL cannot jump from 8.0 directly to 9.7 LTS. Use a logical dump/restore into a fresh
+> volume and keep the old volume until the upgraded application has been verified.
+
+### Before you start
+
+- Take a verified backup of the database **and** of the Docker volume.
+- Stop the backend (and the frontend/reverse proxy) so no writes happen during the copy.
+- Make sure there is enough free disk space for the dump plus a copy of the volume.
+- Note the values of `database_name`, `database_user` and `database_password` from `.env`.
+- Read the rollback steps below. Do not delete the old volume or the backups until everything works.
+
+### Automated migration (Docker deployments)
+
+The repository includes [`docker/scripts/migrate-database.sh`](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/scripts/migrate-database.sh).
+Update the Compose files to the new image tags first, then run:
+
+```bash
+cd KendoTournamentManager
+./docker/scripts/migrate-database.sh \
+  --compose-file docker/docker-compose.yml \
+  --env-file docker/.env
+```
+
+The script stops the application, dumps the old database, saves a `*.volume.tar.gz` physical backup, recreates the volume
+with the new image, restores the dump, checks the table count and leaves the application stopped. Backups are written to
+`.db-backups/` by default.
+
+Useful options: `--backup-dir DIR`, `--source-image IMAGE` (for example `postgres:16` or `mysql:8.0.46`),
+`--source-volume NAME` and `--yes` to skip the confirmation prompt.
+
+When it finishes, start the stack again:
+
+```bash
+docker compose --env-file docker/.env -f docker/docker-compose.yml up -d
+```
+
+### Manual migration: PostgreSQL 14 → 19
+
+1. Stop the application and the old database container.
+2. Dump every database, role and tablespace with the tools of the new version (replace the placeholders with your
+   network and credentials):
+
+```bash
+docker run --rm --network <compose-network> -e PGPASSWORD=<database-password> postgres:19.0 \
+  pg_dumpall -h kendo-tournament-database -U <database-user> > db-backup.sql
+```
+
+3. Back up the old volume physically:
+
+```bash
+docker run --rm -v <old-volume>:/volume:ro -v "$PWD":/backup alpine:3.22 \
+  tar czf /backup/postgres-volume.tar.gz -C /volume .
+```
+
+4. Remove the old container and volume, then start `postgres:19.0`. **PostgreSQL 18+ changed the data directory**, so the
+   volume must be mounted at `/var/lib/postgresql` (not `/var/lib/postgresql/data`). The Compose files in this repository
+   already use the new path.
+
+```bash
+docker volume rm <old-volume>
+docker compose --env-file docker/.env -f docker/docker-compose.yml up -d kendo-tournament-database
+```
+
+5. Restore the dump and refresh the planner statistics:
+
+```bash
+docker exec -i -e PGPASSWORD=<database-password> kendo-tournament-database \
+  psql -U <database-user> -d postgres -f - < db-backup.sql
+docker exec -e PGPASSWORD=<database-password> kendo-tournament-database \
+  vacuumdb -U <database-user> -d <database-name> --analyze
+```
+
+   Errors such as `database already exists` for objects created by the image initialization are harmless; `psql`
+   continues unless `ON_ERROR_STOP` is set.
+
+6. Compare the number of tables in `<database-name>` with the old database before starting the backend.
+
+### Manual migration: MySQL 8.4 → 9.7 LTS (and 8.0 → 9.7)
+
+1. Stop the application, then dump the application database:
+
+```bash
+docker exec -e MYSQL_PWD=<database-password> kendo-tournament-database \
+  mysqldump -u <database-user> --databases <database-name> --single-transaction \
+  --set-gtid-purged=OFF --no-tablespaces > db-backup.sql
+```
+
+2. If the source is **MySQL 8.0**, restore this dump into a temporary `mysql:8.4.13` instance first, dump it again, and
+   use that second dump for the final restore. MySQL 8.0 → 9.7 LTS is not a supported upgrade path.
+
+3. Back up the old volume, remove the old container and volume, then start `mysql:9.7.4` with a fresh volume mounted at
+   `/var/lib/mysql`.
+
+4. Restore the dump and verify:
+
+```bash
+docker exec -i -e MYSQL_PWD=<database-password> kendo-tournament-database \
+  mysql -u root < db-backup.sql
+docker exec -e MYSQL_PWD=<database-password> kendo-tournament-database \
+  mysql -u root -N -B -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='<database-name>';"
+```
+
+> **Note:** `mysql_native_password` was removed in MySQL 9.x. Make sure application accounts use
+> `caching_sha2_password` before upgrading.
+
+### Rollback
+
+If the upgrade fails, keep the backups and:
+
+1. Restore the previous Compose file.
+2. Remove the recreated volume, create it again, and extract the `*.volume.tar.gz` backup into it:
+
+```bash
+docker volume rm <volume>
+docker volume create <volume>
+docker run --rm -v <volume>:/volume -v "$PWD":/backup alpine:3.22 \
+  tar xzf /backup/postgres-volume.tar.gz -C /volume
+```
+
+3. Start the stack with the old image tag and verify the application before deleting any backup.
+
+---
 
 # From 2.14.1 to 2.14.2
 
