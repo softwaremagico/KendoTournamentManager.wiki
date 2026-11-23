@@ -345,9 +345,10 @@ At a tournament, there are four images that can be personalized:
    participants.
 4. Banner: A small space where you can showcase logos from sponsors. This image also appears on each accreditation.
 
-To customize these images, access the tournament settings and click on the `Images` button that is inside the edition
-window from a tournament.
-Choose the specific option you wish to modify.
+To customize these images, select the tournament in the tournaments table and click the `Camera` icon in the table toolbar.
+This icon is disabled until exactly one tournament is selected, so you can set the images right after creating the tournament
+without opening its edition window first. The `Images` button inside the tournament edition window remains available as an
+alternative. Choose the specific option you wish to modify.
 
 <p align="center">
 	<img src="./images/TournamentPictures.png" width="800" alt="Tournament pictures"> 
