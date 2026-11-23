@@ -34,7 +34,7 @@ from any static web server (Apache, Nginx, etc.). See the
 
 ### Which database engines are supported?
 
-The default setup uses **PostgreSQL 19**. **MySQL 9.7 LTS** is also fully supported and its JDBC driver is bundled in
+The default Docker setup uses **PostgreSQL 19**. **MySQL 9.7 LTS** is the standalone default and is also fully supported; its JDBC driver is bundled in
 the Docker images. Other Hibernate-compatible engines (Oracle, H2, HSQLDB) can be used by adding the appropriate JDBC
 driver JAR to the backend. See
 [Database engine major-version upgrade](./Updating-Versions#database-engine-major-version-upgrade) before changing the
