@@ -12,14 +12,16 @@ server.port=8080
 server.schema=https
 server.domain=<<machine-domain>>
 spring.kendo.datasource.platform=mysql
-spring.usermanager.datasource.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
-spring.usermanager.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.kendo.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 spring.kendo.datasource.jdbc-url=jdbc:mysql://<<container-server>>:3306/kendotournament?useSSL=false&autoReconnect=true
 spring.kendo.datasource.username=<<database-user>>
 spring.kendo.datasource.password=<<database-password>>
 database.encryption.key=<<key>>
 jwt.secret=<<a-secret>>
 ```
+
+The Hibernate dialect is resolved automatically from `spring.kendo.datasource.platform`. Only set
+`spring.kendo.datasource.hibernate.dialect` explicitly when using a custom dialect.
 
 This example assumes a connection to a MySQL server. If you are using a different setup, please consult the relevant
 section [Using a different database engine](./Installation-using-docker#using-a-different-database-engine)

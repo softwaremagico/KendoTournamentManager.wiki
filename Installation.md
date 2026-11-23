@@ -33,6 +33,6 @@ To quickly test whether the application suits your requirements:
 | CPU | 1 core (Raspberry Pi 3 or equivalent) |
 | RAM | 1 GB |
 | Disk | 2 GB (plus database growth) |
-| Java (standalone) | JRE 17 or higher |
+| Java (standalone) | JRE 25 or higher |
 | Docker | 20.10 or higher |
 | Database | MySQL 9.7 LTS or PostgreSQL 19 |

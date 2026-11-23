@@ -7,7 +7,7 @@ For the frontend, you can use any web server you are familiar with (Apache, Ngin
 Simply uncompress the file kendo-tournament-frontend.zip on the server as a standard web page.
 
 The backend is released as a standalone JAR file.
-Java JRE 17 or superior is needed to run this application.
+Java JRE 25 or superior is needed to run this application.
 And can be executed manually by typing the next command:
 
 ```
@@ -61,18 +61,20 @@ jwt.secret=anotherpassword
 
 The project is based on Hibernate for handling the connections to the database, that means that you can switch
 between different database providers.
-Currently, for development purposes, it is configured to use MySQL database (v5.7),
+Currently, for development purposes, it is configured to use MySQL 9.7 LTS,
 and the configuration can be found on the
 file [application.properties](https://github.com/softwaremagico/KendoTournamentManager/blob/main/backend/kendo-tournament-rest/src/main/resources/application.properties):
 
 ```
 spring.kendo.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
 spring.kendo.datasource.platform=mysql
 spring.kendo.datasource.jdbc-url=jdbc:mysql://localhost:3306/kendotournament?useSSL=false&autoReconnect=true
 spring.kendo.datasource.username=user
 spring.kendo.datasource.password=asd123
 ```
+
+The Hibernate dialect is resolved automatically from `spring.kendo.datasource.platform`. Only set
+`spring.kendo.datasource.hibernate.dialect` explicitly when using a custom dialect.
 
 Update the configuration according to your needs. If you want to use a different database provider, remember to include
 the corresponding `jar` dependency into the project or copy the `jar` into your server manually. If you have no
