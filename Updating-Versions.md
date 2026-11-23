@@ -86,12 +86,10 @@ itself is a separate manual step described below.
 
 ## Database engine major-version upgrade
 
-Changing the image tag alone does **not** migrate an existing database. Hibernate only updates the application schema;
-the database engine itself must be migrated explicitly as described below.
-
-> **Warning:** Changing the image tag alone does **not** convert the data files. PostgreSQL changes its on-disk format
-> between major versions, and MySQL cannot jump from 8.0 directly to 9.7 LTS. Use a logical dump/restore into a fresh
-> volume and keep the old volume until the upgraded application has been verified.
+> **Warning:** Changing the image tag alone does **not** migrate an existing database or convert its data files.
+> Hibernate only updates the application schema. PostgreSQL changes its on-disk format between major versions, and MySQL
+> cannot jump from 8.0 directly to 9.7 LTS. Use a logical dump/restore into a fresh volume and keep the old volume until
+> the upgraded application has been verified.
 
 ### Before you start
 
