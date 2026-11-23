@@ -11,6 +11,7 @@
 
 # [Updating version](./Updating-Versions)
 
+* [Database engine major-version upgrade](./Updating-Versions#database-engine-major-version-upgrade)
 * [From 2.14.1 to 2.14.2](./Updating-Versions#from-2141-to-2142)
 * [From 2.14.X to 2.15.0](./Updating-Versions#from-214x-to-2150)
 * [From 2.15.X to 2.16.0](./Updating-Versions#from-version-215x-to-2160)

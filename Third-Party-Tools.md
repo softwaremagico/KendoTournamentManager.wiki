@@ -60,5 +60,5 @@ The project includes a Docker-based deployment stack with the following third-pa
 
 * [Traefik](https://traefik.io/traefik/) (Docker service `kendo-tournament-rproxy`): Reverse proxy, TLS termination, and routing. (MIT License).
 
-* [PostgreSQL](https://www.postgresql.org) (`14`, Docker image `postgres:14`): Default relational database for deployed environments. (PostgreSQL License).
+* [PostgreSQL](https://www.postgresql.org) (`19.0`, Docker image `postgres:19.0`): Default relational database for deployed environments. (PostgreSQL License).
 

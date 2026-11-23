@@ -81,7 +81,7 @@ docker run \
 -e "MYSQL_DATABASE=kendotournament" \
 -e "MYSQL_USER=<<database-user>>" \
 -e "MYSQL_PASSWORD=<<database-password>>" \
--d mysql:8.4.6
+-d mysql:9.7.4
 ```
 
 The backend image currently includes clients for PostgreSQL and MySQL. For other database engines, you will need to add the appropriate Maven dependencies.

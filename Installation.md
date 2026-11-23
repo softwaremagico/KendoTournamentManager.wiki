@@ -35,4 +35,4 @@ To quickly test whether the application suits your requirements:
 | Disk | 2 GB (plus database growth) |
 | Java (standalone) | JRE 17 or higher |
 | Docker | 20.10 or higher |
-| Database | MySQL 8 or PostgreSQL 14 |
+| Database | MySQL 9.7 LTS or PostgreSQL 19 |
