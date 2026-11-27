@@ -27,7 +27,9 @@ the `user_tenants` relationship table. The migration also stores the last organi
 > **Warning:** Stop the backend before running this migration and create a verified database backup. The MySQL script
 > changes keys and constraints and MySQL commits DDL statements implicitly.
 
-See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow.
+See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow. The scripts also create the
+non-unique query indexes described in [Database indexes](./Database-indexes) without changing the tenant-local
+uniqueness constraints.
 
 ## MySQL 8.0.29 or newer
 
