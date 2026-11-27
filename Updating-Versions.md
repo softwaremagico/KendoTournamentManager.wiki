@@ -27,9 +27,7 @@ the `user_tenants` relationship table. The migration also stores the last organi
 > **Warning:** Stop the backend before running this migration and create a verified database backup. The MySQL script
 > changes keys and constraints and MySQL commits DDL statements implicitly.
 
-See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow. The scripts also create the
-non-unique query indexes described in [Database indexes](./Database-indexes) without changing the tenant-local
-uniqueness constraints.
+See [Tenancy and organizations](./Tenancy) for the user-facing organization workflow.
 
 ## MySQL 8.0.29 or newer
 
@@ -85,6 +83,32 @@ script.
 Version 3.7.0 updates the Docker database images to **PostgreSQL 19.0** (default) and **MySQL 9.7.4 LTS**. The
 application schema is still applied automatically by Hibernate `ddl-auto=update`; upgrading the database engine
 itself is a separate manual step described below.
+
+## Index update script
+
+```sql
+-- PostgreSQL
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_duels_by_fight_duel ON duels_by_fight (duel_id);
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_roles_tenant_tournament_type ON roles (tenant_id, tournament, role_type);
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_tournament_groups_tenant_level_index
+    ON tournament_groups (tenant_id, tournament, group_level, group_index);
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_fights_tenant_tournament_shiaijo ON fights (tenant_id, tournament, shiaijo);
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_fights_tenant_tournament_level ON fights (tenant_id, tournament, fight_level);
+CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_achievements_tenant_tournament_type_grade_created
+    ON achievements (tenant_id, tournament, achievement_type, achievement_grade, created_at);
+```
+
+```sql
+-- MySQL
+ALTER TABLE duels_by_fight ADD INDEX ind_duels_by_fight_duel (duel_id), ALGORITHM=INPLACE, LOCK=NONE;
+ALTER TABLE roles ADD INDEX ind_roles_tenant_tournament_type (tenant_id, tournament, role_type), ALGORITHM=INPLACE, LOCK=NONE;
+ALTER TABLE tournament_groups ADD INDEX ind_tournament_groups_tenant_level_index
+    (tenant_id, tournament, group_level, group_index), ALGORITHM=INPLACE, LOCK=NONE;
+ALTER TABLE fights ADD INDEX ind_fights_tenant_tournament_shiaijo (tenant_id, tournament, shiaijo), ALGORITHM=INPLACE, LOCK=NONE;
+ALTER TABLE fights ADD INDEX ind_fights_tenant_tournament_level (tenant_id, tournament, fight_level), ALGORITHM=INPLACE, LOCK=NONE;
+ALTER TABLE achievements ADD INDEX ind_achievements_tenant_tournament_type_grade_created
+    (tenant_id, tournament, achievement_type, achievement_grade, created_at), ALGORITHM=INPLACE, LOCK=NONE;
+```
 
 ## Database engine major-version upgrade
 
