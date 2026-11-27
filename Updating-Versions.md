@@ -14,6 +14,7 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 > ```bash
 > docker-compose pull && docker-compose up -d
 > ```
+> Exceptions, including the database major-version upgrade for 3.7.0, require the steps below first.
 
 ---
 
@@ -84,11 +85,99 @@ with the new image, restores the dump, checks the table count and leaves the app
 Useful options: `--backup-dir DIR`, `--source-image IMAGE` (for example `postgres:16` or `mysql:8.0.46`),
 `--source-volume NAME` and `--yes` to skip the confirmation prompt.
 
-When it finishes, start the stack again:
+Review the migration plan and confirm only after checking the source image and volume. If the old container is absent
+or its image cannot be detected correctly, specify its actual image with `--source-image IMAGE`. Start the application
+after the migration and verify its data before removing any backups:
 
 ```bash
 docker compose --env-file docker/.env -f docker/docker-compose.yml up -d
 ```
+
+### More than one database volume
+
+If the script reports `Expected exactly one kendo-tournament-database volume`, list the candidates:
+
+```bash
+docker volume ls --filter "name=kendo-tournament-database"
+```
+
+If the old database container still exists, inspect its mounts (this also works for a stopped container):
+
+```bash
+docker inspect kendo-tournament-database \
+  --format '{{range .Mounts}}{{println .Type .Name "->" .Destination}}{{end}}'
+```
+
+Identify the volume mounted at `/var/lib/postgresql/data` for the old PostgreSQL container or `/var/lib/mysql` for
+MySQL. If the container no longer exists, inspect the candidate volumes with `docker volume inspect NAME` and check
+the deployment configuration and backups. Do not guess. Confirm that the selected volume is also the one used by
+the target Compose deployment: the script deletes it, while Compose starts the volume configured for that deployment.
+
+Pass the exact Docker volume name to the script:
+
+```bash
+./docker/scripts/migrate-database.sh \
+  --compose-file docker/docker-compose.yml \
+  --env-file docker/.env \
+  --source-volume ACTUAL_VOLUME_NAME
+```
+
+Do not delete other volumes merely to make autodetection succeed.
+
+### Missing `TRAEFIK_BASIC_AUTH_USERS`
+
+If Docker Compose reports that `TRAEFIK_BASIC_AUTH_USERS` is missing, configure a unique Basic Auth credential in
+`docker/.env` for the Traefik dashboard and Swagger UI. Generate a bcrypt hash, entering the password when prompted:
+
+```bash
+htpasswd -nB -C 12 admin
+```
+
+Copy the entire output into `docker/.env`, using single quotes to preserve the `$` characters:
+
+```dotenv
+TRAEFIK_BASIC_AUTH_USERS='admin:$2y$12$REPLACE_WITH_GENERATED_HASH'
+```
+
+Use the actual generated output, not the example. Run Compose with `--env-file docker/.env`. The migration script may
+use a temporary placeholder to parse the Compose file when this value is empty; that placeholder is not a real
+credential and does not configure the application for normal startup.
+
+If Compose warns that a seemingly random variable is not set, it may be interpreting a `$` in an unquoted hash
+or secret as a variable reference. Check the affected entry in `.env` and use single quotes around its complete value.
+Do not share secrets or hashes when asking for help.
+
+### Missing `database_encryption_key`
+
+Set `database_encryption_key` in `docker/.env`. It protects sensitive database fields, so **retain the existing
+value** when upgrading: a new key cannot decrypt data encrypted with the old one. Recover a missing key from the
+previous deployment configuration or a secure backup. Do not generate a replacement for existing encrypted data.
+
+If the existing installation used an empty key, keep `database_encryption_key=` empty. This disables field-level
+encryption and is not recommended in production. Older Compose files may reject an empty value; update the Compose
+file to a version that permits it. For a fresh installation, generate a key with `openssl rand -hex 32` and keep a
+secure backup. Similarly, preserve the existing database credentials and JWT secret; an empty required `jwt_secret`
+must also be configured.
+
+### PostgreSQL access through an SSH tunnel
+
+For DataGrip or another client connecting through an SSH tunnel, the PostgreSQL container needs a port published on
+the Docker host. The updated Compose configuration attaches the database to both `containers` and `external` and
+publishes `127.0.0.1:5432:5432`, so the port is available locally on the host rather than directly on the network.
+The additional Docker network reduces isolation: other containers attached to that network may reach PostgreSQL.
+
+After applying the Compose configuration, recreate the database container (do not use `down -v`):
+
+```bash
+docker compose --env-file docker/.env -f docker/docker-compose.yml up -d --force-recreate kendo-tournament-database
+docker port kendo-tournament-database
+```
+
+The output should include `5432/tcp -> 127.0.0.1:5432`. In DataGrip, keep the SSH connection and use `127.0.0.1`
+as the database host and `5432` as its port; this host is resolved at the remote end of the tunnel. If the host
+port is already in use, change the mapping to `127.0.0.1:5433:5432` and use database port `5433` in DataGrip.
+Run `SELECT version();` in the client to verify that it connects to the upgraded PostgreSQL server.
+
 
 ### Manual migration: PostgreSQL 14 → 19
 
@@ -366,4 +455,3 @@ To update the system, all users in the `authenticated_users` table need to be re
 in the `authenticated_user_roles` table.
 Users can then be re-added using the frontend following the instructions provided at this
 link: [First Access Instructions](./First-access).
-
