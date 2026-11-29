@@ -43,6 +43,8 @@ After submitting, the participant sees a confirmation with the granted roles, th
 
 - Participants are matched by normalized ID card. An existing participant is reused; their personal data is not overwritten.
 - Existing clubs are reused. Supplying a new club does not replace a club that was selected from the list.
+- If a participant registers again with a different public role, the latest choice wins: `COMPETITOR` replaces a previous `REFEREE`, and `REFEREE` replaces a previous `COMPETITOR`.
+- Roles assigned by an organizer, such as `ORGANIZER` or `VOLUNTEER`, are never removed by a public registration.
 - All self-registered roles are created with `pendingReview=true` so organizers can check them later.
 - Locked tournaments reject new registrations.
 
