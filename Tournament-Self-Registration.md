@@ -31,9 +31,9 @@ The form is public: it does not redirect to the login screen. It asks for:
 - name, lastname and ID card;
 - club, either an existing one or a new one (name, city and country);
 - role: `COMPETITOR` or `REFEREE` (the default is `COMPETITOR`);
-- preferred team, only when the tournament uses teams (`teamSize > 1`).
+- preferred team, only when registering as `COMPETITOR` and the tournament uses teams (`teamSize > 1`).
 
-Senbatsu and other single-participant tournaments do not show the team selector.
+Senbatsu and other single-participant tournaments do not show the team selector. A `REFEREE` registration never creates or joins a team, even if the tournament uses teams.
 
 The configuration endpoint returns only public data: tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. No participant, contact or ID-card data is exposed.
 
