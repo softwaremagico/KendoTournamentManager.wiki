@@ -6,6 +6,7 @@ the [Updating Versions](./Updating-Versions) page.
 
 | Version | Description |
 | --- | --- |
+| v3.8.0 | Credential-free tournament self-registration from a signed QR/link, with revocable invitations and themed registration popups. |
 | v3.6.0 | Tenancy. |
 | v3.5.0 | New **Swiss** tournament mode; improved test coverage and SonarCloud metrics. |
 | v3.4.0 | Upgraded to Angular 21 and Java 25; improved test coverage. |

@@ -11,6 +11,7 @@
 
 # [Updating version](./Updating-Versions)
 
+* [From 3.7.1 to 3.8.0](./Updating-Versions#from-371-to-380)
 * [From 3.6.0 to 3.7.0](./Updating-Versions#from-360-to-370)
   * [Index update script](./Updating-Versions#index-update-script)
   * [Database engine major-version upgrade](./Updating-Versions#database-engine-major-version-upgrade)
@@ -92,6 +93,7 @@
 # [Extra Features](./Extra-features)
 * [Guest Access](./Extra-features#Guest-Access)
 * [Competitor Access](./Extra-features#Competitor-Access)
+* [Tournament self-registration](./Tournament-Self-Registration)
 * [Referee Support](./Referee-Support)
 * [Tenancy](./Tenancy)
 

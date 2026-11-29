@@ -19,6 +19,27 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 ---
 
 
+# From 3.7.1 to 3.8.0
+
+Version 3.8.0 introduces credential-free tournament self-registration. This release adds a revocable registration
+version, public-registration metadata on roles, and a uniqueness constraint that removes historical duplicate roles.
+A manual migration is required before the first 3.8.0 start.
+
+1. Back up and verify the database, then stop the application.
+2. Download the script for your database engine:
+
+   | Database | Script |
+   |----------|--------|
+   | PostgreSQL 14+ | [`3.8.0-self-registration-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-postgresql.sql) |
+   | MySQL 8.0.29+ | [`3.8.0-self-registration-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-mysql.sql) |
+
+3. Run exactly one script against the database. MySQL DDL commits implicitly, so restore the backup instead of
+   rerunning a partially applied script.
+4. Start 3.8.0. Hibernate `ddl-auto=update` completes the non-destructive schema changes.
+
+After upgrading, see [Tournament self-registration](./Tournament-Self-Registration) to generate invitations and renew
+old links.
+
 # From 3.6.0 to 3.7.0
 
 Version 3.7.0 updates the Docker database images to **PostgreSQL 19.0** (default) and **MySQL 9.7.4 LTS**. The

@@ -66,6 +66,9 @@ In addition to this key benefit, there are several other advantages:
 - **Guest access via QR codes** allows spectators at the venue to follow live scores on their smartphones without
   needing an account.
 
+- **[Tournament self-registration](./Tournament-Self-Registration)** lets competitors and referees sign up from a public
+  QR code or link, without creating an account. Organizers can renew the link to revoke previously printed codes.
+
 - By utilising these digital tools, you have the potential to increase participation from individuals in your events.
 
 - To enhance participant engagement in your events, feedback can now be collected and utilised to create a more

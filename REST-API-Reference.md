@@ -277,10 +277,28 @@ Besides the [shared CRUD endpoints](#shared-crud-endpoints):
 | `GET` | `/qr/guest/tournament/{tournamentId}/port/{port}/png` | `VIEWER` | Guest-login QR PNG with port. |
 | `GET` | `/qr/guest/tournament/{tournamentId}/pdf` | `VIEWER` | Guest-login QR sheet as PDF. |
 | `GET` | `/qr/guest/tournament/{tournamentId}/pdf/port/{port}` | `VIEWER` | QR sheet PDF with port. |
+| `GET` | `/qr/registration/tournament/{tournamentId}` | `VIEWER` | Self-registration QR/link as JSON. Optional `port` and `nightMode`. |
+| `POST` | `/qr/registration/tournament/{tournamentId}/renew` | `EDITOR` | Revokes the previous invitation and returns a new QR/link. |
+| `GET` | `/qr/registration/tournament/{tournamentId}/png` | `VIEWER` | Self-registration QR as PNG. |
+| `GET` | `/qr/registration/tournament/{tournamentId}/pdf` | `VIEWER` | Printable registration poster as PDF. |
 | `GET` | `/qr/participant/{participantId}/statistics` | `EDITOR` | Participant statistics-link QR code. |
 | `GET` | `/qr/participant/{participantId}/statistics/port/{port}` | `EDITOR` | Participant statistics QR with port. |
 | `POST` | `/qr` | `EDITOR` | Bare QR PNG from a `text/plain` body (attendance QR). |
 | `POST` | `/qr/svg` | `EDITOR` | QR as SVG from a `text/plain` body. |
+
+---
+
+## Public registration — `/registration`
+
+These endpoints need no JWT. The signed `invitation` query parameter supplies the tournament, tenant and registration
+version. Tenant context is set from the validated token and cleared after each call.
+
+| Method | Path | Auth | Description |
+|--------|------|------|-------------|
+| `GET` | `/registration/public/configuration?invitation=<token>` | public | Minimal public form data: tournament name, team size, clubs and available roles. |
+| `POST` | `/registration/public/register?invitation=<token>` | public | Registers a competitor or referee. Body: `{name, lastname, idCard, roles, clubId|newClubName, teamPreference}`. |
+
+See [Tournament self-registration](./Tournament-Self-Registration) for the invitation lifetime and renewal rules.
 
 ---
 

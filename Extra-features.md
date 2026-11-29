@@ -50,3 +50,12 @@ which defaults to 317098000000 milliseconds (equivalent to one year).
 
 As previously mentioned, these credentials are stored in the local storage of the guest's browser.
 If they are using *incognito mode* or a similar feature, these credentials will be lost upon closing the browser.
+
+### Tournament self-registration
+
+Since version 3.8.0, an organizer can publish a signed QR code or link that lets competitors and referees register for a
+tournament without an account or login. The public form reuses existing participants by ID card, offers existing clubs
+and teams, and applies automatic team assignment when the tournament uses teams.
+
+See [Tournament self-registration](./Tournament-Self-Registration) for the organizer workflow, invitation lifetime,
+renewal, privacy notes and troubleshooting.
