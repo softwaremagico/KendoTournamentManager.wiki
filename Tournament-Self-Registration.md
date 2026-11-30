@@ -44,25 +44,29 @@ Senbatsu and other single-participant tournaments do not show the team selector.
 
 The configuration endpoint returns only public data: tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. No participant, contact or ID-card data is exposed.
 
-After submitting, the participant sees a confirmation with the granted roles, the assigned team when applicable, and a notice when the registration is pending review. No username, password, JWT session or email verification is created for the registrant.
+After submitting, the participant sees a generic confirmation that the request is awaiting review. No account or email verification is required. The response does not say whether the ID card belongs to an existing participant.
+
+## Reviewing requests
+
+Editors and administrators can open **Administration → Registration reviews**. The table shows the tournament, submitted participant and ID, role, club, proposed team, submission date, status and processing details. It initially shows pending requests; use the status filter to see approved or rejected history. Processed rows use the same visual style as locked tournaments.
+
+The organizer must verify the submitted identity and the proposed club and team before approving. Approval applies the registration and creates or reuses the club and team together; rejection creates none. Both decisions retain the request and record who processed it and when. A processed request cannot be processed again.
 
 ## How existing data is handled
 
-- Participants are matched by normalized ID card. An existing participant is reused; their personal data is not overwritten.
-- Existing clubs are reused. Supplying a new club does not replace a club that was selected from the list.
-- If a participant registers again with a different public role, the latest choice wins: `COMPETITOR` replaces a previous `REFEREE`, and `REFEREE` replaces a previous `COMPETITOR`.
-- Roles assigned by an organizer, such as `ORGANIZER` or `VOLUNTEER`, are never removed by a public registration.
-- All self-registered roles are created with `pendingReview=true` so organizers can check them later.
+- Submission never modifies existing participants, clubs, roles or teams.
+- Once approved, participants are matched by normalized ID card. An existing participant is reused without overwriting their personal data.
+- The organizer can approve a role change after verifying the participant's identity. Organizer-assigned roles such as `ORGANIZER` or `VOLUNTEER` are preserved.
 - Locked tournaments reject new registrations.
 
 ## Team assignment
 
 When `teamSize > 1`:
 
-- a requested team is filled first;
-- additional competitors with the same preference get a numbered variant of that team;
-- competitors without a preference are placed in the fullest available team, preferring a team that already has a member from the same club;
-- team size is always respected and existing teams are never dismantled.
+- Pending competitor requests reserve a place in the requested team; rejected requests release it.
+- The selector offers teams with available places, including pending reservations. A request for the last place is rejected with a clear message if another request has already taken it.
+- Team names are unique within a tournament. An existing team is reused only if it has space; a full team is not silently replaced with another team.
+- Club and team proposals are reviewed together with the request and created or reused only on approval.
 
 Organizers can regenerate teams later for competitors who registered individually.
 
