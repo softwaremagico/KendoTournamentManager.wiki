@@ -16,7 +16,14 @@ Generating the code requires view permission on tournaments. Renewing the link r
 
 Click the renew icon in the QR popup to invalidate the current link and issue a new one. Renewal increments the tournament registration version, so previously printed links stop working immediately. The confirmation dialog explains this before the change is applied.
 
-A signed invitation is valid for **30 days** by default (`jwt.registration.expiration=2592000000` milliseconds). Renewing is the way to revoke an old link earlier, for example after it has been shared too widely.
+### Configuring invitation lifetime
+
+A signed invitation is valid for **30 days** (`2592000000` milliseconds) from the time it is issued. To change the default:
+
+- **Standalone backend:** Set `jwt.registration.expiration` in `application.properties` and restart the backend.
+- **Docker Compose:** Set `JWT_REGISTRATION_EXPIRATION` in the deployment's `.env` and run `docker compose up -d` from that directory to apply the new value to the backend container.
+
+Both settings use milliseconds. For example, use `604800000` for 7 days. The change applies to newly issued invitations; links already issued keep their original expiry. Use **Renew** to revoke them immediately and issue a link with the new lifetime.
 
 ## Participant form
 
