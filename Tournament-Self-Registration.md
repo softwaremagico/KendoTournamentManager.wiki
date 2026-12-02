@@ -36,6 +36,7 @@ Open the link, or scan the QR code, to reach:
 The form is public: it does not redirect to the login screen. It asks for:
 
 - name, lastname and ID card;
+- optional email and phone, validated for format when provided;
 - club, either an existing one or a new one (name, city and country);
 - role: `COMPETITOR` or `REFEREE` (the default is `COMPETITOR`);
 - preferred team, only when registering as `COMPETITOR` and the tournament uses teams (`teamSize > 1`).
@@ -48,7 +49,9 @@ After submitting, the participant sees a generic confirmation that the request i
 
 ## Reviewing requests
 
-Editors and administrators can open **Administration → Registration reviews**. The table shows the tournament, submitted participant and ID, role, club, proposed team, submission date, status and processing details. It initially shows pending requests; use the status filter to see approved or rejected history. Processed rows use the same visual style as locked tournaments.
+Editors and administrators can open **Administration → Registration reviews**. The table shows the tournament, submitted participant and ID, role, club, proposed team, submission date, status and processing details. It initially shows pending requests; use the status filter to see approved or rejected history. The default columns are name, lastname, club, role, team, tournament and status; the remaining columns can be enabled from the column selector. Processed rows use the same visual style as locked tournaments.
+
+Pending club and team proposals appear in the public selector for later registrants, marked as pending, so their reserved places remain visible.
 
 The organizer must verify the submitted identity and the proposed club and team before approving. Approval applies the registration and creates or reuses the club and team together; rejection creates none. Both decisions retain the request and record who processed it and when. A processed request cannot be processed again.
 
