@@ -21,21 +21,38 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 
 # From 3.7.1 to 3.8.0
 
-Version 3.8.0 introduces credential-free tournament self-registration. This release adds a revocable registration
-version, public-registration metadata on roles, and a uniqueness constraint that removes historical duplicate roles.
-A manual migration is required before the first 3.8.0 start.
+Version 3.8.0 introduces credential-free tournament self-registration. The release adds a revocable registration
+version, public-registration metadata on roles, the registration review history, and an indexed unique identity hash for
+participants. A manual migration is required before the first 3.8.0 start.
 
 1. Back up and verify the database, then stop the application.
-2. Download the script for your database engine:
+2. Run these scripts for your database engine **in the listed order**:
 
-   | Database | Script |
-   |----------|--------|
-   | PostgreSQL 14+ | [`3.8.0-self-registration-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-postgresql.sql) |
-   | MySQL 8.0.29+ | [`3.8.0-self-registration-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-mysql.sql) |
+   | Order | PostgreSQL 14+ | MySQL 8.0.29+ |
+   |-------|----------------|---------------|
+   | 1 | [`3.8.0-self-registration-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-postgresql.sql) | [`3.8.0-self-registration-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-self-registration-mysql.sql) |
+   | 2 | [`3.8.0-registration-review-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-postgresql.sql) | [`3.8.0-registration-review-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-mysql.sql) |
+   | 3 | [`3.8.0-participant-id-hash-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-postgresql.sql) | [`3.8.0-participant-id-hash-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-mysql.sql) |
+   | 4 | [`3.8.0-participant-id-unique-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-postgresql.sql) | [`3.8.0-participant-id-unique-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-mysql.sql) |
 
-3. Run exactly one script against the database. MySQL DDL commits implicitly, so restore the backup instead of
-   rerunning a partially applied script.
-4. Start 3.8.0. Hibernate `ddl-auto=update` completes the non-destructive schema changes.
+3. Start 3.8.0. Hibernate `ddl-auto=update` completes the non-destructive schema changes.
+
+The self-registration script adds `registration_version` to tournaments, `team_preference` and `pending_review` to
+roles, and the tenant-scoped role uniqueness constraint. It removes historical duplicate role rows before adding the
+constraint. The registration-review script adds the request history and reservation table.
+
+The participant hash script adds `participants.id_card_hash` and its lookup index. Existing encrypted identity values
+are backfilled lazily on the write path; until then, lookups fall back to scanning only rows without a hash. The unique
+index script must run after the hash script. Back up the database and resolve any duplicate non-null identity hashes
+before creating the unique index; the migration fails rather than deleting or combining participants.
+
+MySQL DDL commits implicitly, so restore the verified backup instead of rerunning a partially applied script. The
+self-registration and participant unique scripts are guarded and safe to rerun after a partial failure; the participant
+hash script is not.
+
+The authenticated `v2:` database encryption format introduced in 3.8.0 does not require a bulk data migration. Existing
+legacy values remain readable and are upgraded on their next write. Preserve the existing `database.encryption.key`
+during the upgrade.
 
 After upgrading, see [Tournament self-registration](./Tournament-Self-Registration) to generate invitations and renew
 old links.
