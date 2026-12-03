@@ -34,6 +34,7 @@ participants. A manual migration is required before the first 3.8.0 start.
    | 2 | [`3.8.0-registration-review-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-postgresql.sql) | [`3.8.0-registration-review-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-mysql.sql) |
    | 3 | [`3.8.0-participant-id-hash-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-postgresql.sql) | [`3.8.0-participant-id-hash-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-mysql.sql) |
    | 4 | [`3.8.0-participant-id-unique-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-postgresql.sql) | [`3.8.0-participant-id-unique-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-mysql.sql) |
+   | 5 | [`3.8.0-guest-invitation-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-postgresql.sql) | [`3.8.0-guest-invitation-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-mysql.sql) |
 
 3. Start 3.8.0. Hibernate `ddl-auto=update` completes the non-destructive schema changes.
 
@@ -45,6 +46,11 @@ The participant hash script adds `participants.id_card_hash` and its lookup inde
 are backfilled lazily on the write path; until then, lookups fall back to scanning only rows without a hash. The unique
 index script must run after the hash script. Back up the database and resolve any duplicate non-null identity hashes
 before creating the unique index; the migration fails rather than deleting or combining participants.
+
+The guest invitation script adds an independent revocation version. **Existing guest QR codes must be regenerated**
+after the upgrade: older tickets have no expiry or version and are rejected. New guest links expire after 30 days.
+An editor or administrator can revoke them with `POST /qr/guest/tournament/{tournamentId}/renew`; guest JWTs already
+issued remain valid until their own expiry. The step 5 links point to the integration branch until 3.8.0 reaches `main`.
 
 MySQL DDL commits implicitly, so restore the verified backup instead of rerunning a partially applied script. The
 self-registration and participant unique scripts are guarded and safe to rerun after a partial failure; the participant
