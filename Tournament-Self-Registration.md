@@ -1,6 +1,6 @@
 # Tournament self-registration
 
-Since version **3.8.0**, competitors and referees can register for a tournament from a public link or QR code without creating an account or logging in.
+The self-registration changes are being prepared for **3.8.0** and are not yet released. They allow competitors and referees to register for a tournament from a public link or QR code without creating an account or logging in.
 
 The signed invitation is the only authority for the public form. Anyone who has the link can submit a registration, so treat it like a password and share it only with the intended participants.
 
@@ -35,7 +35,7 @@ Open the link, or scan the QR code, to reach:
 
 The form is public: it does not redirect to the login screen. It asks for:
 
-- name, lastname and ID card;
+- ID card, name and lastname;
 - optional email and phone, validated for format when provided;
 - club, either an existing one or a new one (name, city and country);
 - role: `COMPETITOR` or `REFEREE` (the default is `COMPETITOR`);
@@ -43,7 +43,27 @@ The form is public: it does not redirect to the login screen. It asks for:
 
 Senbatsu and other single-participant tournaments do not show the team selector. A `REFEREE` registration never creates or joins a team, even if the tournament uses teams.
 
-The configuration endpoint returns only public data: tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. No participant, contact or ID-card data is exposed.
+The configuration endpoint returns tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. It does not return participant contact or ID-card data.
+
+### Looking up an existing participant
+
+Enter the ID card first and leave the field (for example, press **Tab**). If a
+participant with that ID already exists in the invitation's organization, the
+form can fill in their name, lastname and existing club. Only a club available
+in the form is selected. Values already entered by the user are not replaced.
+
+**A pending registration request is not yet a participant.** An ID appearing
+only in **Administration → Registration reviews** will not be found until an
+organizer approves the request and a participant record exists. An existing
+participant does not need to be a competitor in this tournament to be found.
+If there is no match, the lookup limit is reached, or the lookup fails, fill in
+the form manually; the lookup does not prevent submission.
+
+**Privacy:** anyone holding a valid invitation can use it to look up an ID and
+learn the matching participant's name, lastname and club identifier. Share
+invitations only with intended participants and renew a link if it has been
+disclosed. The ID is sent in a POST body, not in the URL, and lookup responses
+are not cached. Contact information and the submitted ID are not returned.
 
 After submitting, the participant sees a generic confirmation that the request is awaiting review. No account or email verification is required. The response does not say whether the ID card belongs to an existing participant.
 
@@ -81,13 +101,39 @@ The frontend keeps the token in the public URL fragment, but sends it to the API
 
 ### Request limits
 
-Public registration is throttled per client IP to **30 requests per minute**; exceeding the quota returns HTTP 429 with a `Retry-After` header. Configuration and registration bodies are bounded: invitations may be up to 4096 characters, registration JSON up to 16 KiB, request headers up to 16 KB, name/ID fields have explicit maximum lengths, and at most two public roles (`COMPETITOR` and `REFEREE`) can be submitted.
+In addition to the general limit of **30 public requests per minute** per client
+IP, each IP can make **one registration submission attempt** and **five ID
+lookups** in a rolling 30-second interval. The limits are independent. Attempts
+count even if the request is invalid or registration fails. A rejected
+submission returns HTTP 429 with `Retry-After` and the form displays an error;
+an over-limit lookup is ignored so the user can enter the data manually.
+The general per-minute limit can also reject requests.
+
+| Backend property | Docker environment variable | Default |
+| --- | --- | --- |
+| `registration.public.action-window-seconds` | `REGISTRATION_PUBLIC_ACTION_WINDOW_SECONDS` | `30` |
+| `registration.public.lookup-limit` | `REGISTRATION_PUBLIC_LOOKUP_LIMIT` | `5` |
+| `registration.public.max-requests-per-minute` | `REGISTRATION_PUBLIC_MAX_REQUESTS_PER_MINUTE` | `30` |
+
+Values must be positive integers. The action interval applies to both the
+one-submission limit and the lookup limit. For Docker Compose, set the
+variables in the deployment's `.env` or backend environment and recreate the
+backend. The counters are in memory **per backend instance** and reset on
+restart. Configure trusted proxies correctly and enforce a shared limit at the
+gateway if running multiple instances. People behind the same public IP share
+the limits.
+
+Invitations may be up to 4096 characters, registration JSON up to 16 KiB,
+request headers up to 16 KB, and name/ID fields have explicit maximum lengths.
+Exactly one public role (`COMPETITOR` or `REFEREE`) must be submitted.
 
 | Message | Meaning |
 | --- | --- |
 | Invalid, expired or tampered invitation | The link was changed, has expired, or was not generated by this server. |
 | Registration invitation has been revoked | The link was superseded by a renewal. Ask the organizer for the new code. |
 | Tournament is locked | The organizer locked the tournament. |
+| ID does not autocomplete | The ID may belong only to a pending request, be unknown, or the lookup may be throttled or unavailable. Enter the information manually. |
+| Registration rate limit | Another submission attempt came from the same IP recently. Wait and retry. |
 | Missing fields / invalid club / invalid role | The submitted form failed validation. |
 
 If a link stops working, ask the organizer to open the tournament QR popup and generate a fresh invitation.
