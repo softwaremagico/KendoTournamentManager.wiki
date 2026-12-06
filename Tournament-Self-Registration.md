@@ -1,6 +1,6 @@
 # Tournament self-registration
 
-The self-registration changes are being prepared for **3.8.0** and are not yet released. They allow competitors and referees to register for a tournament from a public link or QR code without creating an account or logging in.
+Competitors and referees can register for a tournament from a public link or QR code without creating an account or logging in.
 
 The signed invitation is the only authority for the public form. Anyone who has the link can submit a registration, so treat it like a password and share it only with the intended participants.
 
