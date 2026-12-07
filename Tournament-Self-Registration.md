@@ -12,6 +12,15 @@ The signed invitation is the only authority for the public form. Anyone who has 
 
 Generating the code requires view permission on tournaments. Renewing the link requires edit permission.
 
+### Choosing whether participants can select a team
+
+Editors can use **Allow participants to choose a team** in the registration QR popup.
+The setting is saved separately for each tournament and defaults to enabled. When
+disabled, the public form hides team selection and ignores team preferences sent
+directly to the registration API. Competitors can still register and organizers
+can assign teams later. Changing the setting does not revoke the invitation or
+change requests already submitted.
+
 ### Renewing a link
 
 Click the renew icon in the QR popup to invalidate the current link and issue a new one. Renewal increments the tournament registration version, so previously printed links stop working immediately. The confirmation dialog explains this before the change is applied.
@@ -39,7 +48,7 @@ The form is public: it does not redirect to the login screen. It asks for:
 - optional email and phone, validated for format when provided;
 - club, either an existing one or a new one (name, city and country);
 - role: `COMPETITOR` or `REFEREE` (the default is `COMPETITOR`);
-- preferred team, only when registering as `COMPETITOR` and the tournament uses teams (`teamSize > 1`).
+- preferred team, only when registering as `COMPETITOR`, the tournament uses teams (`teamSize > 1`), and the organizer permits team selection.
 
 Senbatsu and other single-participant tournaments do not show the team selector. A `REFEREE` registration never creates or joins a team, even if the tournament uses teams.
 
