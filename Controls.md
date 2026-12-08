@@ -1,36 +1,15 @@
 # Common icons and controls
 
-**Add** Adds a new item.
-This action is manually performed, and it is required for the user to define the item.
-<img style="display: block; margin-right: 20px;  margin-top: -2px" align="left" width="24" height="24" src="./icons/plus.svg">
-
-**Remove** Removes the selected item.
-The selected item will be permanently deleted from the database and cannot be restored.
-<img style="display: block; margin-right: 20px; margin-top: 18px" align="left" width="24" height="4" src="./icons/minus.svg">
-
-**Go back** Returns to the previous view.
-Useful when you go from a page to an internal option.
-<img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/arrow_back.svg">
-
-**Wizard** Generates data using an algorithm.
-Normally uses some predefined patterns to set the data.
-<img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/wand.svg">
-
-**Random** Generates data using randomness.
-Data will be generated in random order.
-<img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/random.svg">
-
-**Close** Closes the selected view.
-It will be visible on some pop-ups.
-<img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/cross.svg">
-
-**Blocked** Element has a dependency.
-This element has a dependency and cannot be modified.
-<img style="display: block; margin-left: 10px; margin-right: 20px; margin-top: -2px" align="left" width="6" height="24" src="./icons/exclamation.svg">
-
-**Locked** Element is marked as non-editable.
-You must perform an action to unlock it before you can update this item.
-<img style="display: block; margin-right: 20px;" align="left" width="24" height="20" src="./icons/lock.svg">
+| Icon | Control | Function |
+|---|---|---|
+| <img src="./icons/plus.svg" width="24" height="24" alt="Add"> | **Add** | Add a new item by defining it manually. |
+| <img src="./icons/minus.svg" width="24" height="24" alt="Remove"> | **Remove** | Permanently delete the selected item. It cannot be restored. |
+| <img src="./icons/arrow_back.svg" width="24" height="24" alt="Go back"> | **Go back** | Return to the previous view. |
+| <img src="./icons/wand.svg" width="24" height="24" alt="Wizard"> | **Wizard** | Generate data using an algorithm, usually with predefined patterns. |
+| <img src="./icons/random.svg" width="24" height="24" alt="Random"> | **Random** | Generate data in a random order. |
+| <img src="./icons/cross.svg" width="24" height="24" alt="Close"> | **Close** | Close the selected view or pop-up. |
+| <img src="./icons/exclamation.svg" width="24" height="24" alt="Blocked"> | **Blocked** | The element has a dependency and cannot be modified. |
+| <img src="./icons/lock.svg" width="24" height="24" alt="Locked"> | **Locked** | The element is non-editable; unlock it before updating it. |
 
 # Tables
 
