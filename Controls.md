@@ -17,7 +17,7 @@ Normally uses some predefined patterns to set the data.
 <img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/wand.svg">
 
 **Random** Generates data using randomness.
-Each time you press this button, data will be generated in random order.
+Data will be generated in random order.
 <img style="display: block; margin-right: 20px; margin-top: -2px" align="left" width="24" height="24" src="./icons/random.svg">
 
 **Close** Closes the selected view.
