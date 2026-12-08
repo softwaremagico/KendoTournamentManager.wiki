@@ -1,3 +1,25 @@
+## Matches view icons
+
+The toolbar depends on the tournament type, permissions, selection and whether the tournament is locked.
+Some actions also require matches to have been generated.
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/arrow.png" width="24" alt="Back"> | Return to the tournaments table. |
+| <img src="./icons/wand.svg" width="24" alt="Wizard"> | Generate or regenerate matches; regeneration requires confirmation and replaces existing matches. See [match generation](./Matches-generation). |
+| <img src="./icons/plus.svg" width="24" alt="Add"> / <img src="./icons/minus.svg" width="24" alt="Delete"> | Add a match or delete the selected match, when supported by the tournament type. |
+| <img src="./icons/brackets.svg" width="24" alt="Groups"> | Open the groups and bracket manager. See [correcting championship groups](#correcting-groups-in-the-championship-tree). |
+| <img src="./icons/check.svg" width="24" alt="Finish"> / <img src="./icons/uncheck.svg" width="24" alt="Reopen"> | Finish the selected duel or reopen a finished duel. See [scores](#scores). |
+| <img src="./icons/timer.png" width="24" alt="Timer"> / <img src="./icons/timer_off.svg" width="24" alt="Hide timer"> | Show or hide the [timer](#timer) for the selected duel. |
+| <img src="./icons/whistle.svg" width="24" alt="Whistle"> | Play the whistle while the button is held. |
+| <img src="./icons/exchange.svg" width="24" alt="Swap colors"> | Swap the displayed colors. See [colors and team position](#colors-and-team-position). |
+| <img src="./icons/exchange-team.svg" width="24" alt="Swap teams"> | Swap the displayed team positions. See [colors and team position](#colors-and-team-position). |
+| <img src="./icons/member-order.svg" width="24" alt="Member order"> / <img src="./icons/member-order-disable.svg" width="24" alt="Disable member order"> | Enable or disable [changing team members' order](#change-team-members-order). |
+| <img src="./icons/teams-classification.svg" width="24" alt="Team ranking"> | Show the team ranking, when supported by the tournament. See [ranking PDFs](./Support-PDF-Files#ranking). |
+| <img src="./icons/competitors-classification.svg" width="24" alt="Competitor ranking"> | Show the tournament's competitors ranking. See [competitors ranking](./Support-PDF-Files#competitors-ranking). |
+| <img src="./icons/download.svg" width="24" alt="Download"> | Download the matches list as a PDF. See [matches sheets](./Support-PDF-Files#matches-sheets). |
+| <img src="./icons/projector.svg" width="24" alt="Projector mode"> | Open projector mode for displaying matches. |
+
 # Colors and team position
 
 This software is designed to position you in front of the main referee by default.

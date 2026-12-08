@@ -84,6 +84,17 @@ Pending club and team proposals appear in the public selector for later registra
 
 The organizer must verify the submitted identity and the proposed club and team before approving. Approval applies the registration and creates or reuses the club and team together; rejection creates none. Both decisions retain the request and record who processed it and when. A processed request cannot be processed again.
 
+### Registration reviews table icons
+
+Select exactly one pending request; both actions are disabled while processing or for a processed request.
+The status dropdown filters pending, approved, rejected or all requests. See [table controls](./Controls#tables)
+for sorting and column selection.
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/check.svg" width="24" alt="Approve"> | Approve the selected request and apply its registration. |
+| <img src="./icons/minus.svg" width="24" alt="Reject"> | Reject the selected request without creating its proposed data. |
+
 ## How existing data is handled
 
 - Submission never modifies existing participants, clubs, roles or teams.

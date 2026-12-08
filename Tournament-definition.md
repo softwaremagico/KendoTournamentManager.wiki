@@ -12,6 +12,30 @@ Once there, proceed by clicking on the `+` icon to initiate the addition of a ne
 	<img src="./images/LeagueGeneration.gif" width="800" alt="League Generation"> 
 </p>
 
+## Tournaments table icons
+
+Actions depend on your permissions. Except for adding, select the relevant tournament first; editing and
+most actions require exactly one selection. See [table controls](./Controls#tables) for sorting and filtering.
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/plus.svg" width="24" alt="Add"> | Create a tournament using the form described below. |
+| <img src="./icons/minus.svg" width="24" alt="Delete"> | Delete selected tournaments after confirmation. |
+| <img src="./icons/edit.svg" width="24" alt="Edit"> | Edit an unlocked tournament and its options. |
+| <img src="./icons/tournament-images.svg" width="24" alt="Images"> | Manage the selected [tournament pictures](#tournament-pictures). |
+| <img src="./icons/clone.svg" width="24" alt="Clone"> | Clone the selected tournament after confirmation. |
+| <img src="./icons/card.svg" width="24" alt="Roles"> | Open [role assignment](#assigning-roles). |
+| <img src="./icons/team.svg" width="24" alt="Teams"> | Open [team creation](#team-creation). |
+| <img src="./icons/fight.svg" width="24" alt="Fights"> | Open the tournament's matches and [execution view](./Tournament-execution). |
+| <img src="./icons/lock.svg" width="24" alt="Lock"> / <img src="./icons/unlock.svg" width="24" alt="Unlock"> | Lock or unlock the selected tournament. Locking also revokes [guest access](./Extra-features#public-access). |
+| <img src="./icons/registration.svg" width="24" alt="Registration"> | Generate a [self-registration invitation](./Tournament-Self-Registration#generating-the-invitation); unavailable for locked tournaments. |
+| <img src="./icons/bar_chart.svg" width="24" alt="Statistics"> | Open [tournament statistics](./Statistics#tournament-statistics). |
+| <img src="./icons/qr_code.svg" width="24" alt="Guest QR code"> | Generate a QR code for [public access](./Extra-features#public-access); unavailable for locked tournaments. |
+| <img src="./icons/badge.svg" width="24" alt="Accreditations"> | Select roles and download [accreditations](./Support-PDF-Files#accreditations). |
+| <img src="./icons/diploma.svg" width="24" alt="Diplomas"> | Select roles and download [diplomas](./Support-PDF-Files#diplomas); unavailable for locked tournaments. |
+| <img src="./icons/blog.svg" width="24" alt="Publish results"> | Download code for [publishing results](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage); requires a locked tournament. |
+| <img src="./icons/zip-file.svg" width="24" alt="ZIP"> | Download the tournament lists as a ZIP archive. |
+
 The options include:
 
 **Tournament Name:** Specify a name to identify this tournament.

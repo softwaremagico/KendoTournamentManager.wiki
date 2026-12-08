@@ -34,6 +34,18 @@ can only observe scores.
 When tenancy is enabled, a new user is created in the organization currently selected by the administrator. See
 [Tenancy and organizations](./Tenancy) for switching organizations and organization administration.
 
+### Users table icons
+
+These actions depend on your permissions. Select users before using the actions other than Add.
+See [table controls](./Controls#tables) for common table features.
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/plus.svg" width="24" alt="Add"> | Create a user in the current organization. |
+| <img src="./icons/minus.svg" width="24" alt="Delete"> | Delete selected users after confirmation. |
+| <img src="./icons/edit.svg" width="24" alt="Edit"> | Edit exactly one selected user. |
+| <img src="./icons/badge.svg" width="24" alt="Roles"> | Assign [roles](#roles) to exactly one selected user. |
+
 ### Changing your password
 
 Any logged-in user can change their own password by navigating to their profile (user icon in the top right corner)

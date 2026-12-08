@@ -15,6 +15,18 @@ needed.
 
 <img align="middle" src="./images/CreatingClub.gif" width="800" alt="Creating a club"> 
 
+## Clubs table icons
+
+Select rows before using actions that operate on clubs. Available actions depend on your permissions.
+For sorting, filtering and column selection, see [table controls](./Controls#tables).
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/plus.svg" width="24" alt="Add"> | Add a club. The form also supports [CSV import](#adding-clubs-via-csv). |
+| <img src="./icons/minus.svg" width="24" alt="Delete"> | Delete the selected clubs after confirmation. |
+| <img src="./icons/edit.svg" width="24" alt="Edit"> | Edit the selected club; select exactly one. |
+| <img src="./icons/competitors-classification.svg" width="24" alt="Club ranking"> | Show the competitors' ranking for the selected club. See [club ranking](./Statistics#club-ranking). |
+
 When setting up a club, input the data as needed.
 The fields are self-explanatory, so specific details are not necessary.
 

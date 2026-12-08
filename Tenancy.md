@@ -34,6 +34,20 @@ Only `SUPER_ADMIN` users can manage organizations. Open **Administration -> Tena
 - Rename an organization or enable or disable it.
 - Delete an organization.
 
+### Organization table icons
+
+Select exactly one organization for all actions except Add. See [table controls](./Controls#tables) for common controls.
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/plus.svg" width="24" alt="Add"> | Create an organization and its first administrator. |
+| <img src="./icons/edit.svg" width="24" alt="Edit"> | Rename or enable/disable the selected organization. |
+| <img src="./icons/user-add.svg" width="24" alt="Users"> | Open the organization's user membership table. |
+| <img src="./icons/minus.svg" width="24" alt="Delete"> | Delete the selected organization after confirmation; observe the restrictions and warning below. |
+
+In the membership table, select users and use <img src="./icons/user-add.svg" width="24" alt="Assign">
+to assign them, or <img src="./icons/user-remove.svg" width="24" alt="Unassign"> to remove their membership.
+
 Deactivating a tenant prevents new logins and rejects requests made with existing tokens, but retains its data so it can be reactivated later.
 
 Deleting an organization permanently removes its tournaments, clubs, participants, fights, teams, statistics, images and every other organization-scoped record, then removes the tenant registration itself. User memberships in that organization are removed. A global account that belongs to another organization is preserved; an account that belonged only to the deleted organization is removed. This action cannot be undone; make a verified database backup first.

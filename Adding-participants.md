@@ -10,6 +10,21 @@ Here, a table displays all current participants, and you can easily add a new on
 
 <img align="middle" src="./images/CreatingParticipant.gif" width="800" alt="Creating a participant"> 
 
+## Participants table icons
+
+Actions depend on your permissions. Except for adding and the overall ranking, select a participant first;
+editing and photos require an unlocked participant. See also [table controls](./Controls#tables).
+
+| Icon | Action |
+|---|---|
+| <img src="./icons/plus.svg" width="24" alt="Add"> | Add a participant, or use [CSV import](#adding-participants-via-csv) from the form. |
+| <img src="./icons/minus.svg" width="24" alt="Delete"> | Delete the selected participants after confirmation. |
+| <img src="./icons/edit.svg" width="24" alt="Edit"> | Edit the selected participant. |
+| <img src="./icons/camera.svg" width="24" alt="Photo"> | Take or manage the selected participant's [picture](#pictures). |
+| <img src="./icons/bar_chart.svg" width="24" alt="Statistics"> | Open the selected participant's [statistics](./Statistics#participants-statistics). |
+| <img src="./icons/competitors-classification.svg" width="24" alt="Ranking"> | Open the overall [participant ranking](./Statistics#participant-ranking); a selection is optional. |
+| <img src="./icons/qr_code.svg" width="24" alt="QR code"> | Generate a QR code for the selected participant's [competitor access](./Extra-features#competitor-access). |
+
 ## Pictures
 
 To capture images of the participants for use in the software on their accreditations and in the score panel,
@@ -100,4 +115,3 @@ therefore, please ensure that the file extension is correctly designated.
 
 > **Tip:** You can create Excel spreadsheets with the appropriate columns and customize them with your corporate identity.
 > These spreadsheets can be shared with any club participating in your tournament.
-
