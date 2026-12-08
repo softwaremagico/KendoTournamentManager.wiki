@@ -5,12 +5,12 @@ Some actions also require matches to have been generated.
 
 | Icon | Action |
 |---|---|
-| <img src="./icons/arrow.png" width="24" alt="Back"> | Return to the tournaments table. |
+| <img src="./icons/arrow_back.svg" width="24" alt="Back"> | Return to the tournaments table. |
 | <img src="./icons/wand.svg" width="24" alt="Wizard"> | Generate or regenerate matches; regeneration requires confirmation and replaces existing matches. See [match generation](./Matches-generation). |
 | <img src="./icons/plus.svg" width="24" alt="Add"> / <img src="./icons/minus.svg" width="24" alt="Delete"> | Add a match or delete the selected match, when supported by the tournament type. |
 | <img src="./icons/brackets.svg" width="24" alt="Groups"> | Open the groups and bracket manager. See [correcting championship groups](#correcting-groups-in-the-championship-tree). |
 | <img src="./icons/check.svg" width="24" alt="Finish"> / <img src="./icons/uncheck.svg" width="24" alt="Reopen"> | Finish the selected duel or reopen a finished duel. See [scores](#scores). |
-| <img src="./icons/timer.png" width="24" alt="Timer"> / <img src="./icons/timer_off.svg" width="24" alt="Hide timer"> | Show or hide the [timer](#timer) for the selected duel. |
+| <img src="./icons/timer.svg" width="24" alt="Timer"> / <img src="./icons/timer_off.svg" width="24" alt="Hide timer"> | Show or hide the [timer](#timer) for the selected duel. |
 | <img src="./icons/whistle.svg" width="24" alt="Whistle"> | Play the whistle while the button is held. |
 | <img src="./icons/exchange.svg" width="24" alt="Swap colors"> | Swap the displayed colors. See [colors and team position](#colors-and-team-position). |
 | <img src="./icons/exchange-team.svg" width="24" alt="Swap teams"> | Swap the displayed team positions. See [colors and team position](#colors-and-team-position). |
@@ -28,14 +28,14 @@ However, there are instances where a different angle at the shiaijo might be req
 The software offers customization options to adjust the view and switch team and/or color positions.
 
 **Swap colors** This feature enables you to switch between red and white colors.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/swapColors.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/exchange.svg">
 
 <p align="center">
 	<img src="./images/SwappingColors.gif" width="800" alt="Swapping Elements"> 
 </p>
 
 **Swap teams** You can use this function to reverse the positions of the teams from left to right.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/swapTeams.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/exchange-team.svg">
 
 Feel free to experiment with both buttons until you find a visual layout that suits you best.
 It's important to note that these changes are purely visual and do not impact any stored data.
@@ -51,7 +51,7 @@ While this feature is not standard and should not be used in official tournament
 events within your club.
 
 **Swap members** With this function, you can rearrange the order of team members.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/swapMembers.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/member-order.svg">
 
 Using this feature will affect member order for all upcoming matches but will not retroactively change completed
 matches.
@@ -102,7 +102,7 @@ Once the time expires or one competitor earns two points, the match must conclud
 Click on the `finish` button to end the match and proceed to the next one.
 
 **Finish** Marks the selected match as completed.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/finishFight.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/check.svg">
 
 <p align="center">
 	<img src="./images/AdvancingMatches.gif" width="800" alt="Advancing"> 
@@ -168,7 +168,7 @@ By selecting the `timer` button, users can access and utilize this function effe
 
 **Timer** Use this feature to open or close a timer for each match.
 The timer assigned for the selected match will then become visible on screen.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/timer.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/timer.svg">
 
 The default match duration will be displayed, but you have the option to adjust the time by adding or subtracting it,
 providing additional flexibility.
@@ -205,7 +205,7 @@ duration and scoring times.
 # Correcting Groups in the Championship Tree
 
 **Restore Groups** This option recalculate teams position on pools.
-<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/restore.png">
+<img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/restore.svg">
 
 In the event that scores have been incorrectly entered into the system, resulting in erroneous team assignments for the subsequent phase of the championship,
 it is possible to rectify the tree by following these steps:

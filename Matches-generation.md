@@ -80,10 +80,10 @@ stage.
 You can do this by selecting either of the following options:
 
 **One winner:** Only the top-ranked team will progress to the next round.
-<img align="left" width="34" height="24" src="./icons/oneWinner.png">
+<img align="left" width="34" height="24" src="./icons/one-winner.svg">
 
 **Two winners:** Both the first and second ranked teams will advance to the next stage.
-<img align="left" width="34" height="24" src="./icons/twoWinners.png">
+<img align="left" width="34" height="24" src="./icons/two-winners.svg">
 
 In the illustration below, you can observe a demonstration of switching between one and two winners:
 
