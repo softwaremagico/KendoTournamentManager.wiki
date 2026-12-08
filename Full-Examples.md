@@ -142,7 +142,7 @@ It is essential at this stage to focus on accommodating your guests, with only a
 incoming individuals.
 
 <p align="center">
-	<img src="./images/TournamentDistribution.png" width="800" alt="Tournament Distribution"> 
+	<img src="./images/TournamentDistribution.svg" width="800" alt="Tournament Distribution"> 
 </p>
 
 ### Supporting participants
