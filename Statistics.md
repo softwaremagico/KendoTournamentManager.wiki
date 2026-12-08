@@ -95,40 +95,40 @@ unlock.
 These achievements come in various levels: normal, bronze, silver, and gold.
 Generally, achieving higher grades requires more significant challenges.
 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/a_little_of_everything.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/billy_the_kid.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/bone_breaker.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/climb_the_ladder.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/daruma.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/dethrone_the_king.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/entrenched.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/first_blood.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/flexible_as_bamboo.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/head_shot.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/i_love_the_flags.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/juggernaut.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/lethal_weapon.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/long_path.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/looks_good_from_far_away_but.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/love_sharing.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/master_the_loop.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/sith_apprentices_always_kill_their_master.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/stormtrooper_syndrome.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/sweaty_tenugui.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/terminator.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_castle.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_king.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_never_ending_story.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_rock.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_tower.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_winner.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/the_winner_team.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/tis_but_a_scratch.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/v_for_vendetta.svg" width="60" alt="Achievement"> 
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/woodcutter.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/you_are_under_arrest.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/swiss_winner.svg" width="60" alt="Achievement">
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/frontend/src/assets/achievements/buchholz_whisperer.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/a_little_of_everything.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/billy_the_kid.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/bone_breaker.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/climb_the_ladder.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/daruma.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/dethrone_the_king.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/entrenched.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/first_blood.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/flexible_as_bamboo.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/head_shot.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/i_love_the_flags.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/juggernaut.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/lethal_weapon.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/long_path.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/looks_good_from_far_away_but.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/love_sharing.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/master_the_loop.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/sith_apprentices_always_kill_their_master.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/stormtrooper_syndrome.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/sweaty_tenugui.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/terminator.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_castle.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_king.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_never_ending_story.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_rock.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_tower.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_winner.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/the_winner_team.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/tis_but_a_scratch.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/v_for_vendetta.svg" width="60" alt="Achievement"> 
+<img src="./icons/achievements/woodcutter.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/you_are_under_arrest.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/swiss_winner.svg" width="60" alt="Achievement">
+<img src="./icons/achievements/buchholz_whisperer.svg" width="60" alt="Achievement">
 
 > **Tip:** you can disable the achievements during the installation of the software.
 

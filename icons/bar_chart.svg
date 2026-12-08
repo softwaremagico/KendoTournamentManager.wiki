@@ -7,7 +7,8 @@
    height="100%"
    xml:space="preserve"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="200" height="200" fill="white"/><defs
      id="defs8" /><path
      id="path886"
      style="stroke-width:1.78906"
