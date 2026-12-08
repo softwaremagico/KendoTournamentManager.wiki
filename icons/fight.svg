@@ -5,8 +5,7 @@
   height="100%"
   viewBox="0 0 200 200"
   version="1.1"
-  id="svg8">
-  <rect x="0" y="0" width="200" height="200" fill="white"/>
+  id="svg8" fill="#2874b8" color="#2874b8">
 
   <path
     id="rect1081"
