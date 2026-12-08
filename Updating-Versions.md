@@ -36,7 +36,90 @@ participants. A manual migration is required before the first 3.8.0 start.
    | 4 | [`3.8.0-participant-id-unique-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-postgresql.sql) | [`3.8.0-participant-id-unique-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-mysql.sql) |
    | 5 | [`3.8.0-guest-invitation-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-postgresql.sql) | [`3.8.0-guest-invitation-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-mysql.sql) |
 
-3. Start 3.8.0. Hibernate `ddl-auto=update` completes the non-destructive schema changes.
+3. Before starting 3.8.0, apply the tournament extra-property key update below when applicable.
+4. Start 3.8.0. Hibernate `ddl-auto=update` completes the remaining non-destructive schema changes.
+
+### Tournament registration team-selection property
+
+The registration QR settings use the new `ALLOW_PARTICIPANT_TEAM_SELECTION` tournament extra-property key.
+Existing databases may reject it even with `ddl-auto=update`: for example, MySQL can report
+`Data truncated for column 'property_key'` if the old column is an `ENUM`. Fresh databases already
+created with the new schema do not need this update. Do not remove existing enum values or reset data.
+
+**Back up and verify the database first, stop the application, and select the correct database and
+schema before running any DDL.** Test the migration against a restored copy before applying it to
+production. DDL can lock the table; MySQL DDL commits implicitly and cannot be rolled back.
+
+For MySQL, first inspect the column and any check constraints:
+
+```sql
+SELECT DATABASE();
+SELECT COLUMN_TYPE, IS_NULLABLE, COLUMN_DEFAULT, CHARACTER_SET_NAME, COLLATION_NAME, COLUMN_COMMENT, EXTRA
+FROM information_schema.COLUMNS
+WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'tournament_extra_properties' AND COLUMN_NAME = 'property_key';
+SELECT tc.CONSTRAINT_NAME, cc.CHECK_CLAUSE, tc.ENFORCED
+FROM information_schema.TABLE_CONSTRAINTS tc
+JOIN information_schema.CHECK_CONSTRAINTS cc
+  ON cc.CONSTRAINT_SCHEMA = tc.CONSTRAINT_SCHEMA AND cc.CONSTRAINT_NAME = tc.CONSTRAINT_NAME
+WHERE tc.TABLE_SCHEMA = DATABASE() AND tc.TABLE_NAME = 'tournament_extra_properties' AND tc.CONSTRAINT_TYPE = 'CHECK';
+```
+
+For the normal non-generated `ENUM` column, the following statement appends the new value to the
+**existing** list, preserving its order, character set, collation, nullability, default and comment.
+It is safe to rerun: if the value is already present it does not alter the column. If the column is
+missing, is not an `ENUM`, or has a nonempty `EXTRA` value, it prints a message rather than changing
+the column; have a database administrator review that schema. It does **not** change check constraints.
+
+```sql
+SET @key_type = NULL, @key_nullable = NULL, @key_default = NULL, @key_charset = NULL,
+    @key_collation = NULL, @key_comment = NULL, @key_extra = NULL;
+SELECT COLUMN_TYPE, IS_NULLABLE, COLUMN_DEFAULT, CHARACTER_SET_NAME, COLLATION_NAME, COLUMN_COMMENT, EXTRA
+INTO @key_type, @key_nullable, @key_default, @key_charset, @key_collation, @key_comment, @key_extra
+FROM information_schema.COLUMNS
+WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'tournament_extra_properties' AND COLUMN_NAME = 'property_key';
+
+SET @key_sql = CASE
+  WHEN @key_type IS NULL OR LOWER(LEFT(@key_type, 5)) <> 'enum(' OR COALESCE(@key_extra, '') <> ''
+    THEN 'SELECT ''No compatible ENUM column found; inspect the schema before proceeding'' AS result'
+  WHEN LOCATE(QUOTE('ALLOW_PARTICIPANT_TEAM_SELECTION'), @key_type) > 0
+    THEN 'SELECT ''Team-selection enum value already present'' AS result'
+  ELSE CONCAT(
+    'ALTER TABLE tournament_extra_properties MODIFY COLUMN property_key ',
+    LEFT(@key_type, CHAR_LENGTH(@key_type) - 1), ',', QUOTE('ALLOW_PARTICIPANT_TEAM_SELECTION'), ')',
+    ' CHARACTER SET `', @key_charset, '` COLLATE `', @key_collation, '`',
+    IF(@key_nullable = 'NO', ' NOT NULL', ' NULL'),
+    IF(@key_default IS NULL, '', CONCAT(' DEFAULT ', QUOTE(@key_default))),
+    IF(COALESCE(@key_comment, '') = '', '', CONCAT(' COMMENT ', QUOTE(@key_comment)))
+  )
+END;
+PREPARE key_migration FROM @key_sql;
+EXECUTE key_migration;
+DEALLOCATE PREPARE key_migration;
+```
+
+Re-run the inspection query and confirm that the enum includes the new value. If any existing check
+constraint restricts `property_key`, it must also permit the new value; preserve its other permitted
+values and enforcement state. **Do not drop an unknown or custom constraint blindly.** If the column
+is a `VARCHAR`, do not convert it to an enum; inspect any check constraints instead.
+
+For PostgreSQL, inspect the column type and checks before the upgrade:
+
+```sql
+SELECT data_type, udt_schema, udt_name
+FROM information_schema.columns
+WHERE table_schema = current_schema() AND table_name = 'tournament_extra_properties' AND column_name = 'property_key';
+SELECT conname, pg_get_constraintdef(oid)
+FROM pg_constraint
+WHERE conrelid = 'tournament_extra_properties'::regclass AND contype = 'c';
+```
+
+If a check constraint limits `property_key`, update it to accept
+`ALLOW_PARTICIPANT_TEAM_SELECTION` while retaining all existing allowed values. In particular,
+the older tenancy migration may have created `tournament_extra_properties_property_key_check`.
+If the column uses a native PostgreSQL enum, its type must also contain the new value; enum type
+changes have transaction and version-specific restrictions. Ask a database administrator to adapt
+the migration to that schema rather than replacing a custom constraint or type with a fixed list.
+Verify the resulting type and constraints before restarting.
 
 The self-registration script adds `registration_version` to tournaments, `team_preference` and `pending_review` to
 roles, and the tenant-scoped role uniqueness constraint. It removes historical duplicate role rows before adding the
