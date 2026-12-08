@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/logo.svg" width="800" alt="Kendo Tournament Manager NG" align="middle"> 
+<img src="./images/logo.svg" width="800" alt="Kendo Tournament Manager NG" align="middle"> 
 
 # What is Kendo Tournament Manager NG?
 
