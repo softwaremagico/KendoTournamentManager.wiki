@@ -6,7 +6,7 @@ This action is manually performed, and it is required for the user to define the
 
 **Remove** Removes the selected item.
 The selected item will be permanently deleted from the database and cannot be restored.
-<img style="display: block; margin-right: 20px; margin-top: 8px" align="left" width="24" height="4" src="./icons/minus.svg">
+<img style="display: block; margin-right: 20px; margin-top: 18px" align="left" width="24" height="4" src="./icons/minus.svg">
 
 **Go back** Returns to the previous view.
 Useful when you go from a page to an internal option.
