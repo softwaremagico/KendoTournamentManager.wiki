@@ -96,6 +96,8 @@ The organizer must verify the submitted identity and the proposed club and team 
 Continuing the example above, the organizer approves **Hana's** request and checks its status.
 After approval, the organizer opens the tournament's teams: **Hana now appears in Sakura Red**,
 the team she proposed in her registration.
+The organizers can still edit the team and its members to suit the tournament's configured team size.
+Make these changes before the team is assigned to a match; see [team creation](./Tournament-definition#team-creation).
 
 <img src="./images/RegistrationApproval.gif" width="1200" alt="Approving a registration request and checking the participant's team">
 
