@@ -34,6 +34,10 @@ Only `SUPER_ADMIN` users can manage organizations. Open **Administration -> Tena
 - Rename an organization or enable or disable it.
 - Delete an organization.
 
+To create an organization, enter its name and the credentials of its first administrator:
+
+<img src="./images/OrganizationCreation.gif" width="800" alt="Creating an organization and its administrator">
+
 ### Organization table icons
 
 Select exactly one organization for all actions except Add. See [table controls](./Controls#tables) for common controls.
@@ -47,6 +51,10 @@ Select exactly one organization for all actions except Add. See [table controls]
 
 In the membership table, select users and use <img src="./icons/user-add.svg" width="24" alt="Assign">
 to assign them, or <img src="./icons/user-remove.svg" width="24" alt="Unassign"> to remove their membership.
+
+For example, to give an existing account access to another organization:
+
+<img src="./images/OrganizationUsers.gif" width="800" alt="Assigning an existing user to an organization">
 
 Deactivating a tenant prevents new logins and rejects requests made with existing tokens, but retains its data so it can be reactivated later.
 

@@ -47,9 +47,9 @@ But internally it is searching by name or last name or club name.
 
 # Night mode
 
-If you prefer not to have white backgrounds, you can use this feature to modify the appearance of the page.
-Look for the button located in the upper right corner, which is designed in a **moon** shape.
+If you prefer not to have white backgrounds, open the user menu in the upper-right corner and select **Dark mode**.
+To switch back, open the same menu and select **Light mode**.
 
 <p align="center">
-<img src="./images/NightMode.gif" width="800" alt="Night Mode"> 
+<img src="./images/NightMode.gif" width="1200" alt="Night Mode"> 
 </p>

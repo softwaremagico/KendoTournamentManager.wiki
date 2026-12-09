@@ -143,6 +143,19 @@ The authenticated `v2:` database encryption format introduced in 3.8.0 does not 
 legacy values remain readable and are upgraded on their next write. Preserve the existing `database.encryption.key`
 during the upgrade.
 
+### Browser authentication cookies
+
+3.8.0 moves the browser session out of `localStorage` and into a host-only,
+`HttpOnly`, `Secure`, `SameSite=Lax` cookie with double-submit CSRF protection.
+No database migration is required. Serve the frontend and the API from the same
+HTTPS site (a shared reverse proxy is the simplest option), keep the frontend
+origin in `SERVER_CORS_DOMAINS`, and make sure browsers can reach the backend over
+HTTPS. Cross-site third-party-cookie restrictions may block host-only cookies;
+use a shared origin instead of relaxing the cookie. Bearer API clients and
+scripts keep working unchanged. See the
+[security migration document](https://github.com/softwaremagico/KendoTournamentManager/blob/main/documents/security/browser-authentication-migration.md)
+for the cookie contract and rollback notes.
+
 After upgrading, see [Tournament self-registration](./Tournament-Self-Registration) to generate invitations and renew
 old links.
 

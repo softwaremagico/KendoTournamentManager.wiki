@@ -12,6 +12,10 @@ The signed invitation is the only authority for the public form. Anyone who has 
 
 Generating the code requires view permission on tournaments. Renewing the link requires edit permission.
 
+The following example selects a tournament, opens its registration QR code and downloads it as a PNG for sharing:
+
+<img src="./images/RegistrationInvitation.gif" width="1200" alt="Generating and downloading a tournament registration QR code">
+
 ### Choosing whether participants can select a team
 
 Editors can use **Allow participants to choose a team** in the registration QR popup.
@@ -50,6 +54,11 @@ The form is public: it does not redirect to the login screen. It asks for:
 - role: `COMPETITOR` or `REFEREE` (the default is `COMPETITOR`);
 - preferred team, only when registering as `COMPETITOR`, the tournament uses teams (`teamSize > 1`), and the organizer permits team selection.
 
+In the following example, **Hana Kendoka** fills in the form, proposes the club **Sakura Kendo**
+and registers for a new team named **Sakura Red**. Her request is then submitted for review:
+
+<img src="./images/SelfRegistration.gif" width="1200" alt="Filling in a tournament registration form and proposing a new team">
+
 Senbatsu and other single-participant tournaments do not show the team selector. A `REFEREE` registration never creates or joins a team, even if the tournament uses teams.
 
 The configuration endpoint returns tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. It does not return participant contact or ID-card data.
@@ -83,6 +92,12 @@ Editors and administrators can open **Administration → Registration reviews**.
 Pending club and team proposals appear in the public selector for later registrants, marked as pending, so their reserved places remain visible.
 
 The organizer must verify the submitted identity and the proposed club and team before approving. Approval applies the registration and creates or reuses the club and team together; rejection creates none. Both decisions retain the request and record who processed it and when. A processed request cannot be processed again.
+
+Continuing the example above, the organizer approves **Hana's** request and checks its status.
+After approval, the organizer opens the tournament's teams: **Hana now appears in Sakura Red**,
+the team she proposed in her registration.
+
+<img src="./images/RegistrationApproval.gif" width="1200" alt="Approving a registration request and checking the participant's team">
 
 ### Registration reviews table icons
 

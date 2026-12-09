@@ -15,9 +15,20 @@ endpoints by functional area.
 
 ### Authentication
 
-Every request requires an `Authorization: Bearer <token>` header with a JWT
-obtained from the login endpoints, **except** the public endpoints listed in
-[Authentication and users](#authentication-and-users).
+API clients and scripts authenticate with an `Authorization: Bearer <token>`
+header containing the JWT returned by the login endpoints, **except** the public
+endpoints listed in [Authentication and users](#authentication-and-users). Bearer
+requests are not subject to CSRF checks because the browser does not attach that
+credential automatically.
+
+The web application does not store the JWT in JavaScript. It opts into browser
+mode with `X-Kendo-Auth-Mode: cookie` and the backend replies with a host-only,
+`HttpOnly`, `Secure`, `SameSite=Lax` session cookie plus a JavaScript-readable
+`XSRF-TOKEN` cookie. Cookie-authenticated state-changing requests must echo that
+value in the `X-XSRF-TOKEN` header. A present `Authorization` header always wins
+over the cookie, so a forged header cannot force a cookie fallback. See the
+[security migration document](https://github.com/softwaremagico/KendoTournamentManager/blob/main/documents/security/browser-authentication-migration.md)
+for attributes, CORS and HTTPS requirements.
 
 The JWT embeds the **tenant** (organization) selected at login. Do **not** try
 to specify a tenant per request, in a URL parameter or in a WebSocket topic:
@@ -55,13 +66,16 @@ The whole authentication and user/tenant management API lives under the `/auth` 
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
-| `POST` | `/auth/public/login` | public | Logs in. Body: `{username, password, tenant}`. The `tenant` is the organization name shown in the login screen. The JWT, expiration and session are returned in the response headers (`Authorization`, `Expires`, `X-Session`). |
-| `POST` | `/auth/public/login/guest` | public | Guest login. Body: `{name, lastname, clubId, tournamentId}`. Returns a `GUEST` JWT. |
-| `POST` | `/auth/public/participant/token` | public | Exchanges a temporal participant token (from a QR code) for a `PARTICIPANT` JWT. |
-| `GET` | `/auth/jwt/renew` | any | Renews the JWT. |
+| `POST` | `/auth/public/login` | public | Logs in. Body: `{username, password, tenant}`. The `tenant` is the organization name shown in the login screen. In Bearer mode the JWT, expiration and session are returned in the response headers (`Authorization`, `Expires`, `X-Session`); in cookie mode the JWT is set as an `HttpOnly` cookie and only non-secret metadata (`Expires`, `X-Session`, `X-Tenant-Id`, `X-Roles`) is returned. |
+| `POST` | `/auth/public/login/guest` | public | Guest login. Body: `{name, lastname, clubId, tournamentId}`. Starts a `GUEST` session. |
+| `POST` | `/auth/public/participant/token` | public | Exchanges a temporal participant token (from a QR code) for a `PARTICIPANT` session. |
+| `POST` | `/auth/jwt/renew` | any | Renews the session. `GET` is retained only for legacy Bearer clients; cookie-authenticated `GET` renewal is rejected. |
+| `POST` | `/auth/logout` | public | Clears the browser session and CSRF cookies. Safe to call with an expired session. |
 | `GET` | `/auth/roles` | any | Returns the caller's roles. |
 
-There is **no logout endpoint**: the client simply discards the JWT.
+Browser clients should use `POST` for renewal. In cookie mode a renewal without
+the `X-XSRF-TOKEN` header is rejected, so renewals cannot be triggered
+cross-site.
 
 ### User management
 
@@ -84,7 +98,7 @@ all `SUPER_ADMIN` tenant endpoints below return `404`.
 |--------|------|------|-------------|
 | `GET` | `/auth/public/tenants` | public | Returns the organization name only when the platform has exactly one active tenant (used by the login screen auto-selection). With tenancy disabled it always returns `["Legacy organization"]`. |
 | `GET` | `/auth/tenants` | `SUPER_ADMIN` | Lists all tenants with id, name and active state. |
-| `POST` | `/auth/tenants` | `SUPER_ADMIN` | Creates a tenant and its first `ADMIN` user. Body: `{tenant, username, password, name, lastname}`. Returns `201` with the new user and login headers; `409` if the tenant already exists. |
+| `POST` | `/auth/tenants` | `SUPER_ADMIN` | Creates a tenant and its first `ADMIN` user. Body: `{tenant, username, password, name, lastname}`. Returns `201` with the new user and non-secret login metadata; `409` if the tenant already exists. The caller's own session is not replaced by the new tenant administrator. |
 | `PATCH` | `/auth/tenants/{tenantId}` | `SUPER_ADMIN` | Renames or activates/deactivates a tenant. Body: `{name, active}`. |
 | `DELETE` | `/auth/tenants/{tenantId}/data` | `SUPER_ADMIN` | Deletes all data of a tenant (users, clubs, participants, tournaments, teams, fights, results, statistics, images, including join tables) but **keeps the tenant registration**. Never touches other tenants. |
 
