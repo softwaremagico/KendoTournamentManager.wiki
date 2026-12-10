@@ -4,6 +4,8 @@ This page lists every released version of the Kendo Tournament Manager together 
 release introduced. Guidance on upgrading between versions is provided in the [Updating Versions](#updating-versions)
 section below.
 
+## Version history
+
 | Version | Description |
 | --- | --- |
 | v3.8.0 | Credential-free tournament self-registration from a signed QR/link, with revocable invitations and themed registration popups. |

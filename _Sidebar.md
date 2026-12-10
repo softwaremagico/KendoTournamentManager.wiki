@@ -9,6 +9,7 @@
 
 # [Versions](./Versions)
 
+* [Version history](./Versions#version-history)
 * [Updating versions](./Versions#updating-versions)
   * [From 3.7.1 to 3.8.0](./Versions#from-371-to-380)
   * [From 3.6.0 to 3.7.0](./Versions#from-360-to-370)
