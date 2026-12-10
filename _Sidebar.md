@@ -9,18 +9,17 @@
 
 # [Versions](./Versions)
 
-# [Updating version](./Updating-Versions)
-
-* [From 3.7.1 to 3.8.0](./Updating-Versions#from-371-to-380)
-* [From 3.6.0 to 3.7.0](./Updating-Versions#from-360-to-370)
-  * [Index update script](./Updating-Versions#index-update-script)
-  * [Database engine major-version upgrade](./Updating-Versions#database-engine-major-version-upgrade)
-* [From 3.5.x to 3.6.0](./Updating-Versions#from-35x-to-360)
-* [From version 3.4.0 to 3.5.0](./Updating-Versions#from-version-340-to-350)
-* [From version 2.16.0 to 2.17.0](./Updating-Versions#from-version-2160-to-2170)
-* [From version 2.15.X to 2.16.0](./Updating-Versions#from-version-215x-to-2160)
-* [From 2.14.X to 2.15.0](./Updating-Versions#from-214x-to-2150)
-* [From 2.14.1 to 2.14.2](./Updating-Versions#from-2141-to-2142)
+* [Updating versions](./Versions#updating-versions)
+  * [From 3.7.1 to 3.8.0](./Versions#from-371-to-380)
+  * [From 3.6.0 to 3.7.0](./Versions#from-360-to-370)
+    * [Index update script](./Versions#index-update-script)
+    * [Database engine major-version upgrade](./Versions#database-engine-major-version-upgrade)
+  * [From 3.5.x to 3.6.0](./Versions#from-35x-to-360)
+  * [From version 3.4.0 to 3.5.0](./Versions#from-version-340-to-350)
+  * [From version 2.16.0 to 2.17.0](./Versions#from-version-2160-to-2170)
+  * [From version 2.15.X to 2.16.0](./Versions#from-version-215x-to-2160)
+  * [From 2.14.X to 2.15.0](./Versions#from-214x-to-2150)
+  * [From 2.14.1 to 2.14.2](./Versions#from-2141-to-2142)
 
 # [Quick guide](./Quick-Guide)
 

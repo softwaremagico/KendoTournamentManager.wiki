@@ -78,4 +78,4 @@ Guest access through a tournament QR code remains tenant-safe. The backend deriv
 
 ## Upgrading existing installations
 
-The 3.6.0 migration moves all data from an existing single-tenant installation into `Default` (tenant ID `1`). Follow the backup and migration procedure in [Updating Versions: 3.5.x to 3.6.0](./Updating-Versions#from-35x-to-360).
+The 3.6.0 migration moves all data from an existing single-tenant installation into `Default` (tenant ID `1`). Follow the backup and migration procedure in [Updating Versions: 3.5.x to 3.6.0](./Versions#from-35x-to-360).
