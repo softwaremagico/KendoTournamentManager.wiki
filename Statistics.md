@@ -19,12 +19,13 @@ A global ranking is in place for all system competitors.
 This allows you to assess your performance against others based on various metrics such as matches won, fights won, or
 hits performed.
 
-To access the ranking, click on the `Register` option and choose the `Participants` list.
-At the bottom of the table, an icon will indicate where the ranking can be found.
+To access the ranking, open **Registry → Participants** and click the competitors ranking icon in the table toolbar.
 
 <p align="center">
-	<img src="./images/ParticipantRanking.gif" width="800" alt="Participant Ranking"> 
+	<img src="./images/ParticipantRanking.gif" width="1200" alt="Participant Ranking"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Open **Registry → Participants** and click **Ranking by competitors**. Enter **365** in the days field and click the refresh button to apply the period.
 
 You have the flexibility to generate rankings based on a specific time frame, like the past year.
 Once generated, you can download a PDF containing this data for sharing or printing purposes.
@@ -35,12 +36,13 @@ Additionally, you can create rankings exclusive to competitors from a particular
 This feature proves valuable when comparing performances within your own club or during events involving multiple clubs.
 If only one club is registered in the system, there will be no distinction in participant rankings.
 
-For club-specific rankings, navigate to the `Register` option and select the `Clubs` list.
-A ranking icon will also be present at the bottom of this table.
+For club-specific rankings, open **Registry → Clubs**, select a club and click its ranking icon in the table toolbar.
 
 <p align="center">
-	<img src="./images/ClubRanking.gif" width="800" alt="Club Ranking"> 
+	<img src="./images/ClubRanking.gif" width="1200" alt="Club Ranking"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Open **Registry → Clubs**, select **Sakura Kendo** and click **Ranking by club's competitors** to see its competitors' ranking.
 
 # Tournament statistics
 
@@ -52,8 +54,10 @@ These visuals may include comparisons of scores achieved, participation rates ac
 allocation during events, among others.
 
 <p align="center">
-	<img src="./images/TournamentStatistics.gif" width="800" alt="Tournament Statistics"> 
+	<img src="./images/TournamentStatistics.gif" width="1200" alt="Tournament Statistics"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Open **Competitions → List**, select **Autumn Kendo League** and click **Graphical statistics**. Scroll down to explore the tournament charts.
 
 When the `achievement` feature is activated, you have the ability to view all achievements earned during this
 tournament.
@@ -77,8 +81,10 @@ Performance bars are generated to compare different statistics:
 Additionally, comparison charts are available.
 
 <p align="center">
-	<img src="./images/ParticipantStatistics.gif" width="800" alt="Participant Statistics"> 
+	<img src="./images/ParticipantStatistics.gif" width="1200" alt="Participant Statistics"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In **Registry → Participants**, select **Hana**, click **Graphical statistics** and scroll down to inspect her performance and score charts.
 
 The values for the sections '**your worst nightmare**' and '**you are the worst nightmare of**' indicate which opponent
 you have lost to the most and which one you have defeated the most, respectively.
@@ -141,8 +147,10 @@ This feature proves beneficial if you wish to concentrate solely on your perform
 tournament individually.
 
 <p align="center">
-	<img src="./images/CompetitorsFights.gif" width="800" alt="Competitors Fights"> 
+	<img src="./images/CompetitorsFights.gif" width="1200" alt="Competitors Fights"> 
 </p>
+
+> 🎬 **GIF walkthrough:** From Hana's participant statistics, click **Matches** to open her match history and review the scores.
 
 > **Tip:** Utilize the filtering option to easily search for specific matches against particular opponents.
 

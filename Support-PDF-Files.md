@@ -18,8 +18,10 @@ for [assigning roles](./Tournament-definition#assigning-roles),
 and proceed by clicking on the `Download` button.
 
 <p align="center">
-	<img src="./images/ClubList.gif" width="800" alt="Club List"> 
+	<img src="./images/ClubList.gif" width="1200" alt="Club List"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament, open **Role** and click **Download** to save the PDF list of assigned roles, then close the popup.
 
 Upon downloading the PDF document, it can be printed out and shared with all relevant parties.
 
@@ -34,8 +36,10 @@ the [team generation](./Tournament-definition#team-creation)
 button, and then press `Download` action.
 
 <p align="center">
-	<img src="./images/TeamList.gif" width="800" alt="Team List"> 
+	<img src="./images/TeamList.gif" width="1200" alt="Team List"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the tournament selected, open **Teams** and click **Download** to save the team list as a PDF, then close the popup.
 
 ## Group List
 
@@ -60,8 +64,10 @@ to [matches generation](./Matches-generation) under
 `tournaments section` and opt for download from the top menu.
 
 <p align="center">
-	<img src="./images/FightList.gif" width="800" alt="Fight List"> 
+	<img src="./images/FightList.gif" width="1200" alt="Fight List"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament, open **Matches** and click **List of matches** to download the PDF.
 
 > **Tip:** It is advisable to print the updated list of tournament matches as the tournament progresses.
 > As an example, during a championship, the system will display matches at the second level of the tree once the first
@@ -86,8 +92,10 @@ In cases of a tie between two teams, a lexicographic order is applied.
 To create teams' rankings, navigate to a tournament's match view and click on the cup icon button.
 
 <p align="center">
-	<img src="./images/TeamRanking.gif" width="800" alt="Team Ranking"> 
+	<img src="./images/TeamRanking.gif" width="1200" alt="Team Ranking"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the matches view, open **Ranking of teams**, click **Download** to save the PDF, and close the ranking.
 
 ### Competitors Ranking
 
@@ -99,8 +107,10 @@ lower.
 To generate competitors' rankings, access a tournament's match view and select the button marked with an `Oscar` icon.
 
 <p align="center">
-	<img src="./images/CompetitorsRanking.gif" width="800" alt="Competitors Ranking"> 
+	<img src="./images/CompetitorsRanking.gif" width="1200" alt="Competitors Ranking"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the matches view, open **Ranking by competitors**, click **Download** to save the PDF, and close the ranking.
 
 ## Accreditations
 
