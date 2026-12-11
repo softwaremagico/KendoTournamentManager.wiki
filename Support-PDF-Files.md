@@ -121,8 +121,10 @@ This action will produce a PDF document containing four tags per sheet, which ca
 By adding a lanyard to wear around your neck, you can create your own personalized access badge.
 
 <p align="center">
-	<img src="./images/Accreditations.gif" width="800" alt="Accreditations"> 
+	<img src="./images/Accreditations.gif" width="1200" alt="Accreditations"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament, click **Generate Accreditation cards**, select **Competitor** and click **All** to download the accreditations PDF.
 
 If you add the [participant](./Adding-participants#Pictures)
 image, this will be displayed on the accreditation, if not a default image will be displayed instead.
@@ -161,8 +163,10 @@ Consequently, this generates a PDF document showcasing only all unprinted accred
 Should there be a need to print diplomas:
 
 <p align="center">
-	<img src="./images/Diplomas.gif" width="800" alt="Diplomas"> 
+	<img src="./images/Diplomas.gif" width="1200" alt="Diplomas"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the tournament selected, click **Generate all Diplomas of the league**, select **Competitor** and click **All** to download the diplomas PDF.
 
 As previously mentioned, it is possible to tailor the background of the diploma by incorporating an image.
 The chosen image should contain any text that is intended to appear on the diploma.
@@ -196,7 +200,7 @@ This process will yield a PDF document comprising only those diplomas that haven
 
 If your website operates on platforms such as WordPress or Joomla, generating code to display tournament results is
 straightforward.
-Select a tournament and click on the cloud icon located below its respective table.
+Select a locked tournament and click **Blogger code** in the tournaments table toolbar.
 Subsequently, a document containing code snippets will be available for download; this code can be copied and pasted
 into your web engine.
 
@@ -207,8 +211,10 @@ Please insert the code found in the downloaded file, and upon doing so, the page
 outcomes of your tournament.
 
 <p align="center">
-	<img src="./images/BloggerCode.gif" width="800" alt="Blogger Code"> 
+	<img src="./images/BloggerCode.gif" width="1200" alt="Blogger Code"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament and lock it. Select it again, then click **Blogger code** to download the text file containing the results markup.
 
 > **Tip:** Should you hover over a score, you will be able to view the precise time at which that score was achieved.
 > This functionality is solely accessible if you have utilized the integrated timer feature within this software.

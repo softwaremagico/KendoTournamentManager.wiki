@@ -61,8 +61,10 @@ Using this feature will affect member order for all upcoming matches but will no
 matches.
 
 <p align="center">
-	<img src="./images/SwappingMembers.gif" width="800" alt="Swapping Members"> 
+	<img src="./images/SwappingMembers.gif" width="1200" alt="Swapping Members"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the matches view, enable **Change the order of a team**, drag Mika's handle to Yuki's position and disable the mode. Their positions in the upcoming duels are exchanged.
 
 #### Substitutes
 
