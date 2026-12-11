@@ -17,8 +17,10 @@ Additionally, projector mode automatically hides any completed matches to preven
 > **Tip:** After enabling projector mode, press F11 on your browser to enter full-screen mode and hide the navigation bar.
 
 <p align="center">
-	<img src="./images/ProjectorMode.gif" width="800" alt="Fight Results"> 
+	<img src="./images/ProjectorMode.gif" width="1200" alt="Projector mode"> 
 </p> 
+
+> 🎬 **GIF walkthrough:** In the matches view, click **Projector Mode** to hide the controls, then press **Esc** to return to the normal view.
 
 Please note that you can [swap colors and team positions](./Tournament-execution#colors-and-team-position) on the display to provide a more accurate perspective
 relative to the referees’ location.

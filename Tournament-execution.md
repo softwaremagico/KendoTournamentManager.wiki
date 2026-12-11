@@ -31,8 +31,10 @@ The software offers customization options to adjust the view and switch team and
 <img align="left" width="24" height="24" style="display: block; margin-right: 20px;" src="./icons/exchange.svg">
 
 <p align="center">
-	<img src="./images/SwappingColors.gif" width="800" alt="Swapping Elements"> 
+	<img src="./images/SwappingColors.gif" width="1200" alt="Swapping colors"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the matches view, click **Inverse Colours** to swap the displayed colors, then click it again to restore them.
 
 **Swap teams** You can use this function to reverse the positions of the teams from left to right.
 <img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/exchange-team.svg">
@@ -41,8 +43,10 @@ Feel free to experiment with both buttons until you find a visual layout that su
 It's important to note that these changes are purely visual and do not impact any stored data.
 
 <p align="center">
-	<img src="./images/SwappingElements.gif" width="800" alt="Swapping Elements"> 
+	<img src="./images/SwappingElements.gif" width="1200" alt="Swapping teams"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Click **Inverse Teams** to exchange the teams' positions on screen, then click it again to restore them.
 
 ### Change team members order
 
@@ -88,8 +92,10 @@ Clicking on it will bring up a menu where you can add a fault.
 When two faults are added, a hansoku point will be automatically assigned to the opposing competitor.
 
 <p align="center">
-	<img src="./images/Scores.gif" width="800" alt="Scores"> 
+	<img src="./images/Scores.gif" width="1200" alt="Scores"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Click a score box for Hana and choose **Men**. Click her other score box and choose **Kote**; both points appear on the scoreboard.
 
 > **Tip:** You can input scores from outside to inside or from center to outside; both methods are equally effective.
 > The first method is considered standard and recommended by the European Kendo Federation, while the second method is
@@ -105,8 +111,10 @@ Click on the `finish` button to end the match and proceed to the next one.
 <img align="left" width="24" height="24" style="display: block; margin-right: 20px" src="./icons/check.svg">
 
 <p align="center">
-	<img src="./images/AdvancingMatches.gif" width="800" alt="Advancing"> 
+	<img src="./images/AdvancingMatches.gif" width="1200" alt="Advancing"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select Hana's duel after recording its scores and click **Finish Match**. The completed duel is marked and the next duel is selected.
 
 > **Tip:** You can also end a match by pressing the `[Enter]` key on your keyboard.
 
@@ -122,8 +130,10 @@ Enter any letters, and matches where a competitor's name or last name, team name
 be displayed.
 
 <p align="center">
-	<img src="./images/FilteringFights.gif" width="800" alt="Filtering a match"> 
+	<img src="./images/FilteringFights.gif" width="1200" alt="Filtering a match"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Enter **Kenji** in the matches filter to show no matches, replace it with **Hana** to find her match, and clear the field to show all matches again.
 
 #### Shiaijo Selection
 
@@ -174,8 +184,10 @@ The default match duration will be displayed, but you have the option to adjust 
 providing additional flexibility.
 
 <p align="center">
-	<img src="./images/Timer.gif" width="800" alt="Timer from a match"> 
+	<img src="./images/Timer.gif" width="1200" alt="Timer from a match"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select a duel, click **Show Chronometer**, start the timer, pause it and use **+1′** to add a minute.
 
 > **Tip:** You can open or close the timer by pressing `[t]` key.
 
@@ -196,8 +208,10 @@ position.
 
 
 <p align="center">
-	<img src="./images/MovingTimer.gif" width="800" alt="Timer from a match"> 
+	<img src="./images/MovingTimer.gif" width="1200" alt="Moving the timer"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the timer open, drag its top handle to reposition it over the matches view.
 
 By utilizing this timer, additional statistics will be generated for competitors as it tracks various data such as match
 duration and scoring times.
