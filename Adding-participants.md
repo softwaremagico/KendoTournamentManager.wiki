@@ -8,7 +8,9 @@ Subsequently, you can assign a participant to a specific tournament by allocatin
 Adding a participant is simple; navigate to `Registry` and then `Participants`.
 Here, a table displays all current participants, and you can easily add a new one by clicking the `+` button.
 
-<img align="middle" src="./images/CreatingParticipant.gif" width="800" alt="Creating a participant"> 
+<img align="middle" src="./images/CreatingParticipant.gif" width="1200" alt="Creating a participant"> 
+
+> 🎬 **GIF walkthrough:** Open **Registry → Participants**, click **Add**, enter the participant's first name, last name and ID number, select their club and click **Save**.
 
 ## Participants table icons
 

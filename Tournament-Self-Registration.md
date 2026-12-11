@@ -16,6 +16,8 @@ The following example selects a tournament, opens its registration QR code and d
 
 <img src="./images/RegistrationInvitation.gif" width="1200" alt="Generating and downloading a tournament registration QR code">
 
+> 🎬 **GIF walkthrough:** Select the tournament, click **Open tournament registration**, and choose **Download PNG** in the QR popup to save the invitation for sharing.
+
 ### Choosing whether participants can select a team
 
 Editors can use **Allow participants to choose a team** in the registration QR popup.
@@ -59,6 +61,8 @@ and registers for a new team named **Sakura Red**. Her request is then submitted
 
 <img src="./images/SelfRegistration.gif" width="1200" alt="Filling in a tournament registration form and proposing a new team">
 
+> 🎬 **GIF walkthrough:** Hana enters her ID, name and last name, chooses **Create a new club** and provides its details. She then chooses **New team**, enters **Sakura Red** and submits the form for review.
+
 Senbatsu and other single-participant tournaments do not show the team selector. A `REFEREE` registration never creates or joins a team, even if the tournament uses teams.
 
 The configuration endpoint returns tournament name, team size, club names/cities/countries, team names and free slots, and the two public roles. It does not return participant contact or ID-card data.
@@ -100,6 +104,8 @@ The organizers can still edit the team and its members to suit the tournament's 
 Make these changes before the team is assigned to a match; see [team creation](./Tournament-definition#team-creation).
 
 <img src="./images/RegistrationApproval.gif" width="1200" alt="Approving a registration request and checking the participant's team">
+
+> 🎬 **GIF walkthrough:** Open **Administration → Registration reviews**, select Hana's pending request and click **Approve**. Switch the status filter to **Approved**, then open **Competitions → List**, select the tournament and open **Teams** to see Hana in **Sakura Red**.
 
 ### Registration reviews table icons
 

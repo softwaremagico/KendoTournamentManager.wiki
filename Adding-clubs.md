@@ -13,7 +13,9 @@ Access the `Registry` option in the main menu and then choose `Clubs` from the s
 This selection will direct you to the clubs view where you can add, remove, or edit any club as
 needed.
 
-<img align="middle" src="./images/CreatingClub.gif" width="800" alt="Creating a club"> 
+<img align="middle" src="./images/CreatingClub.gif" width="1200" alt="Creating a club"> 
+
+> 🎬 **GIF walkthrough:** Open **Registry → Clubs**, click **Add**, enter the club name, country and city, and click **Save**. The new club appears in the list.
 
 ## Clubs table icons
 

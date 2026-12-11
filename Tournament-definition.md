@@ -9,8 +9,10 @@ To do so, simply access the `Competitions` option located in the top menu to nav
 Once there, proceed by clicking on the `+` icon to initiate the addition of a new tournament.
 
 <p align="center">
-	<img src="./images/LeagueGeneration.gif" width="800" alt="League Generation"> 
+	<img src="./images/LeagueGeneration.gif" width="1200" alt="League Generation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In **Competitions**, click **Add**, enter the tournament name, select **League (Saotori shiai)** and click **Save**.
 
 ## Tournaments table icons
 
