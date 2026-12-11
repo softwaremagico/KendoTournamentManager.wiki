@@ -19,8 +19,10 @@ milliseconds), which defaults to 14400000 (four hours).
 Each time someone scans the QR code, different tokens are produced for individual users.
 
 <p align="center">
-	<img src="./images/GuestQR.gif" width="800" alt="Guest QR"> 
+	<img src="./images/GuestQR.gif" width="1200" alt="Guest QR"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament, click the guest QR code button, review the generated code and click **Close**.
 
 Please note that this QR code only provides credentials for viewing scores of the chosen tournament.
 Any attempt to access other parts of the application will direct guests back to the login screen.
@@ -45,8 +47,10 @@ The duration of the session generated for a participant is determined by the `jw
 which defaults to 317098000000 milliseconds (equivalent to one year).
 
 <p align="center">
-	<img src="./images/CompetitorsQR.gif" width="800" alt="Competitors QR"> 
+	<img src="./images/CompetitorsQR.gif" width="1200" alt="Competitors QR"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Open **Registry → Participants**, select a participant and click the QR code button to display their personal access code.
 
 As previously mentioned, these credentials are stored in the local storage of the guest's browser.
 If they are using *incognito mode* or a similar feature, these credentials will be lost upon closing the browser.

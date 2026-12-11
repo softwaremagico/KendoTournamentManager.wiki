@@ -106,8 +106,10 @@ You can drag and drop teams from left to right within the window or choose betwe
 and `random`.
 
 <p align="center">
-	<img src="./images/MatchGeneration.gif" width="800" alt="Match generation"> 
+	<img src="./images/MatchGeneration.gif" width="1200" alt="Match generation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the league, open **Matches**, click **Wizard** and confirm the warning. In the generator, click **Sorted** to place the teams in order, then **Accept** to generate the matches.
 
 ### Sorted order
 
@@ -116,17 +118,21 @@ to their name's order.
 This method ensures consistency in team placement regardless of how many times you click on the button.
 
 <p align="center">
-	<img src="./images/LeagueFIFO.gif" width="800" alt="FIFO Order"> 
+	<img src="./images/LeagueFIFO.gif" width="1200" alt="Sorted team order"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the match generator, click **Sorted** to place all available teams in alphabetical order.
 
 ### Random order
 
 Alternatively, if you prefer a random arrangement of teams, you can choose the `random` option in the window.
-Each click on this button generates a new random team order.
+Each click randomly arranges the teams; the same order may occur more than once.
 
 <p align="center">
-	<img src="./images/LeagueRandom.gif" width="800" alt="League Random"> 
+	<img src="./images/LeagueRandom.gif" width="1200" alt="Random team order"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the match generator, click **Random** to arrange the available teams and click it again to reshuffle them.
 
 ## Changing the first team that remains in the shiaijo
 

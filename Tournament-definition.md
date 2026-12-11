@@ -394,8 +394,10 @@ Here, you will find a list of all available participants in the system, and you 
 their respective roles.
 
 <p align="center">
-	<img src="./images/RoleAssignation.gif" width="800" alt="Role assignation"> 
+	<img src="./images/RoleAssignation.gif" width="1200" alt="Role assignation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament and open **Role**. Click four participants in the list to assign them as competitors, then click **Close**.
 
 You can also filter by name, last name, or club to locate a specific participant.
 
@@ -437,8 +439,10 @@ On the right side, you will see a list of teams.
 Here, you can add extra teams as needed, remove existing ones, or modify team names by clicking on them.
 
 <p align="center">
-	<img src="./images/TeamCreation.gif" width="800" alt="Team generation"> 
+	<img src="./images/TeamCreation.gif" width="1200" alt="Team generation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the tournament selected, open **Teams** and click **Auto**. The assigned competitors are distributed into teams; review the result and click **Close**.
 
 You also have two additional options: a `wizard` button that automatically generates teams for you and a `random` button
 that creates completely random teams.
