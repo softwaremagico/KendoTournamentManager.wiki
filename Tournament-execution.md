@@ -76,8 +76,10 @@ By using the option to change the order of team members, you can also select a m
 For example, consider a tournament where the `match size` is three and the `team size` is five:
 
 <p align="center">
-	<img src="./images/Substitutes.gif" width="800" alt="Substitutes"> 
+	<img src="./images/Substitutes.gif" width="1200" alt="Substitutes"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In a tournament with three members per team and two active positions, enable **Change the order of a team** to reveal the substitutes. Drag Akira from the substitute position to Alex's active position, then disable the mode.
 
 In the image above, notice that the last two members of each team have a different background color and do not have scoring options. 
 These substitutes are initially hidden but become visible when you press the button to change the order of team members, 

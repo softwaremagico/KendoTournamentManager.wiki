@@ -47,8 +47,10 @@ The list indicating the group assignments for each team can be shared with parti
 This feature is specifically available for championships.
 
 <p align="center">
-	<img src="./images/GroupList.gif" width="800" alt="Group List"> 
+	<img src="./images/GroupList.gif" width="1200" alt="Group List"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the championship pools view, click **Download** to save the group list as a PDF.
 
 In cases where a tournament has multiple playing areas assigned, the specific playing area where each team is assigned
 will also be indicated.
@@ -78,8 +80,10 @@ to [matches generation](./Matches-generation) under
 Similarly, when generating the report after the tournament concludes, the PDF will contain all fight results.
 
 <p align="center">
-	<img src="./images/FightResults.gif" width="800" alt="Fight Results"> 
+	<img src="./images/FightResults.gif" width="1200" alt="Fight Results"> 
 </p>
+
+> 🎬 **GIF walkthrough:** After the duels are finished and their scores appear in the matches view, click **List of matches** to download the results PDF.
 
 ## Ranking
 

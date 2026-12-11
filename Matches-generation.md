@@ -32,15 +32,19 @@ Each group essentially functions as a miniature league where the winning team pr
 If you are indifferent to the order, feel free to utilize the `random` button.
 
 <p align="center">
-	<img src="./images/TournamentGroups.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentGroups.gif" width="1200" alt="Assigning championship pools"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the championship, open **Matches** and then **Pools**. Click **Sorted** to place the available teams in the initial pool.
 
 Once groups are populated, you can create matchups by clicking on the `wizard` button.
 Remember that each group will establish a basic league structure.
 
 <p align="center">
-	<img src="./images/TournamentMatches.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentMatches.gif" width="1200" alt="Generating championship matches"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the populated pools view, click **Wizard** and confirm the warning. The generated matches appear in the matches view; use **Going back** to return to the tournaments list.
 
 By default, the feature `saotori shiai` is turned on, generating a round-robin league.
 If turned off, it means that each team participates in a maximum of two matches:
@@ -88,8 +92,10 @@ You can do this by selecting either of the following options:
 In the illustration below, you can observe a demonstration of switching between one and two winners:
 
 <p align="center">
-	<img src="./images/TwoWinners.gif" width="800" alt="Match generation"> 
+	<img src="./images/TwoWinners.gif" width="1200" alt="Changing the number of winners"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the pools view, click **Number of winners** to switch from one qualifier to two and observe the additional dashed arrow. Click it again to return to one qualifier.
 
 As illustrated earlier, the structure of the pools adjusts based on whether one or two winners are chosen.
 The number of winners selected is indicated directly on the button icon,
