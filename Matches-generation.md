@@ -209,8 +209,10 @@ Matches will continue indefinitely, repeating the team order if necessary.
 Feel free to pause at any point and review competitors' rankings for current scores.
 
 <p align="center">
-	<img src="./images/Kachinuki.gif" width="800" alt="Match generation"> 
+	<img src="./images/Kachinuki.gif" width="1200" alt="Kachinuki match generation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the Kachinuki tournament selected, open **Matches**, click **Wizard** and confirm the warning. In the generator, click **Wizard** to order the teams, then **Accept** to create the first match.
 
 ### Draw resolution
 
@@ -268,8 +270,10 @@ In this case, matchups typically begin with the most experienced competitor and 
 especially if avoiding `repeated matches option` is preferred.
 
 <p align="center">
-	<img src="./images/Loop.gif" width="800" alt="Match generation"> 
+	<img src="./images/Loop.gif" width="1200" alt="Loop match generation"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the loop tournament selected, open **Matches**, click **Wizard** and confirm the warning. In the generator, click **Wizard** to order the teams, then **Accept** to generate the matches.
 
 > **Tip:** To sort teams based on their statistics, use the `wizard` button.
 > This feature arranges teams in descending order, starting with those boasting superior statistics and moving down to
@@ -284,8 +288,10 @@ Consequently, the first team entering the shiaijo will play more consecutive mat
 which won't have any consecutive games.
 
 <p align="center">
-	<img src="./images/LoopLimited.gif" width="800" alt="Match generation"> 
+	<img src="./images/LoopLimited.gif" width="1200" alt="Loop without repeated matches"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select the loop tournament and click **Edit**. Enable **Avoid duplicated matches** and save. Open **Matches**, run the **Wizard**, confirm regeneration, order the teams with **Wizard** and click **Accept**.
 
 With this setting activated, the total number of matches aligns with a league format: (t*(t-1))/2.
 The alteration lies solely in how teams are distributed.

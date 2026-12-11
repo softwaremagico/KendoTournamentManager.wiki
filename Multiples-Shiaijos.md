@@ -12,8 +12,10 @@ By default, all shiaijos are included, but by clicking on them, you can switch b
 fights by the corresponding one.
 
 <p align="center">
-	<img src="./images/ShiaijoSelection.gif" width="800" alt="Shiaijo Selection"> 
+	<img src="./images/ShiaijoSelection.gif" width="1200" alt="Shiaijo Selection"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In a tournament with two shiaijos, click the **Shiaijo** selector to cycle through shiaijo A, shiaijo B and all shiaijos. The displayed pools change with the selection.
 
 Moreover, if you have multiple shiaijos and several devices, you can assign each device to a different shiaijo using
 this feature.
