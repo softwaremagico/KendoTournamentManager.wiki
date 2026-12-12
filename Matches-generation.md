@@ -68,14 +68,18 @@ winners.
 This process is automated but ensures that all fights have been completed before proceeding further:
 
 <p align="center">
-	<img src="./images/AdvancingOnTheTournament.gif" width="800" alt="Match generation"> 
+	<img src="./images/AdvancingOnTheTournament.gif" width="1200" alt="Advancing in the championship"> 
 </p>
+
+> 🎬 **GIF walkthrough:** In the last pending duel of the initial pools, record **Men** and **Kote**, select the duel and click **Finish Match**. Review and close the pool ranking; the next phase appears with the two pool winners.
 
 The updates made are reflected in the tournament bracket.
 
 <p align="center">
-	<img src="./images/TournamentTree.gif" width="800" alt="Match generation"> 
+	<img src="./images/TournamentTree.gif" width="1200" alt="Championship bracket after advancing"> 
 </p>
+
+> 🎬 **GIF walkthrough:** After the next phase appears in the matches view, click **Pools** to open the championship bracket and see the pool winners in their new positions.
 
 ## Changing the number of winners that passes the first level
 
@@ -303,7 +307,9 @@ fixtures.
 This feature is beneficial if you wish to create a tournament that isn't predefined in this software.
 
 <p align="center">
-	<img src="./images/Custom.gif" width="800" alt="Match generation"> 
+	<img src="./images/Custom.gif" width="1200" alt="Creating a custom match"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With the custom tournament selected, open **Matches** and click **Add**. Drag one team into each of the red and white positions, then click **Add** to create the match.
 
 No specific settings are associated with this type of tournament.

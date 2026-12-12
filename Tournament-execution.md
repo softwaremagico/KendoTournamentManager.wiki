@@ -154,8 +154,10 @@ Once all scheduled matches have concluded and the rankings are displayed, an opt
 any ties that may exist will be provided.
 
 <p align="center">
-	<img src="./images/Undraw.gif" width="800" alt="Undraw"> 
+	<img src="./images/Undraw.gif" width="1200" alt="Resolving a tie"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Finish the last drawn duel and review the tied team ranking. Click **Undraw**, select Mika and Yuki as the teams' representatives, and click **Accept** to create their deciding duel.
 
 Each participating team selects one representative to compete in the deciding match.
 The daihyōsen is a single-point contest, where the first competitor to score a point is declared the winner, and there is no time limit imposed.
@@ -169,8 +171,10 @@ In cases where multiple teams are involved in a tie, several matches will need t
 The system is designed to assist in creating all necessary tie-breaking matches efficiently.
 
 <p align="center">
-	<img src="./images/MultiplesUndraw.gif" width="800" alt="Multiples Undraw"> 
+	<img src="./images/MultiplesUndraw.gif" width="1200" alt="Resolving a tie between multiple teams"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Finish the last drawn duel and click **Undraw** in the tied ranking. For each of the three team pairings, select one representative per team, then click **Accept** to create the deciding duels.
 
 For instance, if all teams find themselves in a deadlock situation, a series of matches will be arranged accordingly.
 Even after these initial tie-breakers are resolved, should new ties emerge, additional matches will be organized.
