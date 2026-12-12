@@ -336,11 +336,13 @@ The winner will ascend in rank and replace their opponent if that opponent held 
 Conversely, the loser will be disqualified immediately.
 The tournament continues until all teams are eliminated, leaving only one victorious team.
 
-Examine this tournament format and evaluate various scenarios based on match outcomes:
+The following example shows the first challenge and how the tournament continues after it:
 
 <p align="center">
-	<img src="./images/Senbatsu.gif" width="800" alt="Senbatsu"> 
+	<img src="./images/Senbatsu.gif" width="1200" alt="Senbatsu challenge"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Open the Senbatsu matches view, run **Wizard** and confirm the warning. Use **Wizard** to order the teams and accept. Click **Add a new match**, drag an eligible opponent into the white position and add the match. Record **Men** and **Kote** for the challenger and finish the duel; the next challenge selector opens.
 
 It’s important to note that in the final rankings,
 the winning team may not necessarily be the one with the highest number of matches won;

@@ -66,8 +66,10 @@ To illustrate, let's consider a tournament with an initial setup of five pools.
 Below is an example showcasing how the tree structure appears when the aforementioned option is **not** selected.
 
 <p align="center">
-	<img src="./images/GroupsOld.gif" width="800" alt="Groups generated prior version 2.15"> 
+	<img src="./images/GroupsOld.gif" width="1200" alt="Championship groups without early bye resolution"> 
 </p>
+
+> 🎬 **GIF walkthrough:** With **Resolve team byes as soon as possible** disabled, add five initial pools in the championship brackets and switch to two qualifiers per pool. The second phase contains five pools, followed by three in the third phase.
 
 In this scenario, only five pools are formed in the second phase.
 However, in the third phase, `Pool 3` consists of just one team, making it impossible to hold a match, and the team that
@@ -76,8 +78,10 @@ Consequently, this team automatically advances to the semifinals and wins a meda
 compared to the alternative.
 
 <p align="center">
-	<img src="./images/GroupsAsap.gif" width="800" alt="Groups generated after version 2.15"> 
+	<img src="./images/GroupsAsap.gif" width="1200" alt="Championship groups with early bye resolution"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Edit the same championship, enable **Resolve team byes as soon as possible** and save. Open **Matches → Pools** and rebuild five initial pools. With two qualifiers per pool, the second phase now contains eight pools.
 
 Now, if the option is selected, phase two comprises eight pools.
 Among these, only pools four and five have two teams each and thus will participate in matches.

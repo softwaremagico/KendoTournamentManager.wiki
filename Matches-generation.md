@@ -168,8 +168,10 @@ Team4 - Team3
 Here is an example execution showcasing how these processes unfold:
 
 <p align="center">
-	<img src="./images/LeagueLIFO.gif" width="800" alt="Match generation"> 
+	<img src="./images/LeagueLIFO.gif" width="1200" alt="Changing the league match order"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Edit the league and turn off **First team will be the first out when generating the next match**, then save. Open **Matches**, run the **Wizard**, sort the teams and accept to generate the match order.
 
 ### Reverse order
 
