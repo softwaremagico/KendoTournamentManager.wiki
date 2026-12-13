@@ -8,7 +8,7 @@ The feature is enabled with `enable.tenancy=true`, which is the default. With `e
 
 ## First access
 
-On an empty installation, the first successful login creates the `Default` organization and an account with the `SUPER_ADMIN` role. If an active organization already exists but there are no users, the first account is instead added to that existing organization. In both cases, the first account is a `SUPER_ADMIN`.
+On a new installation, configure bootstrap credentials before starting the backend to provision a `SUPER_ADMIN` in the `Default` organization. An anonymous first login does not create an account. See [first access](./First-access) for the configuration steps.
 
 `SUPER_ADMIN` includes every permission available to `ADMIN`, plus platform-level organization management.
 

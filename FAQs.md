@@ -11,14 +11,11 @@ Error connecting to the backend service. gets all failed: can't access property 
 Open your browser's developer tools, navigate to **Application → Local Storage**, and delete the `jwt` key.
 This forces the system to require you to log in again with a fresh token.
 
-### What are the default login credentials?
+### What are the initial login credentials?
 
-If you deployed with `database_populate_default_data=always` (the default), the initial administrator account is:
-
-- **Email:** `admin@test.com`
-- **Password:** `asd123`
-
-**Change these credentials immediately** after your first login.
+There are no universal administrator credentials to use for a new installation. Configure a username and strong
+password for the platform administrator before starting the backend, then sign in with those credentials. See
+[first access](./First-access) for the Docker Compose and standalone configuration settings.
 
 ### I forgot the admin password. How do I reset it?
 

@@ -1,29 +1,23 @@
 # Logging in for the first time
 
-When you first log in, if you run Docker with the `database_populate_default_data` property set to `always`,
-a default admin user will be created.
-This user's email will be `admin@test.com`, and the password will be `asd123`.
-The admin user is the platform administrator (`SUPER_ADMIN`) of the `Default` organization. It has full administrative
-privileges: it can create new users and tenants (from **Administration → Tenants**).
-Remember to change these default credentials promptly for security reasons.
+Before the first login on a new installation, provision a platform administrator with explicit bootstrap credentials.
+An anonymous login cannot create the first `SUPER_ADMIN`.
 
-It's important to note that using the `database_populate_default_data` property with a value of `always` is not
-compatible with setting up database encryption (`database.encryption.key`).
-In this case, the script's data won't be encrypted using your key.
+For Docker Compose, set `BOOTSTRAP_SUPER_ADMIN_USERNAME` and `BOOTSTRAP_SUPER_ADMIN_PASSWORD` in the deployment
+environment or `.env` before starting the backend. For a standalone backend, configure
+`bootstrap.super-admin.username` and `bootstrap.super-admin.password` instead. Use a unique username and a strong,
+unique password; do not use the example credentials shown in the animation below.
 
-However, if you prefer to have an encrypted database, you can set `database_populate_default_data` to `never` and
-configure the `database.encryption.key` with your desired value.
-By doing this, no pre-made initial data will be included during installation.
-Consequently, no default users or data will be generated automatically.
-In such a scenario, when you attempt to log in for the first time, enter the username and password you want to use.
-The application creates the first account as `SUPER_ADMIN` and creates the `Default` organization if no organization
-exists yet.
-For example:
+On startup, the bootstrap process creates a platform administrator in the `Default` organization when both credentials
+are configured and no `SUPER_ADMIN` exists. Once provisioning has succeeded, remove the bootstrap credentials and
+recreate or restart the backend. See the [security migration guide](https://github.com/softwaremagico/KendoTournamentManager/blob/main/documents/UPDATING.md)
+and your [installation instructions](./Installation) for details.
 
-<img align="middle" src="./images/CreatingAdminUser.gif" width="800" alt="Creating the first user"> 
+Open the application and sign in with the credentials you configured:
 
-Please ensure to be cautious of any typos during this step, as it is a one-time process.
-Remember that you will only set the password once without any confirmation.
+<img align="middle" src="./images/CreatingAdminUser.gif" width="1200" alt="Signing in with a provisioned administrator account">
+
+> 🎬 **GIF walkthrough:** Enter the administrator username and password, then click **Take me in** to open the tournament list. The credentials in the GIF belong only to an isolated demonstration environment.
 
 ## User management
 
