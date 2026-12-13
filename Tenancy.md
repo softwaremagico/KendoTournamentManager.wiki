@@ -36,7 +36,7 @@ Only `SUPER_ADMIN` users can manage organizations. Open **Administration -> Tena
 
 To create an organization, enter its name and the credentials of its first administrator:
 
-<img src="./images/OrganizationCreation.gif" width="800" alt="Creating an organization and its administrator">
+<img src="./images/OrganizationCreation.gif" width="1200" alt="Creating an organization and its administrator">
 
 > 🎬 **GIF walkthrough:** Open **Administration → Tenants**, click **Add**, enter the organization name and its first administrator's credentials and details, and click **Create tenant**.
 
@@ -56,7 +56,7 @@ to assign them, or <img src="./icons/user-remove.svg" width="24" alt="Unassign">
 
 For example, to give an existing account access to another organization:
 
-<img src="./images/OrganizationUsers.gif" width="800" alt="Assigning an existing user to an organization">
+<img src="./images/OrganizationUsers.gif" width="1200" alt="Assigning an existing user to an organization">
 
 > 🎬 **GIF walkthrough:** Select the organization, open **Users**, select the existing account and click **Assign**. The check mark in the **Assigned** column confirms the membership.
 
