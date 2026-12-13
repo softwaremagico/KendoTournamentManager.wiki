@@ -238,5 +238,7 @@ it is possible to rectify the tree by following these steps:
 - Complete the most recent match to proceed with the tournament.
 
 <p align="center">
-	<img src="./images/FixingGroupsTeams.gif" width="800" alt="Multiples Undraw"> 
+	<img src="./images/FixingGroupsTeams.gif" width="1200" alt="Correcting group assignments after changing a match result"> 
 </p>
+
+> 🎬 **GIF walkthrough:** Select a completed match and reopen it. Clear the original scores and enter the corrected scores for the other competitor. Select and delete the incorrectly generated match in the next phase, then open the pool designer and choose **Correct the structure of groups that do not have any assigned fight**. Return to the matches and finish the corrected match; the new winner advances to the next phase.
