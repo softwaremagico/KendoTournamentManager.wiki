@@ -141,8 +141,10 @@ Furthermore, you can select the background design for the accreditation and, if 
 sponsors that will be displayed on all accreditations.
 
 <p align="center">
-	<img src="./images/CustomizingImages.gif" width="800" alt="Customizing Images"> 
+	<img src="./images/CustomizingImages.gif" width="1200" alt="Customizing the banner and accreditation images">
 </p>
+
+> 🎬 **GIF walkthrough:** Select the tournament and open **Images**. On the **Banner** tab, upload a custom image. Switch to **Accreditation** and upload an accreditation background; the previews update after each upload.
 
 ### Role selection
 
@@ -180,8 +182,10 @@ Adjust using the arrows on the left menu to select where you want the name to be
 During the generation of the PDF diploma, the participant's name will be placed at the selected position.
 
 <p align="center">
-	<img src="./images/CustomizingDiplomas.gif" width="800" alt="Customizing Diplomas"> 
+	<img src="./images/CustomizingDiplomas.gif" width="1200" alt="Customizing the diploma background and name position">
 </p>
+
+> 🎬 **GIF walkthrough:** Open the **Diplomas** tab in the tournament's image settings and upload a diploma background. Use the down arrows to move the sample name and its guide line into the desired position.
 
 ### Role selection
 
