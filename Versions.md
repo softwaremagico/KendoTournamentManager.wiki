@@ -546,7 +546,7 @@ script.
 
 # From version 3.4.0 to 3.5.0
 
-Add the constraints needed for the new tournament Swiss tournament:
+Add the constraints needed for the new Swiss tournament type and its properties:
 
 ```
 alter table public.tournaments
@@ -566,6 +566,34 @@ alter table public.tournament_extra_properties
         check ((property_key)::text = ANY
                (ARRAY [('MAXIMIZE_FIGHTS'::character varying)::text, ('AVOID_DUPLICATES'::character varying)::text, ('KING_INDEX'::character varying)::text, ('KING_DRAW_RESOLUTION'::character varying)::text, ('DIPLOMA_NAME_HEIGHT'::character varying)::text, ('NUMBER_OF_WINNERS'::character varying)::text, ('LEAGUE_FIGHTS_ORDER_GENERATION'::character varying)::text, ('ODD_FIGHTS_RESOLVED_ASAP'::character varying)::text, ('SENBATSU_CHALLENGE_DISTANCE'::character varying)::text, ('SWISS_ROUNDS'::character varying)::text, ('SWISS_TIE_BREAK_RULE'::character varying)::text, ('SWISS_AVOID_REPEATED_PAIRINGS'::character varying)::text]));
 
+```
+
+Version 3.5.0 also adds the `SWISS_WINNER` and `BUCHHOLZ_WHISPERER` achievement types. Hibernate `ddl-auto=update`
+creates new columns but does **not** refresh existing `CHECK` constraints, so databases upgraded from 3.4.x may still
+have an `achievements_achievement_type_check` constraint that rejects the new values when achievements are generated
+(`DataIntegrityViolationException: ... violates check constraint "achievements_achievement_type_check"`). Update the
+constraint to include the full current enum list.
+
+**PostgreSQL:**
+
+```sql
+ALTER TABLE achievements DROP CONSTRAINT IF EXISTS achievements_achievement_type_check;
+
+ALTER TABLE achievements
+    ADD CONSTRAINT achievements_achievement_type_check
+        CHECK ((achievement_type)::text = ANY
+               (ARRAY [('BILLY_THE_KID'::character varying)::text, ('LETHAL_WEAPON'::character varying)::text, ('TERMINATOR'::character varying)::text, ('JUGGERNAUT'::character varying)::text, ('THE_KING'::character varying)::text, ('LOOKS_GOOD_FROM_FAR_AWAY_BUT'::character varying)::text, ('I_LOVE_THE_FLAGS'::character varying)::text, ('THE_TOWER'::character varying)::text, ('THE_CASTLE'::character varying)::text, ('ENTRENCHED'::character varying)::text, ('A_LITTLE_OF_EVERYTHING'::character varying)::text, ('BONE_BREAKER'::character varying)::text, ('FLEXIBLE_AS_BAMBOO'::character varying)::text, ('SWEATY_TENUGUI'::character varying)::text, ('THE_WINNER'::character varying)::text, ('THE_WINNER_TEAM'::character varying)::text, ('SWISS_WINNER'::character varying)::text, ('BUCHHOLZ_WHISPERER'::character varying)::text, ('WOODCUTTER'::character varying)::text, ('HEAD_SHOT'::character varying)::text, ('YOU_ARE_UNDER_ARREST'::character varying)::text, ('THE_NEVER_ENDING_STORY'::character varying)::text, ('LOVE_SHARING'::character varying)::text, ('MASTER_THE_LOOP'::character varying)::text, ('TIS_BUT_A_SCRATCH'::character varying)::text, ('FIRST_BLOOD'::character varying)::text, ('DARUMA'::character varying)::text, ('STORMTROOPER_SYNDROME'::character varying)::text, ('V_FOR_VENDETTA'::character varying)::text, ('SITH_APPRENTICES_ALWAYS_KILL_THEIR_MASTER'::character varying)::text, ('DETHRONE_THE_KING'::character varying)::text, ('CLIMB_THE_LADDER'::character varying)::text, ('LONG_PATH'::character varying)::text]));
+```
+
+**MySQL 8.0.16+** (check constraints are enforced; the constraint name may differ, inspect with
+`SELECT CONSTRAINT_NAME FROM information_schema.TABLE_CONSTRAINTS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'achievements' AND CONSTRAINT_TYPE = 'CHECK';`):
+
+```sql
+ALTER TABLE achievements DROP CHECK achievements_achievement_type_check;
+
+ALTER TABLE achievements
+    ADD CONSTRAINT achievements_achievement_type_check
+        CHECK (achievement_type IN ('BILLY_THE_KID','LETHAL_WEAPON','TERMINATOR','JUGGERNAUT','THE_KING','LOOKS_GOOD_FROM_FAR_AWAY_BUT','I_LOVE_THE_FLAGS','THE_TOWER','THE_CASTLE','ENTRENCHED','A_LITTLE_OF_EVERYTHING','BONE_BREAKER','FLEXIBLE_AS_BAMBOO','SWEATY_TENUGUI','THE_WINNER','THE_WINNER_TEAM','SWISS_WINNER','BUCHHOLZ_WHISPERER','WOODCUTTER','HEAD_SHOT','YOU_ARE_UNDER_ARREST','THE_NEVER_ENDING_STORY','LOVE_SHARING','MASTER_THE_LOOP','TIS_BUT_A_SCRATCH','FIRST_BLOOD','DARUMA','STORMTROOPER_SYNDROME','V_FOR_VENDETTA','SITH_APPRENTICES_ALWAYS_KILL_THEIR_MASTER','DETHRONE_THE_KING','CLIMB_THE_LADDER','LONG_PATH'));
 ```
 # From version 2.16.0 to 2.17.0
 
