@@ -101,7 +101,8 @@ For participant insertion, the header should read:  `Name;Lastname;idCard;Club;C
 The first line is used as the header. Header names are case-insensitive, may be reordered and may start with `#`.
 The importer splits on semicolons; quoting does not protect a semicolon inside a value.
 Create or import clubs first: the importer looks up the club by name and city and does not create it if not found.
-A participant whose club cannot be resolved is rejected. Review the failed rows after importing.
+A participant whose club cannot be resolved is rejected. An import error may occur after other rows were already
+saved, so inspect the resulting participant list before correcting the file and retrying.
 
 > **Note:** Participants are identified by their ID. If a participant with an existing ID is found in the database, they will be excluded from addition.
 

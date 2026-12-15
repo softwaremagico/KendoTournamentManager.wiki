@@ -10,7 +10,7 @@ endpoints by functional area.
 
 | Installation | Base URL |
 |--------------|----------|
-| Source build (default) | `http://localhost:8080/` |
+| Source build (default) | `http://localhost:8080/kendo-tournament-backend/` |
 | Docker images | `https://<machine_domain>/kendo-tournament-backend/` |
 
 ### Authentication
@@ -42,19 +42,34 @@ Authorizations are granted to the caller's active role:
 |------|-------|
 | `GUEST` | Temporary user logging in through a tournament QR code. |
 | `PARTICIPANT` | Competitors logging in through a personal/stats QR code. |
-| `VIEWER` | Read access inside the tenant. |
+| `VIEWER` | Primarily read access inside the tenant; some endpoints also allow changes, as noted below. |
 | `EDITOR` | Read + write access inside the tenant. |
 | `ADMIN` | Administer users and tournament data inside the tenant. |
 | `SUPER_ADMIN` | Platform administrator with tenant management and administrator permissions. |
 
-Roles listed in the "Auth" column of this page are the ones authorized by the
-endpoint (`@PreAuthorize`). Endpoints without an entry in that column require
-any valid JWT (`GUEST`, `PARTICIPANT`, `VIEWER`, `EDITOR`, `ADMIN`).
+The "Auth" column summarizes endpoint authorization. `VIEWER`, `EDITOR` and `ADMIN` entries indicate the
+minimum ordinary role documented for that endpoint, not necessarily every special role allowed. Guest and participant
+access can have additional resource-specific restrictions. Consult the running instance's OpenAPI documentation and
+the relevant endpoint for exact authorization; a valid JWT alone does not grant access to every endpoint.
 
 ### Content types
 
 JSON is used unless explicitly noted (`application/pdf`, `image/png`,
 `text/plain`, `multipart/form-data`).
+
+### Example: list clubs with a Bearer token
+
+1. Send `POST /auth/public/login` with JSON containing `username` and `password`, without requesting cookie mode.
+2. Read the JWT from the response's `Authorization` header. Treat that header as a secret.
+3. Use it as a Bearer credential for subsequent requests, for example:
+
+   ```bash
+   curl -H "Authorization: Bearer $TOKEN" "$BASE_URL/clubs"
+   ```
+
+Set `BASE_URL` to the backend context URL above and `TOKEN` to the returned JWT. Use HTTPS outside local
+development, and avoid exposing credentials in shell history or logs. For browser cookie mode, see
+[Authentication](#authentication).
 
 ---
 
@@ -346,13 +361,18 @@ Editors, administrators and platform administrators can review submissions in th
 
 ## CSV import — `/csv`
 
-All endpoints store their errors as failed attempts in the response.
+These endpoints read UTF-8 multipart files under the `file` field. If any row fails, the service raises an
+import error instead of returning the failed rows as a successful response. Some earlier rows may already have
+been saved; check the resulting data and correct the file before retrying. Existing clubs and teams can be updated
+by an import, so retrying is not necessarily a no-op. See [clubs](./Adding-clubs#adding-clubs-via-csv),
+[participants](./Adding-participants#adding-participants-via-csv) and
+[teams](./Tournament-definition#adding-teams-via-csv).
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
 | `POST` | `/csv/clubs` | `EDITOR` | Imports clubs from a `file` multipart. |
 | `POST` | `/csv/participants` | `EDITOR` | Imports participants from a `file` multipart. |
-| `POST` | `/csv/teams` | `EDITOR` | Imports teams (not linked to a tournament). |
+| `POST` | `/csv/teams` | `EDITOR` | Imports teams; each row must resolve its tournament by name. |
 | `POST` | `/csv/teams/tournaments/{tournamentId}` | `EDITOR` | Imports teams into a tournament. |
 | `POST` | `/csv/groups-link/tournaments/{tournamentId}` | `EDITOR` | Imports championship arrows / group links of a tournament. |
 
@@ -361,6 +381,8 @@ All endpoints store their errors as failed attempts in the response.
 ## Files and images — `/files`
 
 Images are returned and accepted inside `ParticipantImageDTO` / `TournamentImageDTO` (JSON), or as `multipart/form-data` uploads.
+The current backend explicitly permits `VIEWER` on several image upload and delete endpoints, as shown below.
+Do not assume that `VIEWER` is strictly read-only when granting API access.
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
@@ -408,8 +430,8 @@ are: `/tournaments`, `/participants`, `/teams`, `/fights`, `/duels`, `/roles`,
 |--------|------|------|-------------|
 | `GET` | `{base}` | `VIEWER` | Gets all entities. |
 | `POST` | `{base}/ids` | `VIEWER` | Gets the entities whose IDs are in the body collection. |
-| `GET` | `{base}/count` | any | Counts all entities. |
-| `GET` | `{base}/{id}` | `VIEWER` | Gets one entity by id (participants additionally allow `PARTICIPANT`). |
+| `GET` | `{base}/count` | `GUEST`, `VIEWER`, `EDITOR`, `ADMIN` | Counts entities; resource-specific restrictions may apply. |
+| `GET` | `{base}/{id}` | `VIEWER` | Gets one entity by id. Some services allow additional roles, subject to resource-specific restrictions. |
 | `POST` | `{base}` | `EDITOR` | Creates one entity (`201`). |
 | `POST` | `{base}/list` | `EDITOR` | Creates a list of entities (`201`). |
 | `DELETE` | `{base}/{id}` | `EDITOR` | Deletes one entity (`204`). |
