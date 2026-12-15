@@ -35,29 +35,26 @@ On the security level, you must perform the next actions to ensure that your run
 
 #### Update the database encryption key
 
-The property `database.encryption.key` is used for database encryption.
-This value must be kept in secret.
-If the property is left empty, no encryption is applied on the database.
-Some examples of use are:
+The property `database.encryption.key` protects supported sensitive database fields; it is not full-database
+encryption. Keep it secret and retain the same key across restarts and upgrades. If it is left empty, field
+encryption is disabled. Configure a long, random key through the deployment environment, for example:
 
 ```
-database.encryption.key=mypassword
+DATABASE_ENCRYPTION_KEY=<long-random-secret>
 ```
 
-If you set your database to be encrypted, please remove or comment the
-line `spring.sql.init.data-locations=optional:classpath*:database/*.sql` that includes all predefined scripts to
-populate the login credentials.
-As the data provided on these scripts are not encrypted and therefore incompatible with your key.
+Generate the secret using a trusted local tool such as `openssl rand -hex 32`, then store it securely.
+Do not change or remove an existing key without a tested data migration and verified backup: doing so does not
+re-encrypt existing records.
 
 #### JWT secret key
 
-This setting configures the encryption token used for the communication between the frontend and the backend. Any value
-is fine here meanwhile, it is kept secret. If `jwt_secret` is left empty, the system will generate a random one on
-start.
-Random is more secure, but any user will be forced to log in into the system again if the server is restarted.
+`jwt.secret` signs authentication tokens and invitations; it does not encrypt network traffic. Use HTTPS for
+transport and supply a long, unique random secret through `JWT_SECRET`. Keep it stable and secret. If left empty,
+the backend generates a new secret on startup: existing sessions and signed invitations become invalid on restart.
 
 ```
-jwt.secret=anotherpassword
+JWT_SECRET=<different-long-random-secret>
 ```
 
 ### Database configuration

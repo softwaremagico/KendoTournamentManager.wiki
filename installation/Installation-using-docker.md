@@ -211,18 +211,14 @@ database_port=5432
 
 ## Security passwords
 
-Variable `jwt_secret` is used for encrypting JWT token related to the REST API authorization. Please change it and avoid
-using the default one. If `jwt_secret` is left empty, the system will generate a random one on start. Random is more
-secure, but any user will be forced to log in into the system again if the server is restarted.
+Set `jwt_secret` to a unique, long random secret. It signs JWTs and invitations, but does not encrypt network
+traffic; use HTTPS. The maintained Compose stack requires this value. In a backend configuration where it is
+allowed to be empty, a random secret is generated on each start, invalidating existing sessions and invitations.
 
-Variable `database_encryption_key` will encrypt some personal data information stored on a database, to ensure a
-higher level of privacy.
-If you want to check the content of your database using any other external software, please leave this variable with a
-blank value.
-Otherwise, change the default value to any other that only you know.
-Remember that if you set your database to be encrypted, the property `database_populate_default_data` must be set
-to `never`, as the pre-made script has data that is
-not encrypted and therefore incompatible with your encryption.
+`database_encryption_key` protects supported sensitive fields, not the entire database. Choose a long random key
+for a new deployment, keep it secret and back it up securely. An empty value disables field encryption.
+Preserve the existing key when upgrading: changing or clearing it does not migrate existing records and can make
+them unreadable. Back up and test any key migration before applying it.
 
 # Using REVERSE PROXY and SSL certificates
 
@@ -232,26 +228,17 @@ Wait for a few minutes and ensure that your domain is redirected to this applica
 
 ### Changing Traefik dashboard password
 
-Remember that you can check the Traefik status accessing to its dashboard.
-By default, is protected by user `admin` and password `0b186336d5`.
-I recommend changing it as soon as possible.
+The maintained Compose configuration requires an administrator-provided `TRAEFIK_BASIC_AUTH_USERS` hash;
+there is no safe universal dashboard password. Generate a unique credential before exposing the service, and
+restrict network access to the dashboard and API documentation.
 For this purpose, you can use `htpasswd` tool on a
 Unix system:
 
 ```
-echo $(htpasswd -nB user) | sed -e s/\\$/\\$\\$/g
+htpasswd -nB -C 12 admin
 ```
 
-The `sed` command is due to the docker-compose needs to scape any `$` character to `$$`. Ensure that is the case in your
-output.
-
-Finally, update the `docker-compose.yml` file with the obtained password, replacing the next line with the content
-obtained from the value obtained on the previous step:
-
-```
-  - "traefik.http.middlewares.auth.basicauth.users=admin:<<put here your new hashed password>>"
-```
-
-Regenerate the docker container with
-a `docker-compose build --no-cache kendo-tournament-rproxy && docker-compose up -d kendo-tournament-rproxy` and the new
-password will be used.
+Put the complete generated `admin:...` value in `TRAEFIK_BASIC_AUTH_USERS` in the deployment's `.env`, keeping
+that file private. Recreate the affected services using the deployment's Compose configuration. See the
+[maintained dashboard instructions](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/README.md#traefik-dashboard)
+for details.

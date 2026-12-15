@@ -88,11 +88,13 @@ column type changes, renamed columns, or constraint modifications. Those cases a
 
 > **Tip:** Always back up your database before updating to a new version.
 
-> **Tip:** For Docker deployments, updating is as simple as pulling the new image and restarting the stack:
+> **Tip:** For Docker deployments that pull prebuilt images, after reading and completing all applicable migration
+> steps and verifying your backup, pull the intended version and restart the stack:
 > ```bash
 > docker-compose pull && docker-compose up -d
 > ```
-> Exceptions, including the database major-version upgrade for 3.7.0, require the steps below first.
+> Check the Compose image tags first; building images locally requires the corresponding build procedure instead.
+> Database major-version upgrades, including 3.7.0, require the steps below first.
 
 ---
 
@@ -112,7 +114,7 @@ participants. A manual migration is required before the first 3.8.0 start.
    | 2 | [`3.8.0-registration-review-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-postgresql.sql) | [`3.8.0-registration-review-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-registration-review-mysql.sql) |
    | 3 | [`3.8.0-participant-id-hash-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-postgresql.sql) | [`3.8.0-participant-id-hash-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-hash-mysql.sql) |
    | 4 | [`3.8.0-participant-id-unique-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-postgresql.sql) | [`3.8.0-participant-id-unique-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-participant-id-unique-mysql.sql) |
-   | 5 | [`3.8.0-guest-invitation-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-postgresql.sql) | [`3.8.0-guest-invitation-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/test/self-registration-e2e/documents/migrations/3.8.0-guest-invitation-mysql.sql) |
+   | 5 | [`3.8.0-guest-invitation-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-guest-invitation-postgresql.sql) | [`3.8.0-guest-invitation-mysql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.8.0-guest-invitation-mysql.sql) |
 
 3. Before starting 3.8.0, apply the tournament extra-property key update below when applicable.
 4. Start 3.8.0. Hibernate `ddl-auto=update` completes the remaining non-destructive schema changes.
@@ -211,7 +213,7 @@ before creating the unique index; the migration fails rather than deleting or co
 The guest invitation script adds an independent revocation version. **Existing guest QR codes must be regenerated**
 after the upgrade: older tickets have no expiry or version and are rejected. New guest links expire after 30 days.
 An editor or administrator can revoke them with `POST /qr/guest/tournament/{tournamentId}/renew`; guest JWTs already
-issued remain valid until their own expiry. The step 5 links point to the integration branch until 3.8.0 reaches `main`.
+issued remain valid until their own expiry.
 
 MySQL DDL commits implicitly, so restore the verified backup instead of rerunning a partially applied script. The
 self-registration and participant unique scripts are guarded and safe to rerun after a partial failure; the participant
