@@ -46,13 +46,13 @@ Remember that each group will establish a basic league structure.
 
 > 🎬 **GIF walkthrough:** In the populated pools view, click **Wizard** and confirm the warning. The generated matches appear in the matches view; use **Going back** to return to the tournaments list.
 
-By default, the feature `saotori shiai` is turned on, generating a round-robin league.
-If turned off, it means that each team participates in a maximum of two matches:
+When `Generate the maximum number of matches` is enabled, each pool uses a full round-robin.
+If it is disabled, each team participates in at most two matches:
 For instance, if there are three teams in the first pool, each team plays two matches;
 while in the second pool with only two teams, one match suffices.
 
-To switch to a full round-robin format (all versus all, or *saotori shiai*) for each group, select **Championship** in
-the main tournament form and change the `Generate the maximum number of matches` option. The field appears with the
+To choose the format for each group, select **Championship** in
+the main tournament form and check the `Generate the maximum number of matches` option. The field appears with the
 tournament's other properties when that type is selected; it can also be changed by editing the tournament.
 For example, with 15 competitors participating individually in a tournament, you can expand to a larger tournament
 bracket.
@@ -108,7 +108,7 @@ with the second winner being transferred to the connected group via a dashed arr
 # League
 
 In a league setup, each team competes against all others.
-This results in a total of $t*(t-1)/2 matches being generated, where 't' represents the number of teams.
+This results in a total of `t*(t-1)/2` matches being generated, where `t` represents the number of teams.
 An efficient way to speed up the league is by having all teams (except the first) engage in two consecutive matches.
 
 To determine the team order, you have options available.
@@ -150,7 +150,7 @@ As you can see on the previous example, the order of the fights usually is:
 
 ```
 Team1 - Team2
-Team3 - Team3
+Team3 - Team2
 Team3 - Team4
 ...
 ```

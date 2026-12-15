@@ -24,8 +24,9 @@ devices.
 
 ## Data Synchronization
 
-Data across the shiaijos is updated automatically in real-time via WebSockets. As long as the client remains connected to the application, they will receive all
-score updates.
+Data across shiaijos is updated via WebSockets while clients remain connected to the application.
+If a device loses connectivity, reconnect and verify its displayed scores before continuing; do not assume that
+an offline display has received every update.
 This functionality offers several advantages:
 
 - Individuals can use their mobile devices to [access the scoreboard](./Extra-features) and monitor

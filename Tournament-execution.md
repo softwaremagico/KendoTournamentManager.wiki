@@ -106,6 +106,14 @@ When two faults are added, a hansoku point will be automatically assigned to the
 > demonstrated in various examples.
 > Be careful, as if you choose the second method, the system will set automatic hansokus to the outer position if no other score is set yet.
 
+### Missing opponent (fusen-gachi)
+
+If a generated duel has a competitor on only one side, selecting and finishing that duel assigns two
+**fusen-gachi** scores to the present competitor. For example, in a team match with an unfilled position on the
+white side, finish that position's duel to record the walkover for the red competitor.
+Reopening the duel clears the automatically assigned fusen-gachi scores. Verify team composition and the event's
+rules before recording the result; substitutes can be brought into active positions as described above.
+
 # Advancing on the matches
 
 Once the time expires or one competitor earns two points, the match must conclude.
