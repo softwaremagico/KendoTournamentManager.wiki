@@ -128,10 +128,14 @@ all `SUPER_ADMIN` tenant endpoints below return `404`.
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
-| `GET` | `/info/health-check` | public | Liveness probe. |
+| `GET` | `/info/health-check` | public | Checks database connectivity and disk usage. Returns HTTP 200 when healthy, otherwise 503; results are briefly cached. |
 | `GET` | `/info/latest-version` | public | Latest published version (text). |
 | `GET` | `/info/app-config` | public | Front-end configuration as JSON, e.g. `{"tenancyEnabled": true}`. |
 | `GET` | `/` | public | Redirects to the Swagger UI (`/swagger-ui/index.html`). |
+
+Spring Actuator also exposes public `/actuator/health/liveness` and `/actuator/health/readiness` probes under
+the backend context path. Detailed actuator health and metrics require administrator access. The exact deployed
+version and proxy configuration determine which probes are reachable externally.
 
 ---
 

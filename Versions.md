@@ -248,6 +248,10 @@ itself is a separate manual step described below.
 
 ## Index update script
 
+Check which indexes already exist before applying these statements. Run PostgreSQL `CREATE INDEX CONCURRENTLY`
+outside a transaction block; the MySQL statements are not guarded against an existing index name and DDL commits
+implicitly. Test the commands on a restored copy and monitor the database during index creation.
+
 ```sql
 -- PostgreSQL
 CREATE INDEX CONCURRENTLY IF NOT EXISTS ind_duels_by_fight_duel ON duels_by_fight (duel_id);
@@ -404,7 +408,8 @@ Run `SELECT version();` in the client to verify that it connects to the upgraded
 
 1. Stop the application writers but **keep the old database container running** for the dump.
 2. Dump every database, role and tablespace with the tools of the new version (replace the placeholders with your
-   network and credentials):
+network and credentials). `pg_dumpall` needs suitable database privileges; verify the dump includes the databases
+and roles required by the installation. Do not put real passwords in shared shell history or published logs:
 
 ```bash
 docker run --rm --network <compose-network> -e PGPASSWORD=<database-password> postgres:19.0 \
