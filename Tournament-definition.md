@@ -280,7 +280,7 @@ Imagine a pool from a tournament with four teams. And the final values are:
 
 | Team 4  |   |   |   |   |   | Team 1    |
 |---------|---|---|---|---|---|-----------|
-| Paul    | M | M | X |   |   | Sempronio |
+| Paul    | M | M |   |   |   | Sempronio |
 | Pierre  |   | M | X | M |   | Tizio     |
 | Jacques |   |   | X |   |   | Caio      |
 
