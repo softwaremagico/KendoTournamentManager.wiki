@@ -5,9 +5,9 @@ The program is structured into two main sections:
 
 ## Data registration
 
-Prior to establishing a tournament, all participants, clubs, teams, and other necessary data must be entered into the
-database.
-Any missing information will not be available within the program.
+Register the clubs and participants you need first. Then create the tournament, assign participants their roles and
+create its teams. Clubs and participants can be reused in later events; teams belong to a tournament.
+Alternatively, organizers can collect and review [self-registration requests](./Tournament-Self-Registration).
 
 ![Data Registration](./Diagrams/Data%20Register.svg)
 

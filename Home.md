@@ -92,7 +92,8 @@ field. The recommended installation method is [Docker](./installation/Installati
 process.
 
 Additionally, you will need some hardware resources.
-A server connected to the internet with either a domain or public IP address is necessary.
+A server reachable by the devices used at the event is necessary. A public domain and Internet access are needed for
+the public HTTPS/Let's Encrypt deployment, but a local-only trial does not require public Internet access after setup.
 A basic Raspberry Pi device suffices if available, or alternatively, any cloud hosting solution
 can be suitable.
 The choice of solution and hardware lies with you as we solely provide the software.

@@ -4,6 +4,12 @@ On the file `docker/.env` you can customize easily some properties
 described [on the configuration](./Installation-using-the-release-binaries#configuration).
 Please take a look at the next sections to understand what can/must be changed:
 
+> **Current deployments:** Prefer the maintained
+> [Docker deployment guide](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/README.md)
+> and the matching [Compose examples](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples).
+> The manual localhost edits below are historical and may not match the current Compose files or browser security
+> requirements. Configure bootstrap credentials and unique secrets, and use HTTPS for non-local access.
+
 ## Using a custom domain
 
 By default, I am assuming that you are deploying this application as a docker container on a server in the cloud.
@@ -45,7 +51,9 @@ protocol=http
 websocket_protocol=http
 ``` 
 
-Since the system will be installed on localhost, SSL certificates are not required.
+For an isolated localhost trial, browsers may treat `http://localhost` as a secure context. This exception does not
+generally apply to a LAN IP address or remote HTTP host. Current browser sessions use `Secure` cookies: use HTTPS
+for access from other devices and verify camera, QR and WebSocket access in the target browsers.
 
 In the `docker/docker-compose.yml` file, comment out the following lines by adding a `#` at the beginning:
 
