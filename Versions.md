@@ -401,7 +401,7 @@ Run `SELECT version();` in the client to verify that it connects to the upgraded
 
 ### Manual migration: PostgreSQL 14 → 19
 
-1. Stop the application and the old database container.
+1. Stop the application writers but **keep the old database container running** for the dump.
 2. Dump every database, role and tablespace with the tools of the new version (replace the placeholders with your
    network and credentials):
 
@@ -410,21 +410,17 @@ docker run --rm --network <compose-network> -e PGPASSWORD=<database-password> po
   pg_dumpall -h kendo-tournament-database -U <database-user> > db-backup.sql
 ```
 
-3. Back up the old volume physically:
+3. Verify the logical dump, stop the old database container, then back up the old volume physically:
 
 ```bash
 docker run --rm -v <old-volume>:/volume:ro -v "$PWD":/backup alpine:3.22 \
   tar czf /backup/postgres-volume.tar.gz -C /volume .
 ```
 
-4. Remove the old container and volume, then start `postgres:19.0`. **PostgreSQL 18+ changed the data directory**, so the
-   volume must be mounted at `/var/lib/postgresql` (not `/var/lib/postgresql/data`). The Compose files in this repository
-   already use the new path.
-
-```bash
-docker volume rm <old-volume>
-docker compose --env-file docker/.env -f docker/docker-compose.yml up -d kendo-tournament-database
-```
+4. Verify the physical backup. Configure the target Compose deployment to use
+a **different, new volume**, and start `postgres:19.0` against that volume. Keep the old volume untouched for rollback.
+**PostgreSQL 18+ changed the data directory**: mount the new volume at `/var/lib/postgresql` (not
+`/var/lib/postgresql/data`). Check the target Compose configuration before starting it.
 
 5. Restore the dump and refresh the planner statistics:
 
@@ -435,8 +431,9 @@ docker exec -e PGPASSWORD=<database-password> kendo-tournament-database \
   vacuumdb -U <database-user> -d <database-name> --analyze
 ```
 
-   Errors such as `database already exists` for objects created by the image initialization are harmless; `psql`
-   continues unless `ON_ERROR_STOP` is set.
+   The image may already have created a role or database also present in the dump. Inspect every restore error
+   and confirm the intended objects, owners and data were restored; do not assume errors are harmless. `psql`
+   continues after errors unless configured otherwise.
 
 6. Compare the number of tables in `<database-name>` with the old database before starting the backend.
 
@@ -453,8 +450,8 @@ docker exec -e MYSQL_PWD=<database-password> kendo-tournament-database \
 2. If the source is **MySQL 8.0**, restore this dump into a temporary `mysql:8.4.13` instance first, dump it again, and
    use that second dump for the final restore. MySQL 8.0 → 9.7 LTS is not a supported upgrade path.
 
-3. Back up the old volume, remove the old container and volume, then start `mysql:9.7.4` with a fresh volume mounted at
-   `/var/lib/mysql`.
+3. Back up the old volume and verify the backup, then stop the old database. Configure and start `mysql:9.7.4`
+   with a different fresh volume mounted at `/var/lib/mysql`. Keep the old volume for rollback.
 
 4. Restore the dump and verify:
 
