@@ -8,8 +8,10 @@
 Error connecting to the backend service. gets all failed: can't access property "code", Ie.error is null
 ```
 
-Open your browser's developer tools, navigate to **Application → Local Storage**, and delete the `jwt` key.
-This forces the system to require you to log in again with a fresh token.
+Check that the backend is healthy and reachable first. Sign out and sign in again to establish a fresh browser session.
+Current versions use an `HttpOnly` session cookie rather than a JWT in local storage; see
+the [browser authentication migration guide](https://github.com/softwaremagico/KendoTournamentManager/blob/main/documents/security/browser-authentication-migration.md)
+for HTTPS, cookie and proxy requirements.
 
 ### What are the initial login credentials?
 
@@ -20,13 +22,14 @@ password for the platform administrator before starting the backend, then sign i
 ### I forgot the admin password. How do I reset it?
 
 Passwords are stored in BCrypt format in the `authenticated_users` table of the database.
-Generate a new BCrypt hash using an online tool such as [bcrypt-generator.com](https://bcrypt-generator.com/) and
-update the `password` column directly in the database.
+If another administrator is available, ask them to reset the password through user management.
+Do not submit a real password to an online hash generator. If direct database recovery is necessary, back up the
+database first and generate a BCrypt hash locally using a trusted tool before updating the relevant user's password.
 
 ### Can I run the application without Docker?
 
 Yes. You can run the backend as a standalone JAR (`java -jar kendo-tournament-backend.jar`) and serve the frontend
-from any static web server (Apache, Nginx, etc.). See the
+from a web server configured for the frontend's per-response CSP nonce. See the
 [installation from release binaries](./installation/Installation-using-the-release-binaries) page for details.
 
 ### Which database engines are supported?
@@ -53,9 +56,10 @@ on the score you want to change, and select the correct value.
 
 ### What happens when two teams are tied?
 
-The system detects ties automatically after all scheduled matches in a group are completed and offers the option to
-create a **daihyōsen** (golden point) tie-breaking match. Multiple rounds of tie-breaking matches are supported if
-more than two teams are tied.
+Depending on the tournament format and ranking, the system can offer a **daihyōsen** (golden point) tie-breaking
+match after the scheduled matches are completed. Multiple rounds of tie-breaking matches are supported if
+more than two teams are tied. Swiss tournaments first apply their configured
+[tie-break criteria](./Tournament-Swiss#swiss-tie-break-resolution-order).
 
 ### Can I use the same participant in multiple tournaments?
 
@@ -104,7 +108,9 @@ Yes. The backend exposes a fully documented REST API (OpenAPI 3). Access the int
 https://<your-domain>/kendo-tournament-backend/swagger-ui/index.html
 ```
 
-All endpoints are secured with JWT Bearer authentication.
+Most endpoints require authentication; login, health checks and some registration endpoints are public.
+Scripts can use JWT Bearer authentication, while the browser uses cookies and CSRF protection.
+See the [API reference](./REST-API-Reference#authentication).
 
 ---
 

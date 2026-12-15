@@ -45,7 +45,7 @@ Authorizations are granted to the caller's active role:
 | `VIEWER` | Read access inside the tenant. |
 | `EDITOR` | Read + write access inside the tenant. |
 | `ADMIN` | Administer users and tournament data inside the tenant. |
-| `SUPER_ADMIN` | Platform role; only tenant management is available to it. |
+| `SUPER_ADMIN` | Platform administrator with tenant management and administrator permissions. |
 
 Roles listed in the "Auth" column of this page are the ones authorized by the
 endpoint (`@PreAuthorize`). Endpoints without an entry in that column require
@@ -66,8 +66,8 @@ The whole authentication and user/tenant management API lives under the `/auth` 
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
-| `POST` | `/auth/public/login` | public | Logs in. Body: `{username, password, tenant}`. The `tenant` is the organization name shown in the login screen. In Bearer mode the JWT, expiration and session are returned in the response headers (`Authorization`, `Expires`, `X-Session`); in cookie mode the JWT is set as an `HttpOnly` cookie and only non-secret metadata (`Expires`, `X-Session`, `X-Tenant-Id`, `X-Roles`) is returned. |
-| `POST` | `/auth/public/login/guest` | public | Guest login. Body: `{name, lastname, clubId, tournamentId}`. Starts a `GUEST` session. |
+| `POST` | `/auth/public/login` | public | Logs in. Body: `{username, password}`. The backend selects the user's last available organization. In Bearer mode the JWT, expiration and session are returned in the response headers (`Authorization`, `Expires`, `X-Session`); in cookie mode the JWT is set as an `HttpOnly` cookie and only non-secret metadata (`Expires`, `X-Session`, `X-Tenant-Id`, `X-Roles`) is returned. |
+| `POST` | `/auth/public/login/guest` | public | Guest login. Body: `{tournamentId, ticket}`; the signed ticket comes from the tournament QR code. Starts a `GUEST` session. |
 | `POST` | `/auth/public/participant/token` | public | Exchanges a temporal participant token (from a QR code) for a `PARTICIPANT` session. |
 | `POST` | `/auth/jwt/renew` | any | Renews the session. `GET` is retained only for legacy Bearer clients; cookie-authenticated `GET` renewal is rejected. |
 | `POST` | `/auth/logout` | public | Clears the browser session and CSRF cookies. Safe to call with an expired session. |
@@ -96,11 +96,16 @@ all `SUPER_ADMIN` tenant endpoints below return `404`.
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
-| `GET` | `/auth/public/tenants` | public | Returns the organization name only when the platform has exactly one active tenant (used by the login screen auto-selection). With tenancy disabled it always returns `["Legacy organization"]`. |
+| `GET` | `/auth/public/tenants` | public | Returns the organization name only when the platform has exactly one active tenant. With tenancy disabled, returns the configured default organization's name if present. |
 | `GET` | `/auth/tenants` | `SUPER_ADMIN` | Lists all tenants with id, name and active state. |
+| `GET` | `/auth/tenants/available` | `VIEWER`, `EDITOR`, `ADMIN`, `SUPER_ADMIN` | Lists active organizations available to the current user. |
+| `POST` | `/auth/tenants/{tenantId}/select` | `VIEWER`, `EDITOR`, `ADMIN`, `SUPER_ADMIN` | Switches to an active organization of which the user is a member, remembers it and returns a refreshed session. |
 | `POST` | `/auth/tenants` | `SUPER_ADMIN` | Creates a tenant and its first `ADMIN` user. Body: `{tenant, username, password, name, lastname}`. Returns `201` with the new user and non-secret login metadata; `409` if the tenant already exists. The caller's own session is not replaced by the new tenant administrator. |
+| `GET` | `/auth/tenants/{tenantId}/users` | `SUPER_ADMIN` | Lists users and their membership in the organization. |
+| `POST` / `DELETE` | `/auth/tenants/{tenantId}/users` | `SUPER_ADMIN` | Assigns or removes existing users. Body: `{"usernames":["username"]}`. A user must retain at least one organization. |
 | `PATCH` | `/auth/tenants/{tenantId}` | `SUPER_ADMIN` | Renames or activates/deactivates a tenant. Body: `{name, active}`. |
 | `DELETE` | `/auth/tenants/{tenantId}/data` | `SUPER_ADMIN` | Deletes all data of a tenant (users, clubs, participants, tournaments, teams, fights, results, statistics, images, including join tables) but **keeps the tenant registration**. Never touches other tenants. |
+| `DELETE` | `/auth/tenants/{tenantId}` | `SUPER_ADMIN` | Deletes the organization and its data. Back up the database first. |
 
 ---
 
