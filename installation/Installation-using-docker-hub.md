@@ -2,6 +2,14 @@
 
 Since version `2.17.9`, a Docker image has been published on DockerHub, making it readily available for direct use on your system.
 
+> **Use the maintained Compose example for deployment.** The individual `docker run` and Traefik examples below
+> are historical and do not include all current bootstrap and security settings. In particular, do not expose
+> their unprotected dashboard or API on the public Internet. Follow the
+> [official-image Compose example](https://github.com/softwaremagico/KendoTournamentManager/tree/main/docker-examples/official-docker-image)
+> and its [deployment instructions](https://github.com/softwaremagico/KendoTournamentManager/blob/main/docker/README.md#option-a--official-images-recommended).
+> Configure unique secrets, bootstrap administrator credentials and TLS before starting; pin image versions and
+> keep database volumes backed up. Remove bootstrap credentials after the first administrator has been provisioned.
+
 ## Using the official backend image
 
 It is necessary to specify certain configuration details required for the tool to function correctly.
@@ -94,7 +102,7 @@ On the frontend side, basic configuration is required to establish a connection 
 
 ```
 __config = {
-  backendUrl: '"https://<<machine-domain>>/kendo-tournament-backend',
+  backendUrl: 'https://<<machine-domain>>/kendo-tournament-backend',
   websocketsUrl: 'https://<<machine-domain>>/kendo-tournament-backend/websockets',
   achievementsEnabled: true,
   checkForNewVersion: false,
@@ -109,7 +117,6 @@ docker run \
 --restart=always \
 -v "./config.js:/www/config/config.js" \
 --network=containers \
---rm softwaremagico/kendo-tournament-manager-frontend \
 -e "NODE_PATH=/usr/local/lib/node_modules/" \
 -l "traefik.enable=true" \
 -l "traefik.backend=kendo-tournament-frontend" \

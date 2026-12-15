@@ -291,6 +291,7 @@ Besides the [shared CRUD endpoints](#shared-crud-endpoints):
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
 | `GET` | `/qr/guest/tournament/{tournamentId}` | `VIEWER` | Guest-login QR code (base64) of a tournament. |
+| `POST` | `/qr/guest/tournament/{tournamentId}/renew` | `EDITOR` | Revokes the previous guest invitation and returns a new QR code. Optional `port` and `nightMode`. |
 | `GET` | `/qr/guest/tournament/{tournamentId}/png` | `VIEWER` | Guest-login QR as PNG. |
 | `GET` | `/qr/guest/tournament/{tournamentId}/port/{port}` | `VIEWER` | Guest-login QR with a specified frontend port. |
 | `GET` | `/qr/guest/tournament/{tournamentId}/port/{port}/png` | `VIEWER` | Guest-login QR PNG with port. |
@@ -309,15 +310,37 @@ Besides the [shared CRUD endpoints](#shared-crud-endpoints):
 
 ## Public registration — `/registration`
 
-These endpoints need no JWT. The signed `invitation` query parameter supplies the tournament, tenant and registration
-version. Tenant context is set from the validated token and cleared after each call.
+These endpoints need no login JWT. Supply the signed invitation in the `X-Registration-Invitation` request header,
+not in the API URL. It identifies the tournament, tenant and registration version. Tenant context is set from
+the validated token and cleared after each call. Treat the invitation as a secret.
 
 | Method | Path | Auth | Description |
 |--------|------|------|-------------|
-| `GET` | `/registration/public/configuration?invitation=<token>` | public | Minimal public form data: tournament name, team size, clubs and available roles. |
-| `POST` | `/registration/public/register?invitation=<token>` | public | Registers a competitor or referee. Body: `{name, lastname, idCard, roles, clubId|newClubName, teamPreference}`. |
+| `GET` | `/registration/public/configuration` | public | Minimal public form data: tournament name, team size, clubs, teams and available roles. |
+| `POST` | `/registration/public/participant-lookup` | public | Looks up an existing participant. JSON body: `{"idCard":"..."}`. Returns limited identity data or an empty object. |
+| `POST` | `/registration/public/register` | public | Submits a competitor or referee request for organizer review; it does not immediately enroll the participant. See the running instance's OpenAPI schema for the request body. |
 
 See [Tournament self-registration](./Tournament-Self-Registration) for the invitation lifetime and renewal rules.
+
+For example, retrieve the public form configuration without putting the invitation in the URL:
+
+```bash
+curl -H "X-Registration-Invitation: $INVITATION" \
+  "$BASE_URL/registration/public/configuration"
+```
+
+Set `BASE_URL` to the backend context URL and `INVITATION` to a valid invitation in your shell first.
+Avoid exposing either the invitation or shell history to untrusted users.
+
+## Registration reviews — `/registration-reviews`
+
+Editors, administrators and platform administrators can review submissions in their organization:
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/registration-reviews` | Lists requests; optional `status` filters the results. |
+| `POST` | `/registration-reviews/{id}/approve` | Approves a pending request and applies it. |
+| `POST` | `/registration-reviews/{id}/reject` | Rejects a pending request without applying it. |
 
 ---
 
