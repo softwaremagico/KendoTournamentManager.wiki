@@ -96,9 +96,11 @@ See [Referee Support](./Referee-Support) for details.
 
 ### How do I disable the achievements system?
 
-Set the `achievements_enabled` variable to `false` in the `.env` file (Docker deployment) or set
-`achievements.enabled=false` in `application.properties` (standalone deployment). When disabled, no achievement
-calculations run and the achievement wall is hidden in the frontend.
+The frontend has an `achievementsEnabled` display setting. For Docker images built from the supplied Dockerfile,
+set `achievements_enabled=false` before building and redeploying the frontend. Check the behavior in the
+specific release and deployment you use: the reviewed frontend falls back to its compiled setting when the
+runtime `config.js` value is false, so changing only that runtime value may not hide the wall.
+This setting controls the frontend display; it does **not** establish that backend achievement calculations are disabled.
 
 ### Is there an API I can use to integrate with other systems?
 

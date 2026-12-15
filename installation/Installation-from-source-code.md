@@ -9,13 +9,20 @@ Check the frontend lockfile when building a different revision.
 
 ## Configure
 
-On the [environment folder](https://github.com/softwaremagico/KendoTournamentManager/tree/main/frontend/src/environments) there are multiple files to store the configuration variables for the server. As it is serving multiples environments, edit the ones you need (probably `environment.prod.ts`).
+The [environment files](https://github.com/softwaremagico/KendoTournamentManager/tree/main/frontend/src/environments)
+provide compiled defaults. The runtime [`src/config/config.js`](https://github.com/softwaremagico/KendoTournamentManager/blob/main/frontend/src/config/config.js)
+can override the backend and WebSocket URLs. Check both the selected build environment and the deployed runtime
+configuration; an override takes precedence over the compiled URL.
 
-Set the backend server url if needed. You only must update it if the frontend and the backend are running on different hosts.
+For example, for a local backend the runtime configuration contains:
 
+```js
+backendUrl: 'http://localhost:8080/kendo-tournament-backend',
+websocketsUrl: 'ws://localhost:8080/kendo-tournament-backend/websockets',
 ```
-backendUrl: "http://localhost:8080/kendo-tournament-backend"
-```
+
+For a remote deployment use the externally reachable HTTPS and WebSocket URLs, and configure CORS and cookies
+as described in the [browser authentication guide](https://github.com/softwaremagico/KendoTournamentManager/blob/main/documents/security/browser-authentication-migration.md).
 
 ## Development server
 
