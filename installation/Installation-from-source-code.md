@@ -2,7 +2,9 @@ The project is divided in two parts frontend and backend. Each one must be compi
 
 # Frontend
 
-Frontend is based on Angular (that needs Node). You need to install Node 14 at least to execute this tool. 
+The frontend is based on Angular and needs Node.js and npm. For the current Angular 22
+dependencies, use a supported Node version: `^22.22.3`, `^24.15.0`, or `>=26.0.0`.
+Check the frontend lockfile when building a different revision.
 
 
 ## Configure
@@ -17,24 +19,35 @@ backendUrl: "http://localhost:8080/kendo-tournament-backend"
 
 ## Development server
 
-Run `ng serve` for a dev server. Open a browser and navigate to `http://localhost:4200/`. You must be able to see the login screen of the application, but any login attempt will fail as the backend server is still offline. 
+From the repository's `frontend` directory, install the locked dependencies and start the development server:
+
+```bash
+npm ci
+npm start
+```
+
+Open `http://localhost:4200/`. Login requires a running, configured backend and database.
 
 
 ## Build
 
-Run `ng build` to build the project (or `ng build --configuration=production`). The build artifacts will be stored in
-the `dist/` directory. This folder is the one you need to deploy on a standard web server (apache, nginx, ...). Nothing special is required as the `dist` folder only includes `html` and `javascript` files that will be run in your browser. 
+Run `npm run build` in `frontend`. This prepares the translation assets and builds the application in `dist/`.
+For deployment, the server must replace the `__CSP_NONCE__` placeholder in `index.html` with a fresh unpredictable
+nonce on every response and must not cache that HTML. A plain static server without nonce substitution blocks
+component styles. See the [frontend security instructions](https://github.com/softwaremagico/KendoTournamentManager/blob/main/frontend/README.md#browser-content-security)
+and the supplied nginx configurations.
 
 
 
 # Backend
 
-The backend project is based on Java and Maven. You need to have both tools (OpenJDK and Maven) installed on your system.
+The backend project is based on Java and Maven. Install JDK 25 and Maven, and configure a supported database.
 
 
 ## Configuration
 
-You can configure the backend before compiling the project. The steps are similar to the described [here](./Installation-using-the-release-binaries#Configuration), but you do not need to uncompress the zip file. 
+Configure the backend as described [here](./Installation-using-the-release-binaries#configuration), without unpacking a JAR.
+Replace development secrets before exposing the application.
 
 
 ## Compiling the project

@@ -3,8 +3,11 @@ from [this git project](https://github.com/softwaremagico/KendoTournamentManager
 You will find two different files, one for the frontend and one for the backend.
 You need to deploy the frontend and the backend in two different server applications.
 
-For the frontend, you can use any web server you are familiar with (Apache, Nginx, ...).
-Simply uncompress the file kendo-tournament-frontend.zip on the server as a standard web page.
+For the frontend, unpack `kendo-tournament-frontend.zip` on a web server configured to replace
+`__CSP_NONCE__` in `index.html` with a fresh unpredictable nonce for every response and not cache that HTML.
+Without this substitution the content security policy blocks component styles.
+See the [frontend security instructions](https://github.com/softwaremagico/KendoTournamentManager/blob/main/frontend/README.md#browser-content-security)
+and the supplied nginx configurations.
 
 The backend is released as a standalone JAR file.
 Java JRE 25 or superior is needed to run this application.

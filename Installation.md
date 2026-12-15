@@ -1,11 +1,11 @@
 # Installation
 
-There are three methods available for installing this application, each catering to different needs:
+There are four methods available for installing this application, each catering to different needs:
 
-1. [Installing from source code](./Installation-from-source-code)
-2. [Installing from release binaries](./Installation-using-the-release-binaries)
-3. [Installing using custom Docker images (built from source)](./Installation-using-docker)
-4. [Installing using the official Docker Hub images](./Installation-using-docker-hub)
+1. [Installing from source code](./installation/Installation-from-source-code)
+2. [Installing from release binaries](./installation/Installation-using-the-release-binaries)
+3. [Installing using custom Docker images (built from source)](./installation/Installation-using-docker)
+4. [Installing using the official Docker Hub images](./installation/Installation-using-docker-hub)
 
 ## Choosing the right installation method
 

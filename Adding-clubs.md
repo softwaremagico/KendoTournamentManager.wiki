@@ -41,7 +41,7 @@ Since version 2.19.0, when adding a new club, there is a dedicated option for up
 Upon selecting this option, the system will search for files with the '.csv' extension; therefore, please ensure that the file extension is correctly set.
 
 To add a substantial number of clubs or to import them from an external system, you may utilize CSV files for this purpose.
-CSV files are plain text files that store tabular data, where the fields (values) within a record are separated by commas,
+CSV files are plain text files that store tabular data. This importer separates fields with semicolons (`;`),
 and each record occupies a separate line.
 
 The first line of the file specifies the fields to be inserted along with their order.
@@ -51,7 +51,9 @@ For club insertion, the header should be:
 Name; Country; City; Address; Phone; Email; Web;
 ``` 
 
-This line is mandatory and must be present on the document.
+The first line is used as the header. Header names are case-insensitive, may be reordered and may start with `#`.
+Use the fields shown above for this example. The importer splits on semicolons; quoting does not protect a semicolon
+inside a value, so do not include one in a field.
 
 > **Note:** Clubs are verified based on their name and city. If a club with the same name and city already exists in the database, it will not be added again.
 

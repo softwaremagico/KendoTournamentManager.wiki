@@ -27,7 +27,7 @@ update the `password` column directly in the database.
 
 Yes. You can run the backend as a standalone JAR (`java -jar kendo-tournament-backend.jar`) and serve the frontend
 from any static web server (Apache, Nginx, etc.). See the
-[installation from release binaries](./Installation-using-the-release-binaries) page for details.
+[installation from release binaries](./installation/Installation-using-the-release-binaries) page for details.
 
 ### Which database engines are supported?
 

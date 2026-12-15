@@ -2,10 +2,10 @@
 
 # [Installation](./Installation)
 
-* [From Source code](./Installation-from-source-code)
-* [Using release binaries](./Installation-using-the-release-binaries)
-* [Creating custom Docker images](./Installation-using-docker)
-* [Downloading existing Docker images](./Installation-using-docker-hub)
+* [From Source code](./installation/Installation-from-source-code)
+* [Using release binaries](./installation/Installation-using-the-release-binaries)
+* [Creating custom Docker images](./installation/Installation-using-docker)
+* [Downloading existing Docker images](./installation/Installation-using-docker-hub)
 
 # [Versions](./Versions)
 
@@ -24,7 +24,7 @@
 
 # [Quick guide](./Quick-Guide)
 
-* [Data registration](./Quick-Guide#adding-and-running-a-tournament)
+* [Data registration](./Quick-Guide#data-registration)
 * [Adding and running a Tournament](./Quick-Guide#adding-and-running-a-tournament)
 
 # [Extensive guide](./First-access)

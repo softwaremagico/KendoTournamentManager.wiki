@@ -88,7 +88,7 @@ To operate this tool, proficiency in deploying applications on a server is requi
 It is advisable to seek assistance within your club from someone knowledgeable about servers, clouds, and web
 applications.
 This tool functions as a standard web application and can be easily installed by individuals with some experience in the
-field. The recommended installation method is [Docker](./Installation-using-docker), which greatly simplifies the
+field. The recommended installation method is [Docker](./installation/Installation-using-docker), which greatly simplifies the
 process.
 
 Additionally, you will need some hardware resources.

@@ -93,12 +93,15 @@ Since version 2.19.0, when adding a new participant, there is a dedicated option
 <img align="middle" src="./images/CSV-Participants.png" width="712" alt="Creating a participant"> 
 
 To include a large number of participants in the system, CSV files may be utilized for this purpose.
-CSV files are plain text documents that store tabular data, where fields (values) within a record are separated by commas,
+CSV files are plain text documents that store tabular data. This importer separates fields with semicolons (`;`),
 and each record is placed on a separate line.
 
 The first line of the file must specify the fields to be inserted along with their order.
 For participant insertion, the header should read:  `Name;Lastname;idCard;Club;ClubCity`.
-This header line is mandatory and must be included in the document.
+The first line is used as the header. Header names are case-insensitive, may be reordered and may start with `#`.
+The importer splits on semicolons; quoting does not protect a semicolon inside a value.
+Create or import clubs first: the importer looks up the club by name and city and does not create it if not found.
+Check the imported participants afterwards for missing club assignments.
 
 > **Note:** Participants are identified by their ID. If a participant with an existing ID is found in the database, they will be excluded from addition.
 
@@ -110,7 +113,7 @@ Mengano;López;00000001;Técnicos de Investigación Aeroterráquea;Valéncia
 Fulano;Férnandez;00000002;Técnicos de Investigación Aeroterráquea;Valéncia
 Zutano;Rodríguez;00000003;Técnicos de Investigación Aeroterráquea;Valéncia
 ```
-Any team member will be assigned the appropriate role if required.
+Importing a participant registers the person; assign tournament roles and teams separately.
 
 When selecting this option, the system will search for files with the '.csv' extension;
 therefore, please ensure that the file extension is correctly designated.
