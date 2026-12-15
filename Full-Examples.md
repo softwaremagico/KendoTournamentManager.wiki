@@ -231,9 +231,9 @@ Keep these team names when following the example. Automatic individual-team nami
 may use the competitor's name; rename those teams if necessary.
 
 Use **3 rounds**, **Buchholz** as the principal tie-break, and **Avoid repeated
-pairings**. Swiss match points are **3 for a win, 1 for a draw, and 0 for a loss**;
-they determine pairing and ranking, separately from the recorded ippon statistics.
-Swiss uses the Custom scoring configuration: review its values before starting.
+pairings**. In the Custom scoring configuration set **3 points for a win and 1 for a draw**;
+a loss gives 0. These match points determine pairing and ranking, separately from the recorded ippon statistics.
+Verify the saved values before starting.
 Announce the round count and tie-break rule to participants.
 
 ## Generate and finish round 1

@@ -91,7 +91,9 @@ While it is possible to generate teams' rankings at any point, it is most releva
 the tournament.
 The ranking displays teams from top to bottom with the winning team at the top and the lowest-scoring team at the
 bottom.
-In cases of a tie between two teams, a lexicographic order is applied.
+Ranking criteria depend on the tournament's [scoring rules](./Tournament-definition#scoring-rules); a tie may
+remain after those criteria are applied. Where appropriate, use the [draw resolution](./Tournament-execution#draw-resolution)
+controls before publishing a final ranking.
 
 To create teams' rankings, navigate to a tournament's match view and click on the cup icon button.
 

@@ -197,8 +197,9 @@ By default, repeated pairings are prevented.
 If this rule is enabled and no valid full pairing can be produced, the system automatically allows repeated pairings
 for that round to ensure progress.
 
-The final ranking is based on Swiss points (win = 3, draw = 1), and ties are resolved using the tie-break rule selected
-in the Swiss properties of the main tournament form.
+The final ranking is based on the configured Swiss points (normally win = 3, draw = 1), and ties are resolved using
+the tie-break rule selected in the Swiss properties of the main tournament form. Check the scoring values before
+generating the first round; see [Swiss options](./Tournament-Swiss#options).
 
 # Kachinuki
 

@@ -95,12 +95,11 @@ See [Championship details and options](./Tournament-Championship).
 In this particular type of tournament, all participating teams face off against one another.
 It is crucial to note that this format may consume significant time due to its comprehensive nature.
 For estimation purposes: In a league with `t` number of teams, the total number of matches can be calculated using the
-formula `$(t*(t-1))/2`.
+formula `t*(t-1)/2`.
 For example, 5 teams would result in 10 matches.
-If each team comprises three participants, this equates to 30 matches.
-Assuming an average duration of 2 minutes per match implies approximately 1 hour for completion, accounting for
-additional time for protocols and preparations.
-Scaling up to six teams would extend this duration accordingly to 1 hour and a half.
+If each match comprises three individual duels, this equates to 30 duels.
+At 2 minutes per duel, the fighting time is approximately 1 hour on one shiaijo; allow additional time for
+protocols and preparation. Six teams produce 15 matches and 45 duels, or 1.5 hours of fighting time at the same rate.
 
 See [League details and options](./Tournament-League).
 
@@ -145,7 +144,7 @@ The structure of this tournament emphasizes competitors with lower rankings sinc
 matches if successful.
 Each participant will compete in at least one fight and potentially up to as many matches as there are teams minus one.
 In this context, where `t` represents the number of teams, the total number of matches can be calculated using the
-formula `$(t-1)`.
+formula `t-1`.
 This format allows for a quick progression through rounds and is well-suited for accommodating a large number of
 competitors.
 
@@ -162,7 +161,7 @@ Basically, at the initial round, a king will be declared as the tournament winne
 However, the tournament will continue, with subsequent rounds determining the hierarchy among the vassals based on the
 outcomes of previous rounds.
 In this tournament, where we call `t` as the number of teams,
-the total number of matches can be calculated using the formula `$(t*(t-1))/2`.
+the total number of matches can be calculated using the formula `t*(t-1)/2`.
 
 This format tends to produce a significant number of matches among high-ranked competitors while fewer matches occur at
 lower ranks, depending on their performance.
@@ -337,9 +336,11 @@ they have a tie for the 2nd place.
 
 **Custom**
 
-If we set a score of 1 point by won match, and one point by draw fight (These values do not make so much sense in a real
-tournament,
-and are only set for the purpose of this example).
+For this illustrative example, set both **points per victory** and **points per draw** to 1.
+The same weights apply at both levels: match score = won matches + drawn matches, and duel score = won duels +
+drawn duels. Compare match score first, then duel score, then hits. For example, Team 1 has 1 win and 1 draw
+for 2 match points, and 2 wins and 5 draws for 7 duel points. These weights are illustrative, not a recommendation
+for an actual tournament.
 
 | Classification | Score by Matches | Score by Fights | Hits |
 |----------------|------------------|-----------------|------|

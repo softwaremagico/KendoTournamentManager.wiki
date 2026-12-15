@@ -6,11 +6,14 @@ In a Swiss-system tournament, teams are paired round by round according to their
 Unlike elimination-based formats, no team is removed from the tournament after a loss.
 All teams continue playing until the configured number of rounds is completed.
 
-The system uses match points to group teams for the next round:
+The system uses configured match points to group teams for the next round. The standard defaults are:
 
 * Win: 3 points
 * Draw: 1 point
 * Loss: 0 points
+
+Win and draw values can be configured in the tournament's scoring rules. Check the saved values before starting:
+changing them changes both pairing points and the ranking. The examples below assume 3 points for a win and 1 for a draw.
 
 When the number of teams is odd, one team receives a bye for that round.
 The bye is assigned, when possible, to the lowest-ranked team that has not yet received one,
@@ -151,7 +154,7 @@ In this Swiss tournament setup:
 * A bye is assigned each round when the number of teams is odd.
 * The system assigns the bye to the lowest-ranked team that has not received a bye yet.
 * If all eligible low-ranked teams already received one, the lowest-ranked team receives it again.
-* A bye is scored as a win: +3 Swiss points.
+* A bye is scored as a win: +3 Swiss points with this example's settings.
 * For ranking purposes, the bye is also counted as one won fight and one fight done.
 
 For example, suppose Team 11 is the lowest-ranked team in round 1 and receives the bye. It gains three
