@@ -55,7 +55,8 @@ The first line is used as the header. Header names are case-insensitive, may be 
 Use the fields shown above for this example. The importer splits on semicolons; quoting does not protect a semicolon
 inside a value, so do not include one in a field.
 
-> **Note:** Clubs are verified based on their name and city. If a club with the same name and city already exists in the database, it will not be added again.
+> **Warning:** Clubs are matched by name and city. Importing an existing club updates its record with the
+> imported values rather than creating a duplicate. Review the file and back up your data before a bulk update.
 
 An example of a CSV file is as follows:
 

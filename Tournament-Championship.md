@@ -12,7 +12,7 @@ In the first phase:
 
 ## Match example
 
-The following example shows a two-phase championship flow.
+The following example shows a three-phase championship flow.
 
 | Phase | Group | Pairing | Result | Advances |
 |-------|-------|---------|--------|----------|
@@ -131,8 +131,13 @@ For example:
 The first column should indicate the source pool of the bracket line,
 the second column specifies the winner order (either 1st or 2nd participant in the ranking), and the third column
 defines the destination pool.
+All three columns use zero-based values: `0;1;0` sends the second-ranked team from source pool 0 to destination
+pool 0; `0;0;0` sends the first-ranked team from the same pool there.
 Note that bracket lines can only be defined at the first level; those for subsequent levels will be calculated
 automatically.
+
+> **Warning:** Importing this file rebuilds the group tree and replaces the tournament's existing group links.
+> Plan and verify the bracket before matches begin; keep a database backup before replacing an existing structure.
 
 > **Tip:** The number of total pools will be determined based on your input. In the previous example, three pools will
 > be available on the first phase and two pools will be available on the second phase.

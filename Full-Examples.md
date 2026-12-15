@@ -36,7 +36,7 @@ how [ties](./Tournament-execution#draw-resolution) can be
 settled following standard Kendo procedures.
 
 Consider posting the tournament outcomes on
-your [website](./Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage).
+your [website](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
 Over time, your webpage will become a repository of all previous tournaments organized by your club.
 
 Please be reminded that it is possible to furnish each participant with
@@ -199,7 +199,7 @@ This allows interested parties, such as the audience, to access and track the fi
 ## After the tournament
 
 Consider sharing tournament results on
-your [webpage](./Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage).
+your [webpage](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
 Over time, your webpage will serve as an archive of all past tournaments held at your club.
 
 # Swiss tournament: a complete three-round event

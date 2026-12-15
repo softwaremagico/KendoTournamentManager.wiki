@@ -41,7 +41,7 @@ Only non-secret session metadata is stored locally. Private browsing may discard
 Similarly, this feature is meant for internal use within your club, offering very long but temporary access to your
 members to view their
 own [statistics](./Statistics#Participants-statistics)
-and [fights](./Statistics#Competitor's-fights) information
+and [fights](./Statistics#competitors-fights) information
 by receiving a token.
 This enables competitors to track their progress without needing to create an account for each member from your club.
 The duration of the session generated for a participant is determined by the `jwt.participant.expiration` property,

@@ -480,18 +480,17 @@ your convenience.
 
 To efficiently add a large number of teams or to import them from an external system, you may utilize CSV files for this
 purpose.
-CSV files are plain text documents that store tabular data, where the fields (values) within each record are separated
-by commas,
+CSV files are plain text documents that store tabular data. This importer separates fields with semicolons (`;`),
 and each record is placed on a separate line.
 
 The first line of the file must specify the fields to be inserted along with their order.
 For team insertion, the header should be:
 `#name;tournament;member1;member2;member3;member4;member5;member6;member7;member8;member9`.
-This header line is mandatory and must be included in the document.
+The first line is used as the header. Names are case-insensitive, may be reordered and may start with `#`.
+Do not put semicolons inside field values: quoting does not protect them from the importer.
 
-> **Note:** Teams that are not properly formed will be disregarded.
-> A team may have fewer members than the maximum allowed by the tournament, but it cannot exceed the maximum number of
-> members.
+> **Warning:** Importing a team whose name already exists in the tournament updates that team. Check the file before
+> importing. A team may have fewer members than the configured maximum, but exceeding it produces an error.
 
 An example of a CSV file is provided below:
 
@@ -514,6 +513,9 @@ team3;00000021;00000022;00000023;
 In this example, participant IDs are used to determine the member order.
 Currently, the CSV importer supports a maximum of nine members per team, thus larger teams cannot be accommodated.
 It is permissible to omit any unnecessary members from the team, as demonstrated in the example above.
+Create the participants first and verify each ID card: an unknown ID cannot be resolved and is not added as a
+member. The importer adds the competitor role to team members when needed. Review the resulting teams and member
+order after import.
 
 Since version 2.19.0, there is a dedicated option available for uploading CSV files when adding new teams.
 

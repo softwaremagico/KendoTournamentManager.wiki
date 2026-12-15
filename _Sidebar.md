@@ -77,7 +77,7 @@
    * [Tournament statistics](./Statistics#Tournament-statistics)
    * [Participants statistics](./Statistics#Participants-statistics)
      * [Achievements](./Statistics#Achievements)
-     * [Competitor's fights](./Statistics#Competitor's-fights)
+      * [Competitor's fights](./Statistics#competitors-fights)
 
 * [Support PDF Files](./Support-PDF-Files)
    * [Club list](./Support-PDF-Files#Club-List)
@@ -87,7 +87,7 @@
    * [Matches results](./Support-PDF-Files#matches-results)
    * [Rankings](./Support-PDF-Files#Ranking)
    * [Accreditation generation](./Support-PDF-Files#Accreditations)
-   * [Publishing on a webpage](./Support-PDF-Files#Publishing-your-tournament's-results-on-a-Webpage)
+   * [Publishing on a webpage](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage)
 
 # [Extra Features](./Extra-features)
 * [Guest Access](./Extra-features#Guest-Access)
