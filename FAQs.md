@@ -51,8 +51,9 @@ them freely from the tournament list view.
 
 ### Can I edit or correct a score after it has been submitted?
 
-Yes. Scores can be modified at any time before the tournament is locked. Simply navigate to the fight view, click
-on the score you want to change, and select the correct value.
+Yes, while the tournament is unlocked. Open the match view; if the duel is already finished, select it and reopen
+it before correcting the score, then finish it again. If the result has already affected a championship bracket,
+additional correction may be needed: follow [correcting championship groups](./Tournament-execution#correcting-groups-in-the-championship-tree).
 
 ### What happens when two teams are tied?
 

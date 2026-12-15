@@ -58,5 +58,6 @@ timestamp is unavailable, the application also treats the difference as a confli
 This is not a general offline mode: the queue covers duel updates, not tournament creation, match generation or
 every other action. Do not rely on advancement or rankings until connectivity is restored and scores are verified.
 Pending scores and conflicts are kept in the browser's local storage and normally survive a reload; clearing site
-data, using temporary private browsing, or unavailable/full storage can lose them. Protect shared devices because
-this local data can contain participant and result information.
+data, using temporary private browsing, or unavailable/full storage can lose them. Resolve the queue before changing
+organization or handing the browser to another user. Protect shared devices because this local data can contain
+participant and result information.
