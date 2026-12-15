@@ -77,6 +77,11 @@ Die Greifen; German; Berlin
 
 # What to do if a competitor switches from one established club to another.
 
-In the event that a competitor transitions from one club to another for any reason,
-it is advisable to register them as a new participant in the second club.
-This practice ensures that statistics remain distinct and do not get mixed up between the two clubs.
+When a competitor changes clubs, review the existing participant record rather than blindly creating a duplicate.
+Select the participant in **Registry → Participants**, edit the record and choose the new club if the record is
+editable. The participant and their existing fight history remain the same.
+
+The application associates a participant with a club; do not assume that changing that association preserves a
+separate historical club membership for every past event. Review club-filtered rankings and export any reports you
+need before changing it. CSV imports reject an already registered ID card, and creating a second record also splits
+the person's statistics and may conflict with identity uniqueness. See [participant management](./Adding-participants).
