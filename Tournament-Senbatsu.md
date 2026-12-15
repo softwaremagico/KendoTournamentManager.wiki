@@ -10,9 +10,7 @@ A win replaces the challenged position; a loss eliminates the challenger.
 
 The following example uses 8 teams in a single row, ordered from 8 to 1 (from lowest to highest rank):
 
-| Initial ladder (low -> high) |
-|------------------------------|
-| Team 8 | Team 7 | Team 6 | Team 5 | Team 4 | Team 3 | Team 2 | Team 1 |
+Initial ladder (low → high): **Team 8 → Team 7 → Team 6 → Team 5 → Team 4 → Team 3 → Team 2 → Team 1**.
 
 For this scenario, assume `Challenge distance = 3`.
 

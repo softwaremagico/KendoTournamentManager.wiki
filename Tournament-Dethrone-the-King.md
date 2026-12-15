@@ -12,9 +12,7 @@ Its goal is also to give less experienced kendokas more matches against similarl
 The following example uses 5 teams, with draw resolution set to `OLDEST_ELIMINATED` (oldest team on shiaijo is
 disqualified on draw).
 
-| Initial team order |
-|--------------------|
-| Team 1             | Team 2 | Team 3 | Team 4 | Team 5 |
+Initial team order: **Team 1 → Team 2 → Team 3 → Team 4 → Team 5**.
 
 ### Phase 1: Determining 1st place (the King)
 
