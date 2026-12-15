@@ -37,3 +37,26 @@ This functionality offers several advantages:
 > **Note:** This synchronization is session-specific; therefore,
 > if multiple tabs are open within the same browser and a score is updated in one tab, the data will not automatically refresh in the other tabs.
 > To test this feature on a single computer, please use different browsers or a combination of standard and incognito sessions.
+
+## Connection loss and queued scores
+
+The current frontend can queue updates to **existing duels** on the device when it is offline or the backend cannot
+be reached. The connection indicator reports offline, reconnecting, synchronizing and conflict states. A queued
+score is not yet a confirmed server result and is not visible to other shiaijos.
+
+1. If connectivity is lost, keep a record of results and avoid having another device edit the same duels.
+2. Restore the connection and sign in again if required. The application retries queued duel updates while online
+   and authenticated. Wait for synchronization and check the server's displayed results.
+3. If a duel changed on the server since the local edit, a conflict panel identifies the duel. Compare the records:
+   **Keep mine** sends the local version; **Use server** discards the queued local version. Resolve each conflict
+   deliberately and verify the resulting score.
+
+For example, if shiaijo A records a score during an outage while shiaijo B changes that same duel online, the
+operator must review the conflict rather than assume that either display is authoritative. If the server's base
+timestamp is unavailable, the application also treats the difference as a conflict.
+
+This is not a general offline mode: the queue covers duel updates, not tournament creation, match generation or
+every other action. Do not rely on advancement or rankings until connectivity is restored and scores are verified.
+Pending scores and conflicts are kept in the browser's local storage and normally survive a reload; clearing site
+data, using temporary private browsing, or unavailable/full storage can lose them. Protect shared devices because
+this local data can contain participant and result information.

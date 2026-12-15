@@ -8,6 +8,7 @@ section below.
 
 | Version | Description |
 | --- | --- |
+| v3.8.1 | Backend health-check and fight display fixes, frontend dependency security updates, and frontend test infrastructure improvements. |
 | v3.8.0 | Credential-free tournament self-registration from a signed QR/link, with revocable invitations and themed registration popups. |
 | v3.7.1 | Participant-privacy and database-access fixes, new query indexes and restored table layout. |
 | v3.7.0 | Spring Boot 4 and Angular 22 upgrade; PostgreSQL 19/MySQL 9.7 LTS, security hardening and tournament properties in the main form. |
@@ -500,8 +501,10 @@ See [Tenancy and organizations](./Tenancy) for the user-facing organization work
 release:
 
 ```bash
-curl -LO https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-mysql.sql
+curl -fLO https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/<release-tag>/documents/migrations/3.6.0-tenancy-mysql.sql
 ```
+
+Replace `<release-tag>` with the exact deployed release's tag and verify the downloaded script before running it.
 
 2. Run it against the application database. Replace the values in angle brackets:
 
@@ -539,11 +542,15 @@ duplicating its password, profile or roles.
 
 ## PostgreSQL
 
-For PostgreSQL 14 or newer, use the equivalent
-[`3.6.0-tenancy-postgresql.sql`](https://raw.githubusercontent.com/softwaremagico/KendoTournamentManager/main/documents/migrations/3.6.0-tenancy-postgresql.sql)
-script.
+For PostgreSQL 14 or newer, use `documents/migrations/3.6.0-tenancy-postgresql.sql` from the exact 3.6.0
+release being deployed, not an unverified later revision.
 
 # From version 3.4.0 to 3.5.0
+
+> **Warning:** The SQL below is historical PostgreSQL DDL for this specific upgrade. Back up the database, stop
+> application writes and test on a restored copy first. Inspect existing constraints and preserve any additional
+> values required by your actual schema; fixed lists from an older release can reject newer data. MySQL may use
+> different column types or constraint syntax and requires a separately reviewed migration.
 
 Add the constraints needed for the new Swiss tournament type and its properties:
 
@@ -652,6 +659,10 @@ alter table public.tournament_extra_properties
 
 Guidance for upgrading from version 2.14.1 to 2.14.2:
 
+This is historical guidance for the specific 2.14.1 → 2.14.2 upgrade, not a general recovery procedure.
+Back up and verify the database, test against a restored copy and follow each subsequent applicable migration
+before deploying a newer release.
+
 Changes have been made to the database encryption, resulting in modifications to certain column types in the database
 structure.
 If you are currently using a version older than 2.14.2, make sure to update the following columns:
@@ -695,8 +706,8 @@ found [here](https://raw.githubusercontent.com/softwaremagico/KendoTournamentMan
 
 ### Users
 
-The login process for users has been updated, requiring new data.
-To update the system, all users in the `authenticated_users` table need to be removed, along with their associated roles
-in the `authenticated_user_roles` table.
-Users can then be re-added using the frontend following the instructions provided at this
-link: [First Access Instructions](./First-access).
+The historical 2.14.2 migration required recreating user records. **Do not delete user or role tables as a routine
+upgrade or password-recovery step.** Deleting them removes access and can destroy account associations. For an
+old installation that genuinely requires this historical migration, first test the release-specific procedure on a
+restored backup and plan how to preserve or recreate the accounts. Current releases require explicitly configured
+bootstrap credentials to provision a platform administrator; see [First Access](./First-access).

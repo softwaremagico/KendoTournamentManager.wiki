@@ -68,8 +68,9 @@
    * [Timer](./Tournament-execution#timer)
    * [Correcting Groups](./Tournament-execution#correcting-groups-in-the-championship-tree)
 
-* [Multiples Shiaijos](./Multiples-Shiaijos)
-   * [Selecting a Shiaijo](./Multiples-Shiaijos#shiaijo-selection)
+ * [Multiples Shiaijos](./Multiples-Shiaijos)
+    * [Selecting a Shiaijo](./Multiples-Shiaijos#shiaijo-selection)
+    * [Connection loss and queued scores](./Multiples-Shiaijos#connection-loss-and-queued-scores)
 
 * [Statistics](./Statistics)
    * [Participants ranking](./Statistics#Participant-ranking)
