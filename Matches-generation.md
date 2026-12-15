@@ -189,9 +189,9 @@ Swiss generation follows a round-based flow:
 3. Generate the next round, where teams are paired by accumulated match points.
 4. Repeat until the configured number of rounds is reached.
 
-In each round, teams with similar scores are paired first.
+In each round, teams are ordered by Swiss points and then by team name, and teams with similar scores are paired first.
 If the number of teams is odd, one team receives a bye.
-Byes are assigned to avoid repeating the same recipient when possible.
+Byes are assigned starting from the end of that pairing order, avoiding a repeat recipient when possible.
 
 By default, repeated pairings are prevented.
 If this rule is enabled and no valid full pairing can be produced, the system automatically allows repeated pairings

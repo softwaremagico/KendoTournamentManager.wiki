@@ -250,7 +250,14 @@ Besides the [shared CRUD endpoints](#shared-crud-endpoints):
 | `GET` | `/roles/tournaments/{tournamentId}` | `VIEWER` | All roles of a tournament. |
 | `GET` | `/roles/tournaments/{tournamentId}/pdf` | `VIEWER` | Role/club list as PDF. |
 | `GET` | `/roles/tournaments/{id}/types/{roleTypes}` | `VIEWER` | Roles filtered by type(s). |
-| `POST` | `/roles/delete/participants` | `EDITOR` | Deletes a participant's role in a tournament. |
+| `POST` | `/roles/delete/participants` | `EDITOR` | Deletes the participant's roles in a tournament. |
+| `POST` | `/roles/delete/participants/role/{roleType}` | `EDITOR` | Deletes only the specified role, preserving other roles. |
+
+Both deletion endpoints take a `ParticipantInTournamentDTO` body containing the participant and tournament.
+The generic single-entity `POST /roles` replaces existing roles for that participant in the tournament before
+creating the new role. Integrations must not use it as an additive role assignment without accounting for that
+behavior. Self-registration review has its own role-preservation rules; see
+[self-registration](./Tournament-Self-Registration#how-existing-data-is-handled).
 
 ---
 

@@ -16,8 +16,10 @@ Win and draw values can be configured in the tournament's scoring rules. Check t
 changing them changes both pairing points and the ranking. The examples below assume 3 points for a win and 1 for a draw.
 
 When the number of teams is odd, one team receives a bye for that round.
-The bye is assigned, when possible, to the lowest-ranked team that has not yet received one,
+The bye is assigned, when possible, to the last team in the pairing order that has not yet received one,
 and it is scored as a win for pairing and ranking purposes.
+For pairing, teams are ordered by match points descending and then by team name; this is not necessarily the same
+as the displayed final ranking with its selected tie-break rule.
 
 By default, the number of rounds is calculated automatically from the number of teams
 (using the smallest number of rounds that can cover all participants),
@@ -65,7 +67,8 @@ resolved, and only then falls back to the next scoring criteria.
 In other words, the last two tie-break options reuse the remaining Swiss criteria in this order:
 `Buchholz` -> `Median Buchholz` -> `Sonneborn-Berger` -> the other one of the last two rules.
 
-If a critical position is still tied after applying the full chain, the tie is resolved with an _daihyōsen_ combat.
+If the full chain is still equal, the Swiss ranking compares hits scored, then fewer hits received, and finally
+team names in ascending order. Do not assume that an equal Swiss score automatically creates a _daihyōsen_.
 
 3. **Avoid repeated pairings**
   When enabled (default), the pairing algorithm prevents teams from facing each other more than once whenever
@@ -152,14 +155,15 @@ In this case, there are 11 single-person teams.
 In this Swiss tournament setup:
 
 * A bye is assigned each round when the number of teams is odd.
-* The system assigns the bye to the lowest-ranked team that has not received a bye yet.
-* If all eligible low-ranked teams already received one, the lowest-ranked team receives it again.
+* The system assigns the bye to the last team in pairing order that has not received a bye yet.
+* If every team has already received a bye, the last team in that order receives it again.
 * A bye is scored as a win: +3 Swiss points with this example's settings.
 * For ranking purposes, the bye is also counted as one won fight and one fight done.
 
-For example, suppose Team 11 is the lowest-ranked team in round 1 and receives the bye. It gains three
+For example, with the team names above and equal starting points, Team 9 is last in name order and receives the
+round 1 bye. It gains three
 Swiss points without an opponent. Before round 2 the ranking is recalculated from all round 1 results.
-The bye then goes to the lowest-ranked eligible team without a previous bye, which need not be Team 10:
+The bye then goes to the last team in the new pairing order without a previous bye, which need not be Team 10:
 its identity depends on those results and the resulting ordering. Continue in the same way for subsequent rounds.
 This spreads byes across teams whenever possible.
 

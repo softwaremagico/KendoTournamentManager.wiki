@@ -315,8 +315,8 @@ list and paste it into a Custom HTML block on your site. Archive the exported fi
 
 For an odd field, see the [11-team bye example](./Tournament-Swiss#example-2-11-team-swiss-with-byes).
 A bye grants match points without a real opponent; do not invent ippon against a
-missing competitor. The application distributes byes among eligible low-ranked
-teams where possible.
+missing competitor. The application distributes byes starting at the end of the points-and-name pairing order,
+avoiding a repeated recipient where possible.
 
 # Senbatsu
 
