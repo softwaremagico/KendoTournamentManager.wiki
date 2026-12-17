@@ -100,9 +100,9 @@
 # [Full Examples](./Full-Examples)
 * [League](./Full-Examples#League)
 * [League with a final match](./Full-Examples#League-with-a-final-match)
-* [Big tournament event](./Full-Examples#Big-tournament-event)
-* [Senbatsu](./Full-Examples#senbatsu)
+* [From Pools to Final: A 15-Team Championship](./Full-Examples#from-pools-to-final-a-15-team-championship)
 * [Swiss tournament](./Full-Examples#swiss-tournament-a-complete-three-round-event)
+* [Senbatsu](./Full-Examples#senbatsu)
 
 # [Success Stories](./Success-Stories)
 * [21st Greek Championship](./Success-Stories#21st-greek-championship)

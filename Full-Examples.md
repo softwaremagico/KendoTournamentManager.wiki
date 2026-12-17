@@ -90,7 +90,69 @@ quarterfinals, semifinals and a final. Seven pools contain two teams and one con
 advances without an initial match (a *bye*). With one qualifier per pool, the event has 14 matches in total,
 excluding any additional tie-resolution duels.
 
-## Prepare the tournament and pools
+## Before the tournament: organize the event
+
+In this scenario, we shall presume that you are organizing a significant tournament where various clubs from multiple
+cities (or countries) have been extended invitations.
+It is assumed that you have promoted the event in some capacity and all interested clubs are familiar with its
+regulations.
+For instance, individuals are aware of the event's duration and the requisite data to be submitted.
+
+You now have the option to input the tournament details into the system. For this demonstration, let us consider that
+this tournament will operate in championship mode.
+Include the [rules](./Tournament-definition#Scoring-Rules),
+team size, number of shiaijos, etc.
+If there exists an attractive poster for the tournament, you
+may [attach it](./Support-PDF-Files#Accreditations) as an
+image.
+Furthermore, if there are any sponsors involved, you can create an image featuring all of them and include it in the
+tournament materials as well.
+If is the case, also you can prepare
+the [diploma structure](./Support-PDF-Files#Diplomas). All
+these preparations can already be completed.
+
+Let's suppose that there is a registration process where each invited club provides participant information for the event.
+The manner in which this data is collected is at your discretion;
+however, for illustrative purposes here, I will assume that clubs simply send all required data via email.
+In any case, you have received multiple emails in advance which conclude with a list of clubs containing all members
+slated to participate in the upcoming tournament.
+In this individual championship, each competitor will have a one-person team.
+
+Your subsequent actions should
+involve [entering all clubs](./Adding-clubs) into the
+system.
+If a club is already registered in the system, you may skip this step.
+However, it is likely that there are one or more new clubs that need to be added.
+
+Next, you are required to include
+any [new participant](./Adding-participants).  
+Since the minimum participant data was requested in the email, you should possess all necessary information to create a
+new participant profile within the system.
+It is essential to verify that the participant is not already present in the system by utilizing
+the [filter](./Controls#filtering) function for search
+purposes.
+
+The registration information indicates the participants who will be competing.
+You may proceed to assign them the necessary roles as outlined in
+the [needed role](./Tournament-definition#assigning-roles).
+Subsequently, create a [team](./Tournament-definition#team-creation) for each competitor.
+
+With an understanding of the total number of teams involved, you can begin organizing the tournament brackets,
+positioning teams accordingly and determining how many levels are required until reaching the final match.
+
+In addition to competitors, tournaments necessitate referees, organizers, and other personnel.
+Ensure that all relevant information regarding these individuals is readily available and inputted into the system.
+
+Lastly, once all individuals are registered in the system, it is time to
+generate [accreditations](./Support-PDF-Files#Accreditations),
+and affix lanyards for the creation of personalized access passes.
+As preparations draw near completion for the tournament's conclusion, make arrangements for
+issuing [diplomas](./Support-PDF-Files#Diplomas).
+
+These initial steps are primarily administrative and require a significant amount of time.
+However, it is advisable to progress as far as possible before the tournament day arrives.
+
+### Configure the 15-team championship
 
 1. Register any missing [clubs](./Adding-clubs) and [participants](./Adding-participants), and assign the
    competitors their [roles](./Tournament-definition#assigning-roles).
@@ -117,155 +179,7 @@ phase. This bye is not a recorded duel or a scored victory against an imaginary 
 generated before teams are assigned, so check that the distribution is appropriate for your event. The following
 crossings use the standard generated bracket with these pools in the given order and one qualifier per pool.
 
-## Run the initial pools
-
-Record each duel's scores and finish it explicitly. Under International scoring, pool rankings compare matches
-won first, followed by drawn matches, fights won and hits when needed. Here every team has one competitor and
-every played match has a winner, so each pool is decided by its single match. The numbers below are **ippon**,
-not Swiss-style match points.
-
-| Pool | Match | Ippon (first–second) | Pool ranking: team (matches won, fights won, hits) |
-|------|-------|----------------------|---------------------------------------------------|
-| A | Team 1 vs Team 2 | 2 MEN–0 | 1st Team 1 (1, 1, 2); 2nd Team 2 (0, 0, 0) |
-| B | Team 3 vs Team 4 | 2 MEN–0 | 1st Team 3 (1, 1, 2); 2nd Team 4 (0, 0, 0) |
-| C | Team 5 vs Team 6 | 0–2 MEN | 1st Team 6 (1, 1, 2); 2nd Team 5 (0, 0, 0) |
-| D | Team 7 vs Team 8 | 0–2 MEN | 1st Team 8 (1, 1, 2); 2nd Team 7 (0, 0, 0) |
-| E | Team 9 vs Team 10 | 2 MEN–0 | 1st Team 9 (1, 1, 2); 2nd Team 10 (0, 0, 0) |
-| F | Team 11 vs Team 12 | 2 MEN–0 | 1st Team 11 (1, 1, 2); 2nd Team 12 (0, 0, 0) |
-| G | Team 13 vs Team 14 | 2 MEN–0 | 1st Team 13 (1, 1, 2); 2nd Team 14 (0, 0, 0) |
-| H | Team 15: bye | No duel | Team 15 advances without a played match |
-
-Review the pool rankings and resolve any ties according to the event rules. Once all initial matches are finished,
-the application advances the pool winners to the next phase. Open **Pools** to verify their positions and check
-the matches and shiaijos before calling the quarterfinalists.
-
-## Quarterfinals, semifinals and final
-
-With the standard bracket, adjacent pools feed the same quarterfinal, and adjacent quarterfinals feed the same
-semifinal. The results below follow the pool winners and scores given in this example. A customized bracket or a
-different pool order changes the crossings.
-
-| Phase | Bracket | Match | Ippon (first–second) | Winner's phase record (matches won, fights won, hits) | Advances |
-|-------|---------|-------|----------------------|-------------------------------------------------------|----------|
-| Quarterfinal | Q1 | Team 1 vs Team 3 | 2 MEN–0 | 1, 1, 2 | Team 1 |
-| Quarterfinal | Q2 | Team 6 vs Team 8 | 0–2 MEN | 1, 1, 2 | Team 8 |
-| Quarterfinal | Q3 | Team 9 vs Team 11 | 2 MEN–0 | 1, 1, 2 | Team 9 |
-| Quarterfinal | Q4 | Team 13 vs Team 15 | 0–2 MEN | 1, 1, 2 | Team 15 |
-| Semifinal | Q1 winner vs Q2 winner | Team 1 vs Team 8 | 2 MEN–0 | 1, 1, 2 | Team 1 |
-| Semifinal | Q3 winner vs Q4 winner | Team 9 vs Team 15 | 0–2 MEN | 1, 1, 2 | Team 15 |
-| Final | Semifinal winners | Team 1 vs Team 15 | 0–2 MEN | 1, 1, 2 | Champion: Team 15 |
-
-Each losing team in these two-team pools has a phase record of **0 matches won, 0 fights won and 0 hits**.
-The phase records above reset for each new pool; they are not cumulative tournament totals.
-
-Finish all four quarterfinals, then both semifinals, and check the qualifiers at each phase. Record and finish the final, then
-review the final ranking and match sheets. Team 15 is the champion and Team 1 the finalist in this example.
-If an elimination match is tied, use the event's published rules and the application's
-[draw resolution](./Tournament-execution#draw-resolution) before advancing.
-
-## Check the complete results
-
-The following table sums actual played matches and ippon across all phases of this hypothetical bracket.
-It is a verification aid, **not** a substitute for the application's official championship ranking: advancement
-and final placement follow the bracket, not simply the total number of wins or hits.
-
-| Teams | Played | Wins | Losses | Ippon scored–received | Last phase |
-|-------|--------|------|--------|-----------------------|------------|
-| Team 15 | 3 | 3 | 0 | 6–0 | Champion |
-| Team 1 | 4 | 3 | 1 | 6–2 | Final |
-| Team 8 | 3 | 2 | 1 | 4–2 | Semifinal |
-| Team 9 | 3 | 2 | 1 | 4–2 | Semifinal |
-| Teams 3, 6, 11 and 13 | 2 each | 1 each | 1 each | 2–2 each | Quarterfinal |
-| Teams 2, 4, 5, 7, 10, 12 and 14 | 1 each | 0 each | 1 each | 0–2 each | Initial pool |
-
-For example, Team 15's bye does not add a played match or ippon: its three recorded matches are the quarterfinal
-win over Team 13, the semifinal win over Team 9 and the final win over Team 1. Across all teams there are **28 match appearances**,
-**14 wins**, **14 losses** and **28 ippon scored**: each of the 14 matches has two participants and ends 2–0.
-
-## Close the event
-
-Download the [match sheets and ranking](./Support-PDF-Files), verify the scores and save the exports. If desired,
-prepare diplomas and [publish the results](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
-Lock the tournament only after checking the results, as locking prevents normal score editing and disables new
-guest access.
-
-# Big tournament event
-
-This serves as an illustration of our utilization of this application during past occasions.
-Please regard this example solely as a reference that may offer you some insights for your event.
-Should any components not be necessary on your end, kindly disregard them.
-
-## Before the tournament
-
-In this scenario, we shall presume that you are organizing a significant tournament where various clubs from multiple
-cities (or countries) have been extended invitations.
-It is assumed that you have promoted the event in some capacity and all interested clubs are familiar with its
-regulations.
-For instance, individuals are aware of the event's duration and the requisite data to be submitted.
-
-You now have the option to input the tournament details into the system. For this demonstration, let us consider that
-this tournament will operate in championship mode.
-Include the [rules](./Tournament-definition#Scoring-Rules),
-team size, number of shiaijos, etc.
-If there exists an attractive poster for the tournament, you
-may [attach it](./Support-PDF-Files#Accreditations) as an
-image.
-Furthermore, if there are any sponsors involved, you can create an image featuring all of them and include it in the
-tournament materials as well.
-If is the case, also you can prepare
-the [diploma structure](./Support-PDF-Files#Diplomas). All
-these preparations can already be completed.
-
-Let's suppose that there is a registration process where each invited club provides participant information and team
-compositions for the event.
-The manner in which this data is collected is at your discretion;
-however, for illustrative purposes here, I will assume that clubs simply send all required data via email.
-In any case, you have received multiple emails in advance which conclude with a list of clubs containing all members
-slated to participate in the upcoming tournament.
-Each respective club has already determined the team compositions.
-
-Your subsequent actions should
-involve [entering all clubs](./Adding-clubs) into the
-system.
-If a club is already registered in the system, you may skip this step.
-However, it is likely that there are one or more new clubs that need to be added.
-
-Next, you are required to include
-any [new participant](./Adding-participants).  
-Since the minimum participant data was requested in the email, you should possess all necessary information to create a
-new participant profile within the system.
-It is essential to verify that the participant is not already present in the system by utilizing
-the [filter](./Controls#filtering) function for search
-purposes.
-
-The team composition provided by the clubs indicates the participants who will be competing.
-You may proceed to assign them the necessary roles as outlined in
-the [needed role](./Tournament-definition#assigning-roles).
-Subsequently, you can proceed with creating
-the [teams](./Tournament-definition#team-creation)
-in accordance with the order specified in the club's communication.
-
-With an understanding of the total number of teams involved, you can begin organizing the tournament brackets,
-positioning teams accordingly and determining how many levels are required until reaching the final match.
-
-In addition to competitors, tournaments necessitate referees, organizers, and other personnel.
-Ensure that all relevant information regarding these individuals is readily available and inputted into the system.
-
-Lastly, once all individuals are registered in the system, it is time to
-generate [accreditations](./Support-PDF-Files#Accreditations),
-and affix lanyards for the creation of personalized access passes.
-As preparations draw near completion for the tournament's conclusion, make arrangements for
-issuing [diplomas](./Support-PDF-Files#Diplomas).
-
-Before generating matches, check the tournament's estimated duration against the venue schedule and distribute
-teams across the initial pools. The bracket arrows are created before team assignment, so organizers should check
-pool balance themselves. Confirm the number of qualifiers and shiaijos before using the wizard; review the resulting
-pool list and fixtures with the control-table staff.
-
-These initial steps are primarily administrative and require a significant amount of time.
-However, it is advisable to progress as far as possible before the tournament day arrives.
-
-## During the day of the tournament
+## On the tournament day: prepare the venue
 
 On the day of the tournament, participants will gather at your sports center for the event.
 Your responsibility will include distributing badges and other necessary items.
@@ -285,14 +199,10 @@ Moreover, you have the option to release
 the [list of groups](./Support-PDF-Files#Group-List) along
 with the respective shiaijos assigned to each team.
 
-Last, and only if applicable, you may then proceed with
-presenting [diplomas](./Support-PDF-Files#Diplomas),
-trophies, etc., to participants.
-
 ### Supporting control tables
 
 To effectively manage each competition table, it is essential to have a laptop or tablet for software interaction.
-This means that two devices and accounts will be required in this scenario.
+For example, if two shiaijos operate at the same time, provide a device and account for each table.
 Each device needs to select its
 assigned [shiaijo](./Tournament-execution#Shiaijo-Selection)
 to focus solely on the matches taking place at its designated table.
@@ -327,19 +237,78 @@ a [QR Code](./Extra-features#Guest-Access) which grants
 access to the scoring system.
 Kindly download it as a PDF file and make it available in close proximity to the terrace area.
 
-Following the conclusion of the tournament, you have the option to release
-the [Match Lists](./Support-PDF-Files#matches-sheets)
-containing all scores for reference purposes.
-This allows interested parties, such as the audience, to access and track the final result of the event if desired.
+### Run the initial pools
 
-## After the tournament
+Record each duel's scores and finish it explicitly. Under International scoring, pool rankings compare matches
+won first, followed by drawn matches, fights won and hits when needed. Here every team has one competitor and
+every played match has a winner, so each pool is decided by its single match. The numbers below are **ippon**,
+not Swiss-style match points.
 
-Consider sharing tournament results on
-your [webpage](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
-Over time, your webpage will serve as an archive of all past tournaments held at your club.
-Review the final ranking and match sheets first, correct any mistakes while editing is still possible, and keep
-copies of the exports. Lock the tournament only after verification: locking prevents normal score editing and
-disables new guest access.
+| Pool | Match | Ippon (first–second) | Pool ranking: team (matches won, fights won, hits) |
+|------|-------|----------------------|---------------------------------------------------|
+| A | Team 1 vs Team 2 | 2 MEN–0 | 1st Team 1 (1, 1, 2); 2nd Team 2 (0, 0, 0) |
+| B | Team 3 vs Team 4 | 2 MEN–0 | 1st Team 3 (1, 1, 2); 2nd Team 4 (0, 0, 0) |
+| C | Team 5 vs Team 6 | 0–2 MEN | 1st Team 6 (1, 1, 2); 2nd Team 5 (0, 0, 0) |
+| D | Team 7 vs Team 8 | 0–2 MEN | 1st Team 8 (1, 1, 2); 2nd Team 7 (0, 0, 0) |
+| E | Team 9 vs Team 10 | 2 MEN–0 | 1st Team 9 (1, 1, 2); 2nd Team 10 (0, 0, 0) |
+| F | Team 11 vs Team 12 | 2 MEN–0 | 1st Team 11 (1, 1, 2); 2nd Team 12 (0, 0, 0) |
+| G | Team 13 vs Team 14 | 2 MEN–0 | 1st Team 13 (1, 1, 2); 2nd Team 14 (0, 0, 0) |
+| H | Team 15: bye | No duel | Team 15 advances without a played match |
+
+Review the pool rankings and resolve any ties according to the event rules. Once all initial matches are finished,
+the application advances the pool winners to the next phase. Open **Pools** to verify their positions and check
+the matches and shiaijos before calling the quarterfinalists.
+
+### Quarterfinals, semifinals and final
+
+With the standard bracket, adjacent pools feed the same quarterfinal, and adjacent quarterfinals feed the same
+semifinal. The results below follow the pool winners and scores given in this example. A customized bracket or a
+different pool order changes the crossings.
+
+| Phase | Bracket | Match | Ippon (first–second) | Winner's phase record (matches won, fights won, hits) | Advances |
+|-------|---------|-------|----------------------|-------------------------------------------------------|----------|
+| Quarterfinal | Q1 | Team 1 vs Team 3 | 2 MEN–0 | 1, 1, 2 | Team 1 |
+| Quarterfinal | Q2 | Team 6 vs Team 8 | 0–2 MEN | 1, 1, 2 | Team 8 |
+| Quarterfinal | Q3 | Team 9 vs Team 11 | 2 MEN–0 | 1, 1, 2 | Team 9 |
+| Quarterfinal | Q4 | Team 13 vs Team 15 | 0–2 MEN | 1, 1, 2 | Team 15 |
+| Semifinal | Q1 winner vs Q2 winner | Team 1 vs Team 8 | 2 MEN–0 | 1, 1, 2 | Team 1 |
+| Semifinal | Q3 winner vs Q4 winner | Team 9 vs Team 15 | 0–2 MEN | 1, 1, 2 | Team 15 |
+| Final | Semifinal winners | Team 1 vs Team 15 | 0–2 MEN | 1, 1, 2 | Champion: Team 15 |
+
+Each losing team in these two-team pools has a phase record of **0 matches won, 0 fights won and 0 hits**.
+The phase records above reset for each new pool; they are not cumulative tournament totals.
+
+Finish all four quarterfinals, then both semifinals, and check the qualifiers at each phase. Record and finish the final, then
+review the final ranking and match sheets. Team 15 is the champion and Team 1 the finalist in this example.
+If an elimination match is tied, use the event's published rules and the application's
+[draw resolution](./Tournament-execution#draw-resolution) before advancing.
+
+## After the tournament: check the complete results
+
+The following table sums actual played matches and ippon across all phases of this hypothetical bracket.
+It is a verification aid, **not** a substitute for the application's official championship ranking: advancement
+and final placement follow the bracket, not simply the total number of wins or hits.
+
+| Teams | Played | Wins | Losses | Ippon scored–received | Last phase |
+|-------|--------|------|--------|-----------------------|------------|
+| Team 15 | 3 | 3 | 0 | 6–0 | Champion |
+| Team 1 | 4 | 3 | 1 | 6–2 | Final |
+| Team 8 | 3 | 2 | 1 | 4–2 | Semifinal |
+| Team 9 | 3 | 2 | 1 | 4–2 | Semifinal |
+| Teams 3, 6, 11 and 13 | 2 each | 1 each | 1 each | 2–2 each | Quarterfinal |
+| Teams 2, 4, 5, 7, 10, 12 and 14 | 1 each | 0 each | 1 each | 0–2 each | Initial pool |
+
+For example, Team 15's bye does not add a played match or ippon: its three recorded matches are the quarterfinal
+win over Team 13, the semifinal win over Team 9 and the final win over Team 1. Across all teams there are **28 match appearances**,
+**14 wins**, **14 losses** and **28 ippon scored**: each of the 14 matches has two participants and ends 2–0.
+
+### Close the event
+
+Download the [match sheets and ranking](./Support-PDF-Files), verify the scores and save the exports. If desired,
+present [diplomas](./Support-PDF-Files#Diplomas) and trophies, share the match sheets with spectators, and
+[publish the results](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
+Lock the tournament only after checking the results, as locking prevents normal score editing and disables new
+guest access.
 
 # Swiss tournament: a complete three-round event
 
