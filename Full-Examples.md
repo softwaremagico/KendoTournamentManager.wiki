@@ -83,6 +83,70 @@ After recording and finishing all six pool matches, review the pool ranking and 
 your rules. The two qualifiers should appear in the next phase; finish their final match and review the resulting
 ranking. The final can be a rematch of a pool fixture, so explain this format to participants beforehand.
 
+# Eight-team championship: from pools to final
+
+This example uses eight individual competitors, each in a one-person team. Four initial pools lead to two
+semifinals and a final. One team advances from each pool, so the event has seven matches in total.
+
+## Prepare the tournament and pools
+
+1. Register any missing [clubs](./Adding-clubs) and [participants](./Adding-participants), and assign the
+   competitors their [roles](./Tournament-definition#assigning-roles).
+2. Create a **Championship** tournament with team size **1**. Set the scoring rules, duel duration and available
+   shiaijos according to the event regulations.
+3. Create eight one-person teams, named Team 1 through Team 8 for this example. Check the
+   [time estimate](./Tournament-definition#fights-and-time-estimation), allowing time for changes and tie resolution.
+4. Open **Matches → Pools**, create four initial pools and select **one winner**. Drag two teams into each pool
+   as shown below. Check the bracket arrows and shiaijo assignments before running **Wizard** and confirming.
+
+| Initial pool | Teams |
+|--------------|-------|
+| A | Team 1, Team 2 |
+| B | Team 3, Team 4 |
+| C | Team 5, Team 6 |
+| D | Team 7, Team 8 |
+
+Each two-team pool produces one match. The bracket arrows are generated before teams are assigned, so check that
+the distribution is appropriate for your event. The pairings in the later phases below are illustrative: follow
+the arrows shown in your actual bracket.
+
+## Run the initial pools
+
+Record each duel's scores and finish it explicitly. For this example, suppose the results are:
+
+| Pool | Match | Duel score | Qualifier |
+|------|-------|------------|-----------|
+| A | Team 1 vs Team 2 | 2 MEN to 0 | Team 1 |
+| B | Team 3 vs Team 4 | 2 MEN to 0 | Team 3 |
+| C | Team 5 vs Team 6 | 0 to 2 MEN | Team 6 |
+| D | Team 7 vs Team 8 | 0 to 2 MEN | Team 8 |
+
+Review the pool rankings and resolve any ties according to the event rules. Once all initial matches are finished,
+the application advances the pool winners to the next phase. Open **Pools** to verify their positions and check
+the matches and shiaijos before calling the semifinalists.
+
+## Semifinals and final
+
+In this illustrative bracket, Teams 1 and 3 meet in one semifinal, and Teams 6 and 8 in the other:
+
+| Phase | Match | Duel score | Advances |
+|-------|-------|------------|----------|
+| Semifinal | Team 1 vs Team 3 | 2 MEN to 0 | Team 1 |
+| Semifinal | Team 6 vs Team 8 | 0 to 2 MEN | Team 8 |
+| Final | Team 1 vs Team 8 | 0 to 2 MEN | Champion: Team 8 |
+
+Finish both semifinal duels and check that their winners appear in the final. Record and finish the final, then
+review the final ranking and match sheets. Team 8 is the champion and Team 1 the finalist in this example.
+If an elimination match is tied, use the event's published rules and the application's
+[draw resolution](./Tournament-execution#draw-resolution) before advancing.
+
+## Close the event
+
+Download the [match sheets and ranking](./Support-PDF-Files), verify the scores and save the exports. If desired,
+prepare diplomas and [publish the results](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
+Lock the tournament only after checking the results, as locking prevents normal score editing and disables new
+guest access.
+
 # Big tournament event
 
 This serves as an illustration of our utilization of this application during past occasions.
