@@ -13,6 +13,10 @@ needed, [register it](./Adding-participants).
 Assign them their roles as outlined in
 the [guidelines](./Tournament-definition#assigning-roles).
 
+For a concrete club session, suppose four participants compete individually. Create a **League** tournament with
+team size **1**, assign each participant the **Competitor** role and create four one-person teams, named Team 1
+through Team 4. Set the duel duration, scoring rules and number of shiaijos to match your session.
+
 Next, proceed with
 creating [teams](./Tournament-definition#team-creation).
 You can add them manually, randomly, or in a balanced manner, depending on your strategy.
@@ -20,14 +24,22 @@ Ultimately, you will have a collection of teams.
 Verify
 the [time estimation](./Tournament-definition#fights-and-time-estimation)
 for your league to ensure it can be completed within the allocated timeframe.
+Four teams produce six matches: every team faces each of the other three once. Allow additional time for
+announcements, changes between competitors and any tie resolution.
 
 Once the league is nearly set up, it's time to create
 the [matches](./Matches-generation#league), and kick off
 your
 tournament.
+In **Matches**, run **Wizard**, confirm the warning, arrange the teams with **Sorted**, **Random** or by dragging
+them, and accept. Check that the generated list contains all six different pairings before beginning.
 It's advisable to utilize the
 integrated [timer](./Tournament-execution#timer) as it
 offers more detailed statistics for each participant.
+
+For example, Team 1 could beat Teams 2, 3 and 4; Team 2 could beat Teams 3 and 4; and Team 3 could beat
+Team 4. Record the actual scores and finish every duel in the application. In this example Team 1 is the
+undefeated winner; consult the configured scoring rules and ranking for the remaining positions.
 
 After all matches have concluded,
 the [rankings](./Support-PDF-Files#Ranking) will be
@@ -62,6 +74,14 @@ for the tournament, and the result must be something like the next picture:
 As you can see, the league will be performed as usual, but when finished and extra match will be added to include the
 desired final match.
 Perform it and the results will be reflected in the ranking.
+
+For example, place four one-person teams in a single initial pool, enable **Generate the maximum number of matches**
+and select **two winners** in the pools view. Verify the bracket shows both qualifiers progressing before running
+the wizard. The initial pool then contains six matches, followed by a final between its two highest-ranked teams.
+
+After recording and finishing all six pool matches, review the pool ranking and resolve any tie as required by
+your rules. The two qualifiers should appear in the next phase; finish their final match and review the resulting
+ranking. The final can be a rematch of a pool fixture, so explain this format to participants beforehand.
 
 # Big tournament event
 
@@ -131,6 +151,11 @@ and affix lanyards for the creation of personalized access passes.
 As preparations draw near completion for the tournament's conclusion, make arrangements for
 issuing [diplomas](./Support-PDF-Files#Diplomas).
 
+Before generating matches, check the tournament's estimated duration against the venue schedule and distribute
+teams across the initial pools. The bracket arrows are created before team assignment, so organizers should check
+pool balance themselves. Confirm the number of qualifiers and shiaijos before using the wizard; review the resulting
+pool list and fixtures with the control-table staff.
+
 These initial steps are primarily administrative and require a significant amount of time.
 However, it is advisable to progress as far as possible before the tournament day arrives.
 
@@ -178,6 +203,11 @@ blank [Match Lists](./Support-PDF-Files#matches-sheets) in
 PDF format for manual tracking using a pen.
 Access to a printer is necessary as winners from previous levels will populate each subsequent championship tier.
 
+At each table, verify the competitors and their order before recording a match. Finish each duel explicitly, then
+review the pool ranking when prompted. If a ranking is tied, follow the published rules and use the application's
+[draw resolution](./Tournament-execution#draw-resolution) where appropriate. Check the next phase and its shiaijo
+assignments before calling the next teams.
+
 ### Supporting the Referees
 
 If you have access to appropriate hardware, such as a projector or screen, you may utilize it to display the current status of the match to the referees.
@@ -201,6 +231,9 @@ This allows interested parties, such as the audience, to access and track the fi
 Consider sharing tournament results on
 your [webpage](./Support-PDF-Files#publishing-your-tournaments-results-on-a-webpage).
 Over time, your webpage will serve as an archive of all past tournaments held at your club.
+Review the final ranking and match sheets first, correct any mistakes while editing is still possible, and keep
+copies of the exports. Lock the tournament only after verification: locking prevents normal score editing and
+disables new guest access.
 
 # Swiss tournament: a complete three-round event
 
@@ -324,6 +357,9 @@ To organize quick tournaments focused on competitors with lower skill levels, yo
 
 Begin by defining the tournament and selecting the Senbatsu option.
 If desired, you may adjust the challenge distance, although keeping it at the default value is recommended.
+For an individual event, set the team size to **1**, register the competitors, assign their **Competitor** roles
+and create one team per person. Announce the challenge distance before starting: it limits which higher-ranked
+opponents a challenger may select.
 
 Next, access the match panel and select the `wizard` to establish the ladder structure,
 allowing the system to automatically rank competitors based on their skills.
@@ -335,6 +371,12 @@ The lowest-ranked competitor will initiate the tournament by challenging another
 The winner will ascend in rank and replace their opponent if that opponent held a higher position on the ladder.
 Conversely, the loser will be disqualified immediately.
 The tournament continues until all teams are eliminated, leaving only one victorious team.
+
+For a worked progression, consider the [eight-team ladder](./Tournament-Senbatsu#match-example) with challenge
+distance **3**. Team 8 starts at the bottom and challenges Team 6. If Team 8 wins, Team 6 is eliminated and Team 8
+takes its position. Team 7 is then the lowest remaining team and selects an eligible opponent. Repeat by adding a
+match, recording its scores and finishing the duel; check the updated ladder before choosing the next challenge.
+In that example Team 5 is the final remaining team after seven matches.
 
 The following example shows the first challenge and how the tournament continues after it:
 
